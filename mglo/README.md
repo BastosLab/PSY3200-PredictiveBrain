@@ -41,7 +41,7 @@ those, the third item is sometimes different or missing.
 | 5 Bark only | bark ×3 (46 trials) | meow, nothing |
 | 6 Meow only | meow ×3 (46 trials) | bark, nothing |
 
-Everyone does the full session: 664 trials, about **43 minutes**.
+Everyone does the full session: 664 trials, about **40 minutes**.
 
 ## How to run it
 
@@ -76,6 +76,10 @@ computer. At the end of the session the file is uploaded to this branch with the
 - full sessions (664 trials) go to [`mglo/data/`](data/);
 - test runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
 
+**At the end of the session, stay at the computer until the page says "Uploaded to GitHub".** macOS may show a
+pop-up asking whether `gh` may use your keychain (the saved GitHub sign-in): click **Allow** (or **Always Allow**,
+so it doesn't ask again). If nobody answers it, the upload gives up after about a minute.
+
 If the upload fails (no internet, not signed in), the file is safe on the computer. Upload it later with:
 
 ```
@@ -102,7 +106,14 @@ Each file has one row per trial:
 ## For an AI assistant (Claude Code) running this for a student
 
 - Run `python3 mGLO_task.py --participant <ID>` from `mglo/app/` **as a background process**, because a full
-  session lasts about 43 minutes. Wait for it to exit; it exits by itself when the session ends.
+  session lasts about 40 minutes. Wait for it to exit; it exits by itself when the session ends.
+- **Before starting, check the upload will work:** run `gh auth status` (signed in to github.com?). Then tell the
+  student: at the end, while the data upload, macOS may show a pop-up asking whether `gh` may use its keychain
+  (the saved GitHub sign-in). They should click **Allow** (or **Always Allow**) and stay until the page says
+  "Uploaded to GitHub". You can't answer that pop-up for them.
+- If the end screen or terminal says "Not uploaded" (for example "GitHub did not answer in time" because the
+  pop-up wasn't answered), the data are still saved in `mglo/data/`. Ask the student to watch for the pop-up and
+  run `python3 mGLO_task.py --upload` from `mglo/app/`; it uploads only files that aren't on GitHub yet.
 - Use a participant ID (ask the student which one), never their real name. The student does the task themselves
   in Chrome: do not answer for them.
 - Don't change the task's code. If Chrome doesn't open, give the student the printed `http://localhost:...`
