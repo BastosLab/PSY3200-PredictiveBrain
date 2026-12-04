@@ -1,0 +1,8 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
+TEST01,1,2,Cat + meow,1,True,5,BY BY BY,True,same,3488,True,False
+TEST01,1,2,Cat + meow,2,False,7,BY BY AY,False,same,782,False,False
+TEST01,1,2,Cat + meow,3,False,8,BY BY AX,False,same,352,False,False
+TEST01,1,2,Cat + meow,4,False,12,BY BY BO,False,same,472,False,False
+TEST01,1,2,Cat + meow,5,False,13,BY BY OY,False,same,1078,False,False
+TEST01,1,2,Cat + meow,6,False,6,BY BY BX,False,same,328,False,False
+TEST01,1,2,Cat + meow,7,False,14,BY BY OO,False,same,492,False,False
