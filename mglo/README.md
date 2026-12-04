@@ -47,6 +47,7 @@ takes about 9 minutes.
 ## How to run it
 
 You need **Python 3.9 or newer** (no extra packages), **Google Chrome**, sound (headphones are best) and a keyboard.
+To upload the data you also need the GitHub CLI (`gh`), signed in. This is the same setup as the Mooney task.
 
 ```
 cd mglo/app
@@ -61,14 +62,29 @@ terminal (like `http://localhost:8000/`) into Chrome.
 2. Each block starts with an instruction screen. Press **SPACE** to begin it.
 3. Keep your eyes on the dot and answer each trial with **F** or **J**. **ESC** stops the task; everything
    recorded so far is kept.
-4. Leave the terminal open until the page says **Done - thank you!**. The program then stops by itself.
+4. Leave the terminal open and the tab open until the page says **Uploaded to GitHub** (or why not). The program
+   then stops by itself.
 
 Options: `--participant P01`, `--scale 0.2` (practice), `--blocks 1 3` (only these blocks, in this order),
-`--twice` (all blocks again in mirror order), `--no-browser`, `--port 9000`. See `python3 mGLO_task.py --help`.
+`--twice` (all blocks again in mirror order), `--no-browser`, `--port 9000`, `--no-upload`. See `python3 mGLO_task.py --help`.
 
 ## The data
 
-The data are saved after every trial to `mglo/data/mGLO_task_<code>_<date>_<time>.csv`, one row per trial:
+The data are saved after every trial to `mglo/data/mGLO_task_<code>_<date>_<time>.csv` on the participant's
+computer. At the end of the session the file is uploaded to this branch with the participant's own GitHub login:
+
+- full sessions (664 trials) go to [`mglo/data/`](data/);
+- practice runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
+
+If the upload fails (no internet, not signed in), the file is safe on the computer. Upload it later with:
+
+```
+python3 mGLO_task.py --upload
+```
+
+This uploads every file in `mglo/data/` that isn't on GitHub yet. Files already uploaded are skipped.
+
+Each file has one row per trial:
 
 | Column | Meaning |
 |---|---|
@@ -91,7 +107,10 @@ The data are saved after every trial to `mglo/data/mGLO_task_<code>_<date>_<time
   for them.
 - Don't change the task's code. If Chrome doesn't open, give the student the printed `http://localhost:...`
   address. If the port is busy, the script picks the next free port.
-- The data file appears in `mglo/data/`. Uploading it to GitHub means pushing to the `final-mglo` branch only.
+- The data file appears in `mglo/data/` and is uploaded by the task at the end. The page and the terminal say
+  "Uploaded to GitHub" or why not. If it failed, fix the cause (`gh auth status`, internet) and run
+  `python3 mGLO_task.py --upload`. Don't `git add` data files: they are uploaded through the GitHub API, to the
+  `final-mglo` branch only.
 
 ## Credits
 

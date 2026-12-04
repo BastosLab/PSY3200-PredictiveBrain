@@ -1,3 +1,6 @@
 __pycache__/
 *.tmp
 .DS_Store
+# Data files are uploaded by the task itself (python3 mGLO_task.py --upload), not with git;
+# ignoring them here keeps "git pull" from stopping on a local copy of an uploaded file.
+data/**/*.csv

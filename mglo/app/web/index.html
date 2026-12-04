@@ -69,6 +69,7 @@
   <h1>Done - thank you!</h1>
   <p id="summary"></p>
   <p id="saveinfo"></p>
+  <p id="uploadinfo" class="muted"></p>
   <button id="download" class="secondary">Download a copy of the data</button>
 </div>
 
@@ -324,13 +325,17 @@ async function runSession(participant, blocks, scale) {
     `${done.filter(r => r.correct === "True").length} of ${done.length} correct after the normal-sequence trials.`);
   const info = document.getElementById("saveinfo");
   if (!rows.length) info.textContent = "";
-  else if (serverOk && savedPath) info.textContent = `Your data are saved in ${savedPath}. You can close this tab.`;
+  else if (serverOk && savedPath) info.textContent = `Your data are saved in ${savedPath}. `;
   else {
     info.textContent = "The data could not be saved by the Python program, so they were downloaded to your Downloads folder instead (" + fileName + "). Please send that file to the experimenter.";
     download(fileName, toCsv());
   }
   document.getElementById("end").style.display = "block";
-  fetch("done", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" }).catch(() => {});
+  const up = document.getElementById("uploadinfo");
+  if (serverOk && savedPath) up.textContent = "Uploading the data to GitHub... please keep this tab open.";
+  fetch("done", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" })
+    .then(r => r.json()).then(j => { up.textContent = (j.upload ? j.upload + " " : "") + "You can close this tab."; })
+    .catch(() => { up.textContent = "You can close this tab."; });
 }
 
 // ---------- start page ----------

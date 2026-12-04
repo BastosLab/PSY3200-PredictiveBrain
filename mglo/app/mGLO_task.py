@@ -3,8 +3,12 @@
 This script needs only Python 3.9+ (no extra packages). It starts a small web server on this computer,
 opens the task in the browser, and saves the data the page sends after every trial to
 mGLO_task_<participant>_<date>_<time>.csv in ../data/ (the class repository layout: <project>/app/ next to
-<project>/data/) or, if there is no such folder, in mGLO_task_results/ next to this script. The task itself (pictures, sounds, keys)
-is web/index.html; use Google Chrome.
+<project>/data/) or, if there is no such folder, in mGLO_task_results/ next to this script. The task itself
+(pictures, sounds, keys) is web/index.html; use Google Chrome.
+
+In the class repository the file is also uploaded at the end of the session to the class GitHub repository
+(branch final-mglo, folder mglo/data/; practice and stopped-early runs go to mglo/data/practice/), through the
+GitHub CLI (gh) with the participant's own login. A failed upload can be repeated with --upload.
 
 Stimuli: A = dog picture, B = cat picture, X = dog bark, Y = cat meow, O = omitted.
 Each trial: fixation dot, then three items 450 ms long, onsets 900 ms apart. After the third item the
@@ -22,15 +26,22 @@ Run (from this folder):
       python mGLO_task.py                     opens the start page (participant ID, full session or practice)
       python mGLO_task.py --participant P01   fill in the ID (also --scale 0.2 for practice, --blocks 1 3, --twice)
       python mGLO_task.py --no-browser        only print the address, e.g. on a cloud machine
+      python mGLO_task.py --upload            upload data files that are not on GitHub yet, then exit
 Stop the server with Ctrl+C (it also stops by itself when the session ends).
 """
 
 import argparse
+import base64
+import hashlib
 import json
 import os
+import random
 import re
+import shutil
+import subprocess
 import sys
 import threading
+import time
 import webbrowser
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -41,11 +52,74 @@ HERE = Path(__file__).resolve().parent
 WEB = HERE / "web"
 RESULTS = HERE.parent / "data" if (HERE.parent / "data").is_dir() else HERE / "mGLO_task_results"
 FILE_NAME = re.compile(r"^mGLO_task_[A-Za-z0-9_-]{1,40}_\d{8}_\d{6}\.csv$")   # the only file names the page may write
+CLASS_LAYOUT = RESULTS == HERE.parent / "data"          # running from <project>/app/ in the class repository
+REPO, BRANCH = "BastosLab/PSY3200-PredictiveBrain", "final-mglo"
+FULL_SESSION_TRIALS = 664                                 # fewer rows = practice or stopped early
+
+
+# ---------------------------------------------------------------- upload to the class repository
+class UploadError(Exception):
+    pass
+
+
+def gh(*args, input_text=None, timeout=60):
+    exe = shutil.which("gh")
+    if exe is None:
+        raise UploadError("the GitHub CLI (gh) is not installed")
+    try:
+        r = subprocess.run([exe, *args], input=input_text, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        raise UploadError("GitHub did not answer in time (no internet?)")
+    if r.returncode != 0:
+        raise UploadError((r.stderr or r.stdout).strip() or f"gh {args[0]} failed")
+    return r.stdout
+
+
+def upload(path):
+    """Put one data file on the class repository. Returns its path there; uploading the same content again does nothing."""
+    data = path.read_bytes()
+    rows = max(0, len(data.decode("utf-8", "replace").strip().splitlines()) - 1)
+    folder = f"{HERE.parent.name}/data" + ("" if rows >= FULL_SESSION_TRIALS else "/practice")
+    dest = f"{folder}/{path.name}"
+    local_sha = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()   # the SHA GitHub reports for this content
+    for attempt in range(6):
+        try:
+            sha = gh("api", f"repos/{REPO}/contents/{dest}?ref={BRANCH}", "--jq", ".sha").strip()
+        except UploadError as e:
+            if "HTTP 404" not in str(e):
+                raise
+            sha = None
+        if sha == local_sha:
+            return dest
+        body = {"message": f"mglo data: {path.name}", "content": base64.b64encode(data).decode(), "branch": BRANCH}
+        if sha:
+            body["sha"] = sha
+        try:
+            gh("api", "--method", "PUT", f"repos/{REPO}/contents/{dest}", "--input", "-", input_text=json.dumps(body))
+            return dest
+        except UploadError as e:
+            if re.search(r"HTTP 40[134]", str(e)):
+                raise UploadError("no permission to upload to the class repository (check 'gh auth status')")
+            if attempt == 5 or not re.search(r"HTTP (409|422|5\d\d)", str(e)):
+                raise
+        time.sleep((1 + random.random()) * (attempt + 1))   # someone else uploaded at the same moment: try again
+
+
+def upload_all():
+    files = sorted(RESULTS.glob("mGLO_task_*.csv"))
+    if not files:
+        print(f"No data files in {RESULTS}")
+    for f in files:
+        try:
+            print(f"Uploaded {f.name} -> {upload(f)}")
+        except UploadError as e:
+            print(f"NOT uploaded {f.name}: {e}")
 
 
 class TaskServer(ThreadingHTTPServer):
     daemon_threads = True
     last_saved = None
+    upload = False
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -85,8 +159,17 @@ class Handler(SimpleHTTPRequestHandler):
             self.server.last_saved = name
             return self.reply(200, {"saved": str((RESULTS / name).relative_to(HERE.parent.parent))})
         if route == "done":
-            self.reply(200, {"ok": True})
-            print("Session finished." + (f" Data: {RESULTS / self.server.last_saved}" if self.server.last_saved else ""), flush=True)
+            saved = self.server.last_saved
+            print("Session finished." + (f" Data: {RESULTS / saved}" if saved else ""), flush=True)
+            status = None
+            if saved and self.server.upload:
+                print("Uploading to GitHub...", flush=True)
+                try:
+                    status = f"Uploaded to GitHub ({upload(RESULTS / saved)})."
+                except UploadError as e:
+                    status = f"Not uploaded to GitHub: {e}. The file is safe on this computer; upload it later with: python3 mGLO_task.py --upload"
+                print(status, flush=True)
+            self.reply(200, {"ok": True, "upload": status})
             threading.Thread(target=self.server.shutdown, daemon=True).start()
             return
         self.reply(404, {"error": "unknown"})
@@ -111,7 +194,13 @@ def main():
     parser.add_argument("--port", type=int, default=8000, help="first port to try (default 8000)")
     parser.add_argument("--host", default="127.0.0.1", help="address to listen on (default: this computer only)")
     parser.add_argument("--no-browser", action="store_true", help="don't open a browser, only print the address")
+    parser.add_argument("--no-upload", action="store_true", help="don't upload the data file to the class repository")
+    parser.add_argument("--upload", action="store_true", help="upload the data files that are not on GitHub yet, then exit")
     args = parser.parse_args()
+    if args.upload:
+        if not CLASS_LAYOUT:
+            sys.exit("Uploading works only from the class repository (<project>/app/ next to <project>/data/).")
+        return upload_all()
 
     if not (WEB / "index.html").exists():
         sys.exit("The 'web' folder is missing. Keep mGLO_task.py and the 'web' folder together.")
@@ -124,6 +213,7 @@ def main():
             continue
     if server is None:
         sys.exit(f"No free port between {args.port} and {args.port + 19}. Try --port 9000.")
+    server.upload = CLASS_LAYOUT and not args.no_upload
 
     options = {k: v for k, v in dict(participant=args.participant, scale=args.scale,
                                        blocks=" ".join(map(str, args.blocks)) if args.blocks else None,
@@ -136,7 +226,7 @@ def main():
     cloud = cloud_address(port)
     if cloud:
         print(f"\nOn this cloud workspace the address is probably:\n    {cloud}{query}")
-    print(f"\nData are saved to: {RESULTS}")
+    print(f"\nData are saved to: {RESULTS}" + (f"\nand uploaded to github.com/{REPO} (branch {BRANCH}) at the end." if server.upload else ""))
     print("Press Ctrl+C here to stop. The server also stops by itself at the end of the session.")
     print("=" * 70 + "\n", flush=True)
     if not args.no_browser:
