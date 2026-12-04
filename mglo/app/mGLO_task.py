@@ -20,11 +20,12 @@ lights up blue and the dot turns green (correct) or red (wrong). Six blocks in a
     4  cat picture  standard B B B x46;  B B A, B B O x10 each
     5  bark         standard X X X x46;  X X Y, X X O x10 each
     6  meow         standard Y Y Y x46;  Y Y X, Y Y O x10 each
-Each block starts with 20 standards in a row. 664 trials, about 43 min.
+Each block starts with 20 standards in a row. 664 trials, about 40 min.
 
 Run (from this folder):
-      python mGLO_task.py                     opens the start page (participant ID, full session or practice)
-      python mGLO_task.py --participant P01   fill in the ID (also --scale 0.2 for practice, --blocks 1 3, --twice)
+      python mGLO_task.py --check             once, before the first session: sign in to GitHub, check the upload
+      python mGLO_task.py                     opens the start page (participant ID, then the full session)
+      python mGLO_task.py --participant P01   fill in the ID (testing only: --scale 0.2, --blocks 1 3, --twice)
       python mGLO_task.py --no-browser        only print the address, e.g. on a cloud machine
       python mGLO_task.py --upload            upload data files that are not on GitHub yet, then exit
 Stop the server with Ctrl+C (it also stops by itself when the session ends).

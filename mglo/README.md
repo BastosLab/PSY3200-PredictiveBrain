@@ -23,14 +23,14 @@ It is a human version of the monkey **mGLO** task (multisensory global-local odd
 Each trial shows a dog or cat **picture** and/or plays a **bark** or **meow**, three times in a row. Each item is
 on for 450 ms, and the items start 900 ms apart. After the third item the participant answers:
 
-- **F** = the same as the block's normal sequence
-- **J** = something was different or missing
+- **F** = the same as the block's normal correct sequence
+- **J** = the picture, the sound, or both were different or missing
 
 Two answer boxes under the picture turn dark when an answer is allowed. The task waits for F or J. The chosen box
 lights up blue, and the dot turns green (correct) or red (wrong).
 
-There are six blocks. Each participant does every block once, in a new random order. Each block starts with 20 trials of the normal sequence. After
-those, the third item is sometimes different or missing.
+There are six blocks. Each participant does every block once, in a new random order. Each block starts with 20
+trials of the normal sequence. After those, the third item is sometimes different or missing.
 
 | Block | Normal sequence (standard) | Deviants (10 trials each) |
 |---|---|---|
@@ -48,6 +48,9 @@ Everyone does the full session: 664 trials, about **40 minutes**.
 You need **Python 3.9 or newer** (no extra packages), **Google Chrome**, sound (headphones are best) and a keyboard.
 To upload the data you also need the GitHub CLI (`gh`), signed in. This is the same setup as the Mooney task.
 
+**Get the app:** download this branch (`git clone -b final-mglo https://github.com/BastosLab/PSY3200-PredictiveBrain.git`,
+or ask Claude Code to do it) into a new folder, not inside the Mooney task folder.
+
 **Once, before your first session**, check that the upload will work:
 
 ```
@@ -63,7 +66,7 @@ doesn't ask again. Then run the task:
 python3 mGLO_task.py
 ```
 
-On Windows, use `py mGLO_task.py`. Chrome opens the start page. If it doesn't, copy the address printed in the
+On Windows, type `py` instead of `python3` (here and below). Chrome opens the start page. If it doesn't, copy the address printed in the
 terminal (like `http://localhost:8000/`) into Chrome.
 
 1. Type a participant ID (e.g. `P01`; **never your real name**, because this repository is public) and click
@@ -84,7 +87,7 @@ The data are saved after every trial to `mglo/data/mGLO_task_<ID>_<date>_<time>.
 computer. At the end of the session the file is uploaded to this branch with the participant's own GitHub login:
 
 - full sessions (664 trials) go to [`mglo/data/`](data/);
-- test runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
+- test runs and sessions stopped early go to `mglo/data/practice/`.
 
 **At the end of the session, stay at the computer until the page says "Uploaded to GitHub".** If you skipped
 `--check`, macOS may show a pop-up asking whether `gh` may use your keychain (the saved GitHub sign-in): click
