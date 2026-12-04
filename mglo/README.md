@@ -48,8 +48,18 @@ Everyone does the full session: 664 trials, about **40 minutes**.
 You need **Python 3.9 or newer** (no extra packages), **Google Chrome**, sound (headphones are best) and a keyboard.
 To upload the data you also need the GitHub CLI (`gh`), signed in. This is the same setup as the Mooney task.
 
+**Once, before your first session**, check that the upload will work:
+
 ```
 cd mglo/app
+python3 mGLO_task.py --check
+```
+
+It signs you in to GitHub if needed and checks that you can upload to this repository. It ends with **All set**.
+If macOS asks whether `gh` may use your keychain, click **Always Allow**, so the upload at the end of the session
+doesn't ask again. Then run the task:
+
+```
 python3 mGLO_task.py
 ```
 
@@ -64,7 +74,7 @@ terminal (like `http://localhost:8000/`) into Chrome.
 4. Leave the terminal open and the tab open until the page says **Uploaded to GitHub** (or why not). The program
    then stops by itself.
 
-Options: `--participant P01` (fills in the ID), `--no-browser`, `--port 9000`, `--no-upload`.
+Options: `--participant P01` (fills in the ID), `--no-browser`, `--port 9000`, `--no-upload`, `--check`, `--upload`.
 For testing only: `--scale 0.2` (fewer trials), `--blocks 1 3` (only these blocks, in this order) and `--twice`
 (blocks again in mirror order). See `python3 mGLO_task.py --help`.
 
@@ -76,9 +86,9 @@ computer. At the end of the session the file is uploaded to this branch with the
 - full sessions (664 trials) go to [`mglo/data/`](data/);
 - test runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
 
-**At the end of the session, stay at the computer until the page says "Uploaded to GitHub".** macOS may show a
-pop-up asking whether `gh` may use your keychain (the saved GitHub sign-in): click **Allow** (or **Always Allow**,
-so it doesn't ask again). If nobody answers it, the upload gives up after about a minute.
+**At the end of the session, stay at the computer until the page says "Uploaded to GitHub".** If you skipped
+`--check`, macOS may show a pop-up asking whether `gh` may use your keychain (the saved GitHub sign-in): click
+**Always Allow**. If nobody answers it, the upload gives up after about a minute.
 
 If the upload fails (no internet, not signed in), the file is safe on the computer. Upload it later with:
 
@@ -107,10 +117,13 @@ Each file has one row per trial:
 
 - Run `python3 mGLO_task.py --participant <ID>` from `mglo/app/` **as a background process**, because a full
   session lasts about 40 minutes. Wait for it to exit; it exits by itself when the session ends.
-- **Before starting, check the upload will work:** run `gh auth status` (signed in to github.com?). Then tell the
-  student: at the end, while the data upload, macOS may show a pop-up asking whether `gh` may use its keychain
-  (the saved GitHub sign-in). They should click **Allow** (or **Always Allow**) and stay until the page says
-  "Uploaded to GitHub". You can't answer that pop-up for them.
+- **Before the first session, run `python3 mGLO_task.py --check`** from `mglo/app/` with the student at the
+  computer. First tell them: macOS may show a pop-up asking whether `gh` may use its keychain (the saved GitHub
+  sign-in); they should click **Always Allow**. You can't answer that pop-up for them. If it says they are not
+  signed in, ask them to run `gh auth login --hostname github.com --web --git-protocol https` in their own
+  Terminal window, then run `--check` again. Start the session only after it prints **All set**. If it says they
+  cannot upload, they send their GitHub username to the instructor.
+- At the end of the session, tell the student to stay until the page says "Uploaded to GitHub".
 - If the end screen or terminal says "Not uploaded" (for example "GitHub did not answer in time" because the
   pop-up wasn't answered), the data are still saved in `mglo/data/`. Ask the student to watch for the pop-up and
   run `python3 mGLO_task.py --upload` from `mglo/app/`; it uploads only files that aren't on GitHub yet.

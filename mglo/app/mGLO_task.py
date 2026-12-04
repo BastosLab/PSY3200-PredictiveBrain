@@ -116,6 +116,33 @@ def upload_all():
             print(f"NOT uploaded {f.name}: {e}")
 
 
+def check_upload():
+    """One-time check before the first session: signed in to GitHub, and allowed to upload to the class repository.
+    Uses the saved GitHub sign-in now, so a macOS keychain pop-up appears here, while the student is at the computer."""
+    if shutil.which("gh") is None:
+        sys.exit("NOT ready: the GitHub CLI (gh) is not installed. Get it from https://cli.github.com and run this again.")
+    print("Checking the GitHub sign-in. If macOS asks whether gh may use your keychain, click Always Allow.", flush=True)
+    try:
+        login = gh("api", "user", "--jq", ".login").strip()
+    except UploadError:
+        print("Not signed in. Your browser will open: copy the one-time code shown here, paste it on the GitHub page, "
+              "and authorize the GitHub CLI.", flush=True)
+        subprocess.run([shutil.which("gh"), "auth", "login", "--hostname", "github.com", "--web", "--git-protocol", "https"])
+        try:
+            login = gh("api", "user", "--jq", ".login").strip()
+        except UploadError as e:
+            sys.exit(f"NOT ready: still not signed in to GitHub ({e}). Run this again.")
+    print(f"Signed in as {login}")
+    try:
+        can_push = gh("api", f"repos/{REPO}", "--jq", ".permissions.push").strip() == "true"
+        gh("api", f"repos/{REPO}/branches/{BRANCH}", "--jq", ".name")
+    except UploadError as e:
+        sys.exit(f"NOT ready: could not reach {REPO} (branch {BRANCH}): {e}")
+    if not can_push:
+        sys.exit(f"NOT ready: {login} cannot upload to {REPO}. Send your GitHub username to the instructor.")
+    print(f"All set: your data will upload to {REPO} (branch {BRANCH}).")
+
+
 class TaskServer(ThreadingHTTPServer):
     daemon_threads = True
     last_saved = None
@@ -196,7 +223,10 @@ def main():
     parser.add_argument("--no-browser", action="store_true", help="don't open a browser, only print the address")
     parser.add_argument("--no-upload", action="store_true", help="don't upload the data file to the class repository")
     parser.add_argument("--upload", action="store_true", help="upload the data files that are not on GitHub yet, then exit")
+    parser.add_argument("--check", action="store_true", help="one-time check: sign in to GitHub and confirm the upload will work, then exit")
     args = parser.parse_args()
+    if args.check:
+        return check_upload()
     if args.upload:
         if not CLASS_LAYOUT:
             sys.exit("Uploading works only from the class repository (<project>/app/ next to <project>/data/).")
