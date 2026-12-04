@@ -1,0 +1,21 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
+UPLOADTEST,1,1,Dog + bark,1,True,1,AX AX AX,True,same,649,True,False
+UPLOADTEST,1,1,Dog + bark,2,True,1,AX AX AX,True,different,440,False,False
+UPLOADTEST,1,1,Dog + bark,3,False,1,AX AX AX,True,same,439,True,False
+UPLOADTEST,1,1,Dog + bark,4,False,1,AX AX AX,True,different,444,False,False
+UPLOADTEST,1,1,Dog + bark,5,False,4,AX AX BY,False,different,445,True,False
+UPLOADTEST,1,1,Dog + bark,6,False,1,AX AX AX,True,different,444,False,False
+UPLOADTEST,1,1,Dog + bark,7,False,3,AX AX BX,False,same,441,False,False
+UPLOADTEST,1,1,Dog + bark,8,False,1,AX AX AX,True,same,444,True,False
+UPLOADTEST,1,1,Dog + bark,9,False,11,AX AX OO,False,same,440,False,False
+UPLOADTEST,1,1,Dog + bark,10,False,1,AX AX AX,True,same,441,True,False
+UPLOADTEST,1,1,Dog + bark,11,False,10,AX AX OX,False,same,445,False,False
+UPLOADTEST,1,1,Dog + bark,12,False,1,AX AX AX,True,same,445,True,False
+UPLOADTEST,1,1,Dog + bark,13,False,9,AX AX AO,False,same,442,False,False
+UPLOADTEST,1,1,Dog + bark,14,False,1,AX AX AX,True,same,444,True,False
+UPLOADTEST,1,1,Dog + bark,15,False,1,AX AX AX,True,same,441,True,False
+UPLOADTEST,1,1,Dog + bark,16,False,1,AX AX AX,True,same,445,True,False
+UPLOADTEST,1,1,Dog + bark,17,False,1,AX AX AX,True,same,441,True,False
+UPLOADTEST,1,1,Dog + bark,18,False,1,AX AX AX,True,different,444,False,False
+UPLOADTEST,1,1,Dog + bark,19,False,1,AX AX AX,True,same,440,True,False
+UPLOADTEST,1,1,Dog + bark,20,False,2,AX AX AY,False,different,441,True,False
