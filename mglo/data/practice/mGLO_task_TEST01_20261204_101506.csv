@@ -1,0 +1,8 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
+TEST01,1,6,Meow only,1,True,24,Y Y Y,True,same,513,True,False
+TEST01,1,6,Meow only,2,True,24,Y Y Y,True,same,539,True,False
+TEST01,1,6,Meow only,3,False,24,Y Y Y,True,same,695,True,False
+TEST01,1,6,Meow only,4,False,24,Y Y Y,True,same,679,True,False
+TEST01,1,6,Meow only,5,False,24,Y Y Y,True,same,587,True,False
+TEST01,1,6,Meow only,6,False,26,Y Y O,False,different,1430,True,False
+TEST01,1,6,Meow only,7,False,25,Y Y X,False,same,755,False,False
