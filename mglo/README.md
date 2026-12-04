@@ -29,7 +29,7 @@ on for 450 ms, and the items start 900 ms apart. After the third item the partic
 Two answer boxes under the picture turn dark when an answer is allowed. The task waits for F or J. The chosen box
 lights up blue, and the dot turns green (correct) or red (wrong).
 
-There are six blocks, run in a random order. Each block starts with 20 trials of the normal sequence. After
+There are six blocks. Each participant does every block once, in a new random order. Each block starts with 20 trials of the normal sequence. After
 those, the third item is sometimes different or missing.
 
 | Block | Normal sequence (standard) | Deviants (10 trials each) |
@@ -41,8 +41,7 @@ those, the third item is sometimes different or missing.
 | 5 Bark only | bark ×3 (46 trials) | meow, nothing |
 | 6 Meow only | meow ×3 (46 trials) | bark, nothing |
 
-In total there are 664 trials, about **43 minutes**. The practice version has about a fifth of the trials and
-takes about 9 minutes.
+Everyone does the full session: 664 trials, about **43 minutes**.
 
 ## How to run it
 
@@ -57,24 +56,25 @@ python3 mGLO_task.py
 On Windows, use `py mGLO_task.py`. Chrome opens the start page. If it doesn't, copy the address printed in the
 terminal (like `http://localhost:8000/`) into Chrome.
 
-1. Type a participant code (e.g. `P01`; **never your real name**, because this repository is public), choose
-   **Full session** or **Short practice**, and click **Start**.
+1. Type a participant ID (e.g. `P01`; **never your real name**, because this repository is public) and click
+   **Start**. A sound check plays a bark and a meow (P plays them again); press **SPACE** once you hear them clearly.
 2. Each block starts with a **New block** page that plays the block's correct sequence (**R** plays it again). Press **SPACE** to begin the block.
 3. Keep your eyes on the dot and answer each trial with **F** or **J**. **ESC** stops the task; everything
    recorded so far is kept.
 4. Leave the terminal open and the tab open until the page says **Uploaded to GitHub** (or why not). The program
    then stops by itself.
 
-Options: `--participant P01`, `--scale 0.2` (practice), `--blocks 1 3` (only these blocks, in this order),
-`--twice` (all blocks again in mirror order), `--no-browser`, `--port 9000`, `--no-upload`. See `python3 mGLO_task.py --help`.
+Options: `--participant P01` (fills in the ID), `--no-browser`, `--port 9000`, `--no-upload`.
+For testing only: `--scale 0.2` (fewer trials), `--blocks 1 3` (only these blocks, in this order) and `--twice`
+(blocks again in mirror order). See `python3 mGLO_task.py --help`.
 
 ## The data
 
-The data are saved after every trial to `mglo/data/mGLO_task_<code>_<date>_<time>.csv` on the participant's
+The data are saved after every trial to `mglo/data/mGLO_task_<ID>_<date>_<time>.csv` on the participant's
 computer. At the end of the session the file is uploaded to this branch with the participant's own GitHub login:
 
 - full sessions (664 trials) go to [`mglo/data/`](data/);
-- practice runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
+- test runs and sessions stopped early go to [`mglo/data/practice/`](data/practice/).
 
 If the upload fails (no internet, not signed in), the file is safe on the computer. Upload it later with:
 
@@ -88,7 +88,7 @@ Each file has one row per trial:
 
 | Column | Meaning |
 |---|---|
-| participant | participant code |
+| participant | participant ID (e.g. P01) |
 | block_order, block, block_name | position in the session, block number (1-6) and name |
 | trial | trial number within the block |
 | habituation | True for the first 20 trials of each block (always the normal sequence) |
@@ -101,10 +101,10 @@ Each file has one row per trial:
 
 ## For an AI assistant (Claude Code) running this for a student
 
-- Run `python3 mGLO_task.py --participant <code>` from `mglo/app/` **as a background process**, because a full
+- Run `python3 mGLO_task.py --participant <ID>` from `mglo/app/` **as a background process**, because a full
   session lasts about 43 minutes. Wait for it to exit; it exits by itself when the session ends.
-- Use a participant code, not the student's name. The student does the task themselves in Chrome: do not answer
-  for them.
+- Use a participant ID (ask the student which one), never their real name. The student does the task themselves
+  in Chrome: do not answer for them.
 - Don't change the task's code. If Chrome doesn't open, give the student the printed `http://localhost:...`
   address. If the port is busy, the script picks the next free port.
 - The data file appears in `mglo/data/` and is uploaded by the task at the end. The page and the terminal say
