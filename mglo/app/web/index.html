@@ -172,13 +172,12 @@ function roundRect(x, y, w, h, r, fill) {
   if (fill) g.fill(); else g.stroke();
 }
 function draw(opts = {}) {
-  // picture: "A"/"B"/null; normalLabel: habituation text; dot: fixation colour (null = none);
+  // picture: "A"/"B"/null; dot: fixation colour (null = none);
   // active: answer boxes dark (waiting for an answer); chosen: "same"/"different" box filled blue
-  const { picture = null, normalLabel = false, dot = "#000", active = false, chosen = null } = opts;
+  const { picture = null, dot = "#000", active = false, chosen = null } = opts;
   redraw = () => draw(opts);
   const cx = W / 2, cy = H / 2, p = S.imagePx * k, o = S.outline, c = S.choice;
   g.fillStyle = S.background; g.fillRect(0, 0, W, H);
-  if (normalLabel) text("This is the normal sequence", Math.round(34 * k), cy - p / 2 - 40 * k, "bold");
   if (picture) g.drawImage(pictures[picture], cx - p / 2, cy - p / 2, p, p);
   const size = p + 2 * (o.gap + o.width);
   g.strokeStyle = o.color; g.lineWidth = o.width;
@@ -255,7 +254,7 @@ function runTrial(condition, habituation) {
       const t = now - t0;
       if (answer !== null) { finish({ answer, rt, focusLost }); return; }   // no time limit: wait for F or J
       const shown = seq.findIndex(([p], i) => p && t >= onsets[i] && t < onsets[i] + S.stimMs);
-      draw({ picture: shown >= 0 ? seq[shown][0] : null, normalLabel: habituation, active: t >= onsets[2] });
+      draw({ picture: shown >= 0 ? seq[shown][0] : null, active: t >= onsets[2] });
       requestAnimationFrame(frame);
     };
     requestAnimationFrame(frame);
@@ -292,9 +291,8 @@ async function runSession(participant, blocks, scale) {
   for (let ib = 0; ib < blocks.length && !aborted; ib++) {
     const block = blocks[ib], [name, standard] = BLOCKS[block];
     message([[`Block ${ib + 1} of ${blocks.length}: ${name}`, 40, true],
-             [`Normal sequence:  ${describe(standard)}`, 24],
-             ["The first trials show the normal sequence. After that, the third item is sometimes different or missing.", 22],
-             ["Keep your eyes on the dot.  After the third item:  F = same,  J = different or missing", 22],
+             [`Normal:  ${items(standard)[0].split("").map(x => NAMES[x]).join(" + ")},  3 times`, 26],
+             ["F = same     J = different or missing", 26],
              ["Press SPACE to start", 24, true]]);
     await waitForSpace();
     const trials = blockTrials(block, scale);
@@ -308,7 +306,7 @@ async function runSession(participant, blocks, scale) {
                   response: res.answer, rt_ms_from_stim3: Math.round(res.rt),
                   correct: correct ? "True" : "False", focus_lost: res.focusLost ? "True" : "False" });
       save();                                                // nothing is lost if the page closes
-      draw({ dot: correct ? "rgb(0, 170, 0)" : "rgb(210, 0, 0)", normalLabel: habituation, chosen: res.answer });
+      draw({ dot: correct ? "rgb(0, 170, 0)" : "rgb(210, 0, 0)", chosen: res.answer });
       await wait(S.feedbackMs);
       if (aborted) break;
       draw({ dot: null });

@@ -20,7 +20,7 @@ lights up blue and the dot turns green (correct) or red (wrong). Six blocks in a
     4  cat picture  standard B B B x46;  B B A, B B O x10 each
     5  bark         standard X X X x46;  X X Y, X X O x10 each
     6  meow         standard Y Y Y x46;  Y Y X, Y Y O x10 each
-Each block starts with 20 standards labelled as the normal sequence. 664 trials, about 43 min.
+Each block starts with 20 standards in a row. 664 trials, about 43 min.
 
 Run (from this folder):
       python mGLO_task.py                     opens the start page (participant ID, full session or practice)

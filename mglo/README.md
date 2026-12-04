@@ -29,8 +29,8 @@ on for 450 ms, and the items start 900 ms apart. After the third item the partic
 Two answer boxes under the picture turn dark when an answer is allowed. The task waits for F or J. The chosen box
 lights up blue, and the dot turns green (correct) or red (wrong).
 
-There are six blocks, run in a random order. Each block starts with 20 trials labelled "This is the normal
-sequence". After those, the third item is sometimes different or missing.
+There are six blocks, run in a random order. Each block starts with 20 trials of the normal sequence. After
+those, the third item is sometimes different or missing.
 
 | Block | Normal sequence (standard) | Deviants (10 trials each) |
 |---|---|---|
@@ -91,7 +91,7 @@ Each file has one row per trial:
 | participant | participant code |
 | block_order, block, block_name | position in the session, block number (1-6) and name |
 | trial | trial number within the block |
-| habituation | True for the first 20 "normal sequence" trials of each block |
+| habituation | True for the first 20 trials of each block (always the normal sequence) |
 | condition, sequence | condition number and stimuli (A = dog picture, B = cat picture, X = bark, Y = meow, O = nothing) |
 | standard | True if the third item matched the normal sequence |
 | response | same (F) or different (J) |
