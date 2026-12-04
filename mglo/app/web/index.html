@@ -38,8 +38,7 @@
 <div class="card" id="setup">
   <h1>mGLO task</h1>
   <p class="muted">You will see a dog or cat picture and/or hear a bark or meow, three times in a row.
-    After the third item, press <b>F</b> if it was the same as the normal sequence, or <b>J</b> if something was different or missing.
-    Two answer boxes under the picture turn dark when you can answer; your choice lights up blue.</p>
+    After the third item, press <b>F</b> if it was the same as the normal sequence, or <b>J</b> if something was different or missing.</p>
 
   <label for="pid">Participant ID</label>
   <input type="text" id="pid" placeholder="e.g. P01" autocomplete="off" maxlength="20">
@@ -173,8 +172,9 @@ function roundRect(x, y, w, h, r, fill) {
 }
 function draw(opts = {}) {
   // picture: "A"/"B"/null; dot: fixation colour (null = none);
-  // active: answer boxes dark (waiting for an answer); chosen: "same"/"different" box filled blue
-  const { picture = null, dot = "#000", active = false, chosen = null } = opts;
+  // active: answer boxes dark (waiting for an answer); chosen: "same"/"different" box filled blue;
+  // header: line above the frame; footer: lines below the frame instead of the answer boxes (block introduction)
+  const { picture = null, dot = "#000", active = false, chosen = null, header = null, footer = null } = opts;
   redraw = () => draw(opts);
   const cx = W / 2, cy = H / 2, p = S.imagePx * k, o = S.outline, c = S.choice;
   g.fillStyle = S.background; g.fillRect(0, 0, W, H);
@@ -186,7 +186,9 @@ function draw(opts = {}) {
     g.beginPath(); g.arc(cx, cy, 8, 0, 2 * Math.PI); g.fillStyle = "#fff"; g.fill();
     g.beginPath(); g.arc(cx, cy, 6, 0, 2 * Math.PI); g.fillStyle = dot; g.fill();
   }
+  if (header) text(header, Math.round(32 * k), cy - size / 2 - 40 * k, "bold");
   const bw = c.width * k, bh = c.height * k, top = cy + size / 2 + c.below * k;
+  if (footer) { footer.forEach(([t, bold], i) => text(t, Math.round(24 * k), top + 15 * k + 40 * k * i, bold ? "bold" : "normal")); return; }
   [["F", "same"], ["J", "different or missing"]].forEach(([key, label], i) => {
     const bx = cx + (i - 0.5) * (bw + c.gap * k) - bw / 2;
     const picked = chosen === (key === "F" ? "same" : "different");
@@ -216,14 +218,54 @@ window.addEventListener("keydown", e => {
   }
   if (onKey) onKey(e);
 });
-const waitForSpace = () => new Promise(resolve => {
+const waitForKey = codes => new Promise(resolve => {   // resolves with the key's code (undefined if ESC stopped the task)
   abortWaiters.push(resolve);
-  onKey = e => { if (e.code === "Space") { onKey = null; resolve(); } };
+  onKey = e => { if (codes.includes(e.code)) { onKey = null; abortWaiters = abortWaiters.filter(f => f !== resolve); resolve(e.code); } };
 });
 const wait = ms => new Promise(r => setTimeout(r, ms));
 let focusLost = false;
 window.addEventListener("blur", () => { focusLost = true; });
 document.addEventListener("visibilitychange", () => { if (document.hidden) focusLost = true; });
+
+// ---------- block introduction: play the normal sequence once (no answer) ----------
+function showSequence(condition, header) {
+  return new Promise(resolve => {
+    const seq = stimuli(condition);
+    const onsets = [0, 1, 2].map(i => 800 + i * S.soaMs), end = onsets[2] + S.stimMs + 400;
+    const lead = 0.05, audioT0 = audio.currentTime + lead, t0 = performance.now() + lead * 1000;
+    scheduled = [];
+    seq.forEach(([, s], i) => {
+      if (!s) return;
+      const src = audio.createBufferSource(); src.buffer = sounds[s]; src.connect(audio.destination);
+      src.start(audioT0 + onsets[i] / 1000); scheduled.push(src);
+    });
+    const done = () => { abortWaiters = abortWaiters.filter(f => f !== done); resolve(); };
+    abortWaiters.push(done);
+    const frame = now => {
+      if (aborted) return;
+      const t = now - t0;
+      if (t >= end) { done(); return; }
+      const shown = seq.findIndex(([p], i) => p && t >= onsets[i] && t < onsets[i] + S.stimMs);
+      draw({ picture: shown >= 0 ? seq[shown][0] : null, header, footer: [] });
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  });
+}
+
+async function blockIntro(ib, nBlocks, block) {
+  const [name, standard] = BLOCKS[block];
+  message([[`New block (${ib + 1} of ${nBlocks}): ${name}`, 40, true],
+           ["First, here is the correct sequence for this block.", 26],
+           ["Press SPACE to see it", 24, true]]);
+  if (!await waitForKey(["Space"])) return;
+  const header = "This is the correct sequence";
+  do {
+    await showSequence(standard, header);
+    if (aborted) return;
+    draw({ header, dot: null, footer: [["F = same as this     J = different or missing"], ["SPACE = start the block     R = see it again", true]] });
+  } while (await waitForKey(["Space", "KeyR"]) === "KeyR");
+}
 
 // ---------- one trial ----------
 function runTrial(condition, habituation) {
@@ -289,12 +331,9 @@ async function runSession(participant, blocks, scale) {
   running = true; aborted = false; rows = [];
   fileName = `mGLO_task_${participant}_${stamp()}.csv`;
   for (let ib = 0; ib < blocks.length && !aborted; ib++) {
-    const block = blocks[ib], [name, standard] = BLOCKS[block];
-    message([[`Block ${ib + 1} of ${blocks.length}: ${name}`, 40, true],
-             [`Normal:  ${items(standard)[0].split("").map(x => NAMES[x]).join(" + ")},  3 times`, 26],
-             ["F = same     J = different or missing", 26],
-             ["Press SPACE to start", 24, true]]);
-    await waitForSpace();
+    const block = blocks[ib], [name] = BLOCKS[block];
+    await blockIntro(ib, blocks.length, block);
+    if (aborted) break;
     const trials = blockTrials(block, scale);
     for (let it = 0; it < trials.length && !aborted; it++) {
       const [condition, habituation] = trials[it];

@@ -59,7 +59,7 @@ terminal (like `http://localhost:8000/`) into Chrome.
 
 1. Type a participant code (e.g. `P01`; **never your real name**, because this repository is public), choose
    **Full session** or **Short practice**, and click **Start**.
-2. Each block starts with an instruction screen. Press **SPACE** to begin it.
+2. Each block starts with a **New block** page that plays the block's correct sequence (**R** plays it again). Press **SPACE** to begin the block.
 3. Keep your eyes on the dot and answer each trial with **F** or **J**. **ESC** stops the task; everything
    recorded so far is kept.
 4. Leave the terminal open and the tab open until the page says **Uploaded to GitHub** (or why not). The program
