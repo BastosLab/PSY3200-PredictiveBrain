@@ -1,0 +1,15 @@
+Stimulus files, downloaded from Wikimedia Commons on 2026-12-03 (same as ../../mGLO-PyGame/stimuli).
+
+dog.jpg             Cropped around the face and resized to 800 x 800 from
+                    "Picography-shiba-inu-dog-forest-walk-sm-1.jpg" by Picography. License: CC0.
+                    https://commons.wikimedia.org/wiki/File:Picography-shiba-inu-dog-forest-walk-sm-1.jpg
+cat.jpg             Cropped and resized to 800 x 800 from "Domestic shorthair cat portrait in grass.jpg"
+                    (photo from pixnio.com). License: CC0.
+                    https://commons.wikimedia.org/wiki/File:Domestic_shorthair_cat_portrait_in_grass.jpg
+dog_bark.ogg        "Barking of a dog.ogg" by Amada44. License: CC BY-SA 3.0 (credit the author if shown publicly).
+                    https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg
+cat_meow_silas.ogg  "Meow.ogg", the cat Silas, by Dan Crosby. License: CC BY-SA 3.0 (credit the author if shown publicly).
+                    https://commons.wikimedia.org/wiki/File:Meow.ogg
+
+The task itself uses copies of these files embedded in ../stimuli.js. If you replace a file here,
+stimuli.js has to be regenerated.

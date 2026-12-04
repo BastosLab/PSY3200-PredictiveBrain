@@ -1,4 +1,4 @@
-# mglo
+# mglo: multisensory global-local oddball
 
 Final project for PSY 3200, The Predictive Brain (Vanderbilt, Fall 2026).
 
@@ -6,7 +6,99 @@ Final project for PSY 3200, The Predictive Brain (Vanderbilt, Fall 2026).
 
 | Folder | What goes in it |
 |---|---|
-| [`app/`](app/) | All the code and files needed to run the app |
-| [`data/`](data/) | Data the app collects (CSV files etc.) |
+| [`app/`](app/) | The task: `mGLO_task.py` and the `web/` folder it shows in the browser |
+| [`data/`](data/) | One CSV file per session, saved by the task |
 
-Describe the project here: the question, what a participant does, and how to run the app.
+## The question
+
+The brain predicts what comes next, and a prediction error is the response to a surprise. This task asks
+whether we predict **across the senses**. If you expect a dog *with* a bark, is a cat picture with a bark
+surprising? Is a missing sound (an **omission**) surprising, even though nothing happens? Is a "cat + bark"
+mismatch more surprising than a missing sound?
+
+It is a human version of the monkey **mGLO** task (multisensory global-local oddball).
+
+## What a participant does
+
+Each trial shows a dog or cat **picture** and/or plays a **bark** or **meow**, three times in a row. Each item is
+on for 450 ms, and the items start 900 ms apart. After the third item the participant answers:
+
+- **F** = the same as the block's normal sequence
+- **J** = something was different or missing
+
+Two answer boxes under the picture turn dark when an answer is allowed. The task waits for F or J. The chosen box
+lights up blue, and the dot turns green (correct) or red (wrong).
+
+There are six blocks, run in a random order. Each block starts with 20 trials labelled "This is the normal
+sequence". After those, the third item is sometimes different or missing.
+
+| Block | Normal sequence (standard) | Deviants (10 trials each) |
+|---|---|---|
+| 1 Dog + bark | dog+bark ×3 (140 trials) | third item: dog+meow, cat+bark, cat+meow, dog only, bark only, nothing |
+| 2 Cat + meow | cat+meow ×3 (140 trials) | third item: cat+bark, dog+meow, dog+bark, cat only, meow only, nothing |
+| 3 Dog picture only | dog ×3 (46 trials) | cat, nothing |
+| 4 Cat picture only | cat ×3 (46 trials) | dog, nothing |
+| 5 Bark only | bark ×3 (46 trials) | meow, nothing |
+| 6 Meow only | meow ×3 (46 trials) | bark, nothing |
+
+In total there are 664 trials, about **43 minutes**. The practice version has about a fifth of the trials and
+takes about 9 minutes.
+
+## How to run it
+
+You need **Python 3.9 or newer** (no extra packages), **Google Chrome**, sound (headphones are best) and a keyboard.
+
+```
+cd mglo/app
+python3 mGLO_task.py
+```
+
+On Windows, use `py mGLO_task.py`. Chrome opens the start page. If it doesn't, copy the address printed in the
+terminal (like `http://localhost:8000/`) into Chrome.
+
+1. Type a participant code (e.g. `P01`; **never your real name**, because this repository is public), choose
+   **Full session** or **Short practice**, and click **Start**.
+2. Each block starts with an instruction screen. Press **SPACE** to begin it.
+3. Keep your eyes on the dot and answer each trial with **F** or **J**. **ESC** stops the task; everything
+   recorded so far is kept.
+4. Leave the terminal open until the page says **Done - thank you!**. The program then stops by itself.
+
+Options: `--participant P01`, `--scale 0.2` (practice), `--blocks 1 3` (only these blocks, in this order),
+`--twice` (all blocks again in mirror order), `--no-browser`, `--port 9000`. See `python3 mGLO_task.py --help`.
+
+## The data
+
+The data are saved after every trial to `mglo/data/mGLO_task_<code>_<date>_<time>.csv`, one row per trial:
+
+| Column | Meaning |
+|---|---|
+| participant | participant code |
+| block_order, block, block_name | position in the session, block number (1-6) and name |
+| trial | trial number within the block |
+| habituation | True for the first 20 "normal sequence" trials of each block |
+| condition, sequence | condition number and stimuli (A = dog picture, B = cat picture, X = bark, Y = meow, O = nothing) |
+| standard | True if the third item matched the normal sequence |
+| response | same (F) or different (J) |
+| rt_ms_from_stim3 | reaction time in ms from the third item's onset (for a missing item: from when it would have appeared) |
+| correct | True or False |
+| focus_lost | True if the participant switched to another window or tab during the trial |
+
+## For an AI assistant (Claude Code) running this for a student
+
+- Run `python3 mGLO_task.py --participant <code>` from `mglo/app/` **as a background process**, because a full
+  session lasts about 43 minutes. Wait for it to exit; it exits by itself when the session ends.
+- Use a participant code, not the student's name. The student does the task themselves in Chrome: do not answer
+  for them.
+- Don't change the task's code. If Chrome doesn't open, give the student the printed `http://localhost:...`
+  address. If the port is busy, the script picks the next free port.
+- The data file appears in `mglo/data/`. Uploading it to GitHub means pushing to the `final-mglo` branch only.
+
+## Credits
+
+Stimuli are from Wikimedia Commons:
+- dog photo by Picography (CC0);
+- cat photo via pixnio (CC0);
+- dog bark by Amada44 (CC BY-SA 3.0);
+- cat meow "Silas" by Dan Crosby (CC BY-SA 3.0).
+
+The pictures were cropped and the sounds shortened. See [`app/web/stimuli/CREDITS.txt`](app/web/stimuli/CREDITS.txt).
