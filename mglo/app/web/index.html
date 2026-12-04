@@ -66,9 +66,6 @@
 <script src="stimuli.js"></script>
 <script>
 "use strict";
-// false: run by mGLO_task.py, which saves (and uploads) the data. true: the stand-alone web copy (GitHub Pages),
-// which has no Python program behind it, so the data file is downloaded at the end instead.
-const STANDALONE = false;
 
 // ---------- settings (same as the pygame version) ----------
 const S = {
@@ -327,7 +324,6 @@ let saving = Promise.resolve();
 function save() {   // after every trial: send the whole CSV to mGLO_task.py (relative address, so it also works behind a cloud proxy)
   const body = JSON.stringify({ file: fileName, csv: toCsv() });
   try { localStorage.setItem("mGLO_last_session", JSON.stringify({ fileName, csv: toCsv() })); } catch (_) {}   // backup copy
-  if (STANDALONE) return saving;
   saving = saving.then(() => fetch("save", { method: "POST", headers: { "Content-Type": "application/json" }, body })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .then(j => { savedPath = j.saved; serverOk = true; })
@@ -373,10 +369,6 @@ async function runSession(participant, blocks, scale) {
     `${done.filter(r => r.correct === "True").length} of ${done.length} correct (not counting the first trials of each block).`);
   const info = document.getElementById("saveinfo");
   if (!rows.length) info.textContent = "";
-  else if (STANDALONE) {
-    info.textContent = `Your data file (${fileName}) has been downloaded to your Downloads folder. Please send it to the experimenter.`;
-    download(fileName, toCsv());
-  }
   else if (serverOk && savedPath) info.textContent = `Your data are saved in ${savedPath}. `;
   else {
     info.textContent = "The data could not be saved by the Python program, so they were downloaded to your Downloads folder instead (" + fileName + "). Please send that file to the experimenter.";
@@ -384,7 +376,6 @@ async function runSession(participant, blocks, scale) {
   }
   document.getElementById("end").style.display = "block";
   const up = document.getElementById("uploadinfo");
-  if (STANDALONE) { up.textContent = "You can close this tab."; return; }
   if (serverOk && savedPath) up.textContent = "Uploading the data to GitHub... please keep this tab open.";
   fetch("done", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" })
     .then(r => r.json()).then(j => { up.textContent = (j.upload ? j.upload + " " : "") + "You can close this tab."; })

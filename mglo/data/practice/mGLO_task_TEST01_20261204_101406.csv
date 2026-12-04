@@ -1,8 +1,0 @@
-participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
-TEST01,1,5,Bark only,1,True,21,X X X,True,same,1048,True,False
-TEST01,1,5,Bark only,2,True,21,X X X,True,same,1186,True,False
-TEST01,1,5,Bark only,3,False,21,X X X,True,same,961,True,False
-TEST01,1,5,Bark only,4,False,22,X X Y,False,different,1374,True,False
-TEST01,1,5,Bark only,5,False,21,X X X,True,same,661,True,False
-TEST01,1,5,Bark only,6,False,23,X X O,False,different,750,True,False
-TEST01,1,5,Bark only,7,False,21,X X X,True,same,732,True,False

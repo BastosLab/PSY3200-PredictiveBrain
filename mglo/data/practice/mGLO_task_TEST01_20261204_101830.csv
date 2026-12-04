@@ -1,4 +1,0 @@
-participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
-TEST01,1,4,Cat picture only,1,True,18,B B B,True,same,405,True,False
-TEST01,1,4,Cat picture only,2,False,19,B B A,False,same,329,False,False
-TEST01,1,4,Cat picture only,3,False,20,B B O,False,same,355,False,False
