@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Syllable perception study</title>
+<style>
+  :root { --bg:#1e1e1e; --fg:#eeeeee; --muted:#9a9a9a; --accent:#4f8fd8; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+               font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .screen { display:none; position:fixed; inset:0; flex-direction:column;
+            align-items:center; justify-content:center; text-align:center; padding:2rem; }
+  .screen.on { display:flex; }
+  h1 { font-weight:600; font-size:1.8rem; margin:0 0 1rem; }
+  p  { font-size:1.15rem; line-height:1.55; max-width:44rem; margin:.4rem 0; }
+  .muted { color:var(--muted); font-size:.95rem; }
+  .key { display:inline-block; border:1px solid #777; border-radius:5px; padding:0 .45em;
+         font-family:ui-monospace,Consolas,monospace; background:#2b2b2b; }
+  form { display:grid; grid-template-columns: max-content 18rem; gap:.8rem 1rem;
+         align-items:center; text-align:left; margin:1rem 0; }
+  label { font-size:1.05rem; }
+  input, select { font-size:1.05rem; padding:.4rem .5rem; border-radius:6px;
+                  border:1px solid #555; background:#2b2b2b; color:var(--fg); }
+  button { font-size:1.1rem; padding:.7rem 1.6rem; border-radius:8px; border:0;
+           background:var(--accent); color:#fff; cursor:pointer; margin:.5rem; }
+  button.secondary { background:#444; }
+  button:disabled { opacity:.45; cursor:default; }
+  #stage { width:960px; max-width:92vw; aspect-ratio:3/1; position:relative; background:#000; }
+  #stage video { position:absolute; inset:0; width:100%; height:100%; display:none; }
+  #stage video.show { display:block; }
+  #fix { font-size:3rem; color:#ddd; }
+  .choices { display:flex; gap:3rem; margin-top:2rem; }
+  .choice { min-width:11rem; font-size:2.2rem; padding:1.1rem 2rem; background:#333;
+            border:2px solid #666; }
+  .choice:hover { border-color:var(--accent); }
+  .choice small { display:block; font-size:.9rem; color:var(--muted); margin-top:.3rem; }
+  #question { font-size:1.6rem; margin:0; }
+  #progress { position:fixed; bottom:12px; right:16px; font-size:.85rem; color:#666; }
+  #loadbar { width:22rem; height:8px; background:#333; border-radius:4px; overflow:hidden; margin:1rem; }
+  #loadbar div { height:100%; width:0; background:var(--accent); transition:width .2s; }
+</style>
+</head>
+<body>
+
+<!-- 1. participant info -->
+<div class="screen on" id="s-info">
+  <h1>Syllable perception study</h1>
+  <p class="muted">Please use headphones or good speakers, in a quiet room.</p>
+  <form id="infoForm" onsubmit="return false">
+    <label for="pid">Participant ID</label>
+    <input id="pid" required autocomplete="off" placeholder="a code, e.g. P01 (not a name)">
+    <label for="lang">Native language(s)</label>
+    <select id="lang" required>
+      <option value="">choose…</option>
+      <option>English</option>
+      <option>Mandarin Chinese</option>
+      <option>English and Mandarin (both from childhood)</option>
+      <option>Other</option>
+    </select>
+    <label for="mand">Mandarin ability</label>
+    <select id="mand" required>
+      <option value="">choose…</option>
+      <option>None</option>
+      <option>Beginner</option>
+      <option>Intermediate</option>
+      <option>Fluent / native</option>
+    </select>
+  </form>
+  <div id="loadbar"><div></div></div>
+  <p class="muted" id="loadmsg">Loading videos…</p>
+  <button id="startBtn" disabled>Continue</button>
+  <div id="recover" style="display:none">
+    <p class="muted">An unfinished session was found in this browser.</p>
+    <button class="secondary" id="recoverBtn">Download its data</button>
+  </div>
+</div>
+
+<!-- 2. sound check -->
+<div class="screen" id="s-sound">
+  <h1>Sound check</h1>
+  <p>Press <b>Play</b> to hear a short example. Adjust your volume so the voice is
+     clear and comfortable.</p>
+  <div><button class="secondary" id="playTest">Play</button>
+       <button id="soundOk">Sounds good</button></div>
+</div>
+
+<!-- 3. instructions -->
+<div class="screen" id="s-instr">
+  <h1>Instructions</h1>
+  <p>On each trial you will see and hear a short video of a person saying a syllable.</p>
+  <p>Watch the face and listen carefully. After each video you will be asked
+     <b>"What sound is presented here?"</b> Choose one of the two syllables.</p>
+  <p>Press <span class="key">←</span> for the left answer or <span class="key">→</span> for the
+     right answer (you can also click). If you are not sure, go with your first impression.</p>
+  <p>There are <b id="nBlocks">4</b> parts, each with its own pair of syllables.
+     You can rest between parts. The whole study takes about <b id="estMin">25</b> minutes.</p>
+  <p class="muted">Press <span class="key">Esc</span> at any time to stop.</p>
+  <button id="instrOk">Start</button>
+</div>
+
+<!-- 4. block start / break -->
+<div class="screen" id="s-block">
+  <h1 id="blockTitle">Part 1 of 4</h1>
+  <p id="blockRest" class="muted"></p>
+  <p>In this part the answer options are:</p>
+  <div class="choices" style="pointer-events:none">
+    <div class="choice" id="bl-left"></div><div class="choice" id="bl-right"></div>
+  </div>
+  <p style="margin-top:2rem">Press <span class="key">Space</span> when you are ready.</p>
+</div>
+
+<!-- 5. trial -->
+<div class="screen" id="s-trial">
+  <div id="stage"><div id="fix" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">+</div></div>
+</div>
+
+<!-- 6. response -->
+<div class="screen" id="s-resp">
+  <p id="question">What sound is presented here?</p>
+  <div class="choices">
+    <button class="choice" id="optL"></button>
+    <button class="choice" id="optR"></button>
+  </div>
+  <p class="muted" style="margin-top:1.5rem"><span class="key">←</span> left &nbsp;&nbsp; <span class="key">→</span> right</p>
+</div>
+
+<!-- 7. end -->
+<div class="screen" id="s-end">
+  <h1 id="endTitle">Finished — thank you!</h1>
+  <p id="endMsg">Your responses have been saved as a CSV file in your Downloads folder.</p>
+  <button class="secondary" id="againBtn">Download the data again</button>
+</div>
+
+<div id="progress"></div>
+
+<script src="stimuli/stimuli.js"></script>
+<script>
+"use strict";
+/* ------------------------------------------------------------------ settings
+   URL options (add after index.html, e.g. index.html?reps=20):
+     reps=N     repetitions of each of the 4 trial types per block (default 24 -> 96/block)
+     blocks=N   use only the first N blocks of the random order (testing)
+     auto=1     answer randomly by itself (testing only; marked in the data)            */
+const Q = new URLSearchParams(location.search);
+const REPS   = Math.max(1, parseInt(Q.get("reps") || "24", 10));
+const NBLK   = Math.min(4, Math.max(1, parseInt(Q.get("blocks") || "4", 10)));
+const AUTO   = Q.get("auto") === "1";
+const FIX_MS = [400, 700];   // fixation cross, jittered
+const ITI_MS = 300;          // blank after response
+const STORE  = "mcgurk_unfinished";
+
+const S = window.STIMULI;
+const $ = id => document.getElementById(id);
+
+/* ------------------------------------------------------------------ helpers */
+function show(id){ document.querySelectorAll(".screen").forEach(e=>e.classList.toggle("on", e.id===id)); }
+function rand(a,b){ return a + Math.random()*(b-a); }
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function sleep(ms){ return new Promise(r=>setTimeout(r, ms)); }
+function stamp(){ const d=new Date(), p=n=>String(n).padStart(2,"0");
+  return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}_${p(d.getHours())}-${p(d.getMinutes())}-${p(d.getSeconds())}`; }
+
+/* shuffle so the same clip never appears twice in a row */
+function shuffleNoRepeat(list){
+  for(let attempt=0; attempt<500; attempt++){
+    shuffle(list);
+    if(list.every((t,i)=> i===0 || t.file !== list[i-1].file)) return list;
+  }
+  return list;
+}
+
+/* ------------------------------------------------------------------ preload videos
+   All clips are fetched into memory once (blob URLs) and played through ONE video
+   element: browsers limit how many audio-capable players can exist at once.
+   If fetch is blocked (page opened straight from disk, file://) we fall back to
+   the file paths, which are read from the local disk anyway.                    */
+const clipURL = {};
+let player = null;
+async function preload(){
+  player = document.createElement("video");
+  player.playsInline = true; player.preload = "auto";
+  $("stage").appendChild(player);
+  const files = S.stimuli.map(s=>s.file);
+  let done = 0;
+  const tick = () => { done++; $("loadbar").firstElementChild.style.width = (100*done/files.length)+"%"; };
+  try {
+    await Promise.all(files.map(async f => {
+      const r = await fetch("stimuli/" + f);
+      if(!r.ok) throw new Error("Could not load " + f);
+      clipURL[f] = URL.createObjectURL(await r.blob()); tick();
+    }));
+  } catch(e){
+    if(location.protocol !== "file:") throw e;
+    files.forEach(f => { clipURL[f] = "stimuli/" + f; });
+  }
+  // check that the first clip actually decodes
+  await loadClip(files[0]);
+}
+function loadClip(file){
+  return new Promise((resolve, reject) => {
+    const ok = () => { cleanup(); resolve(); };
+    const bad = () => { cleanup(); reject(new Error("Could not play " + file +
+                        (player.error ? " (" + player.error.message + ")" : ""))); };
+    const cleanup = () => { player.removeEventListener("canplaythrough", ok); player.removeEventListener("error", bad); };
+    player.addEventListener("canplaythrough", ok);
+    player.addEventListener("error", bad);
+    player.muted = AUTO;               // autopilot runs silently (testing only)
+    player.src = clipURL[file];
+    player.load();
+  });
+}
+
+/* ------------------------------------------------------------------ design */
+let session = null;
+
+function buildSession(info){
+  // alternate languages (English, Chinese, English, Chinese or the reverse),
+  // random which language comes first and which pair of each language first
+  const eng = shuffle(S.pairs.filter(p=>p.language==="English"));
+  const chi = shuffle(S.pairs.filter(p=>p.language==="Chinese"));
+  const [first, second] = Math.random()<0.5 ? [eng, chi] : [chi, eng];
+  const order = [first[0], second[0], first[1], second[1]].slice(0, NBLK);
+
+  return {
+    id: info.pid, native_language: info.lang, mandarin: info.mand,
+    session_start: stamp(), block_order: order.map(p=>p.pair).join(">"),
+    reps: REPS, autopilot: AUTO ? 1 : 0, rows: [], finished: false,
+  };
+}
+
+/* ------------------------------------------------------------------ data */
+const COLS = ["participant_id","native_language","mandarin_ability","session_start","block_order",
+  "block","block_pair","block_language","trial_in_block","trial_overall","condition","subtype",
+  "audio_syllable","video_syllable","stimulus_file","left_option","right_option",
+  "response","response_side","rt_ms","response_matches_audio","response_matches_video",
+  "visual_capture","fixation_ms","video_ms","playback_error","reps_per_type","autopilot","time"];
+
+function csv(rows){
+  const esc = v => { v = (v===null||v===undefined) ? "" : String(v);
+    return /[",\n]/.test(v) ? '"' + v.replace(/"/g,'""') + '"' : v; };
+  return [COLS.join(",")].concat(rows.map(r=>COLS.map(c=>esc(r[c])).join(","))).join("\n") + "\n";
+}
+/* Data are saved into the project's data/ folder by run_experiment.py (POST /save).
+   Without it (page opened straight from disk) the CSV is downloaded instead.     */
+const SERVER = location.protocol.startsWith("http");
+function fileName(sess, complete){
+  return `McGurk_${String(sess.id).replace(/[^\w-]+/g,"_")}_${sess.session_start}${complete?"":"_INCOMPLETE"}.csv`;
+}
+let saveQueue = Promise.resolve();   // saves run one at a time, in order
+function serverSave(sess, complete, final){
+  const job = saveQueue.then(() => postSave(sess, complete, final));
+  saveQueue = job.catch(() => {});
+  return job;
+}
+async function postSave(sess, complete, final){
+  const name = fileName(sess, complete);
+  const r = await fetch("/save", { method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({ name, csv: csv(sess.rows), final: !!final,
+                           remove: complete ? fileName(sess, false) : null }) });
+  if(!r.ok) throw new Error(await r.text());
+  return name;
+}
+function download(sess){
+  const name = fileName(sess, sess.finished);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv(sess.rows)], {type:"text/csv"}));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  return name;
+}
+function persist(){
+  try { localStorage.setItem(STORE, JSON.stringify(session)); } catch(e){}
+  if(SERVER) serverSave(session, false, false).catch(err => console.warn("save failed", err));
+}
+
+/* ------------------------------------------------------------------ input */
+let keyWaiter = null;
+document.addEventListener("keydown", e => {
+  if(e.key === "Escape" && session && !session.finished){ quit(); return; }
+  if(keyWaiter && keyWaiter.keys.includes(e.key)){ e.preventDefault(); const w=keyWaiter; keyWaiter=null; w.resolve(e.key); }
+});
+function waitKey(keys){ return new Promise(resolve => { keyWaiter = {keys, resolve}; }); }
+
+let quitting = false;
+let warnedPlayback = false;
+function quit(){
+  if(quitting) return;
+  quitting = true;
+  if(confirm("Stop the study now? Your answers so far will be saved.")){
+    finish(false);
+  } else { quitting = false; }
+}
+
+/* ------------------------------------------------------------------ trial */
+/* plays the clip already loaded into the player; resolves {ms, error}.
+   Never hangs: a playback error or a stalled clip ends the clip after a timeout. */
+function playClip(){
+  return new Promise(resolve => {
+    const v = player;
+    let t0 = performance.now(), settled = false, timer = null;
+    const done = err => {
+      if(settled) return; settled = true;
+      clearTimeout(timer);
+      v.removeEventListener("ended", onEnd); v.removeEventListener("error", onErr);
+      if(err){ try{ v.pause(); }catch(e){} }
+      resolve({ ms: performance.now()-t0, error: err || "" });
+    };
+    const onEnd = () => done("");
+    const onErr = () => done(v.error ? v.error.message : "playback error");
+    v.addEventListener("ended", onEnd);
+    v.addEventListener("error", onErr);
+    timer = setTimeout(() => done("timeout"), (v.duration || 2) * 1000 + 2500);
+    v.classList.add("show");
+    $("fix").style.display = "none";
+    const p = v.play();
+    if(p && p.then) p.then(()=>{ t0 = performance.now(); }).catch(err => done(String(err)));
+  });
+}
+
+async function runTrial(block, t, ti, overall){
+  show("s-trial");
+  const fixMs = Math.round(rand(...FIX_MS));
+  $("fix").style.display = "flex";
+  const f0 = performance.now();
+  await Promise.all([sleep(fixMs), loadClip(t.file)]);   // load during the fixation cross
+  const fixActual = Math.round(performance.now() - f0);
+  if(quitting) return false;
+  const play = await playClip();
+  if(play.error && !AUTO && !warnedPlayback){
+    warnedPlayback = true;
+    alert("The video or its sound could not be played (" + play.error + ").\n" +
+          "Please tell the experimenter. Check that headphones/speakers are connected.");
+  }
+  player.classList.remove("show");
+  if(session.finished) return false;
+  $("fix").style.display = "flex";
+
+  $("optL").textContent = block.left; $("optR").textContent = block.right;
+  show("s-resp");
+  const r0 = performance.now();
+  let side;
+  if(AUTO){ await sleep(rand(150, 400)); side = Math.random()<0.5 ? "left" : "right"; }
+  else {
+    side = await new Promise(resolve => {
+      const done = s => { $("optL").onclick = $("optR").onclick = null; keyWaiter = null; resolve(s); };
+      $("optL").onclick = () => done("left");
+      $("optR").onclick = () => done("right");
+      keyWaiter = { keys:["ArrowLeft","ArrowRight"], resolve: k => done(k==="ArrowLeft"?"left":"right") };
+    });
+  }
+  const rt = performance.now() - r0;
+  if(session.finished) return false;
+  const resp = side === "left" ? block.left : block.right;
+  session.rows.push({
+    participant_id: session.id, native_language: session.native_language,
+    mandarin_ability: session.mandarin, session_start: session.session_start,
+    block_order: session.block_order, block: block.index, block_pair: block.pair,
+    block_language: block.language, trial_in_block: ti, trial_overall: overall,
+    condition: t.condition, subtype: t.subtype,
+    audio_syllable: t.audio || "", video_syllable: t.video || "", stimulus_file: t.file,
+    left_option: block.left, right_option: block.right, response: resp, response_side: side,
+    rt_ms: Math.round(rt),
+    response_matches_audio: t.audio ? +(resp===t.audio) : "",
+    response_matches_video: t.video ? +(resp===t.video) : "",
+    visual_capture: t.condition==="AV_mismatch" ? +(resp===t.video) : "",
+    fixation_ms: fixActual, video_ms: Math.round(play.ms), playback_error: play.error, reps_per_type: session.reps,
+    autopilot: session.autopilot, time: new Date().toISOString(),
+  });
+  persist();
+  show("s-trial");
+  await sleep(ITI_MS);
+  return true;
+}
+
+/* ------------------------------------------------------------------ flow */
+let blocks = [];
+
+async function run(){
+  const total = blocks.reduce((n,b)=>n+b.trials.length, 0);
+  let overall = 0;
+  for(const b of blocks){
+    $("blockTitle").textContent = `Part ${b.index} of ${blocks.length}`;
+    $("blockRest").textContent = b.index > 1 ? "Take a short break if you like." : "";
+    $("bl-left").textContent = b.left; $("bl-right").textContent = b.right;
+    show("s-block");
+    if(AUTO) await sleep(300); else await waitKey([" "]);
+    for(let i=0;i<b.trials.length;i++){
+      overall++;
+      $("progress").textContent = `${overall} / ${total}`;
+      const ok = await runTrial(b, b.trials[i], i+1, overall);
+      if(!ok || session.finished) return;
+    }
+  }
+  finish(true);
+}
+
+let lastName = "";
+async function finish(complete){
+  if(session.finished) return;
+  session.finished = true;           // stop any trial still in flight
+  if(player){ player.pause(); player.classList.remove("show"); }
+  keyWaiter = null;
+  $("progress").textContent = "";
+  if(!complete){ $("endTitle").textContent = "Study stopped"; }
+  let where = "";
+  if(SERVER){
+    try { lastName = await serverSave(session, complete, true); where = "the project's data folder"; }
+    catch(e){ console.error(e); }
+  }
+  if(!where){
+    session.finished = complete; lastName = download(session); session.finished = true;
+    where = "your Downloads folder";
+  }
+  localStorage.removeItem(STORE);
+  $("endMsg").textContent = `Your responses (${session.rows.length} trials) were saved to ${where} as ${lastName}.`;
+  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  show("s-end");
+}
+
+/* ------------------------------------------------------------------ screens */
+(function init(){
+  const total = NBLK * REPS * (S ? S.stimuli.length / S.pairs.length : 4);
+  const minutes = Math.round(total * 3.6 / 60 + NBLK * 0.5);
+  $("estMin").textContent = minutes; $("nBlocks").textContent = NBLK;
+
+  if(!window.STIMULI){
+    $("loadmsg").textContent = "Could not find the stimuli folder. Open index.html straight from its folder " +
+      "in Chrome or Edge (not from a preview pane or a zip file), with the stimuli folder next to it.";
+    return;
+  }
+  let old = null;
+  try { old = localStorage.getItem(STORE); } catch(e){}
+  if(old){
+    $("recover").style.display = "block";
+    $("recoverBtn").onclick = () => { const s = JSON.parse(old); s.finished = false; download(s);
+      localStorage.removeItem(STORE); $("recover").style.display = "none"; };
+  }
+
+  preload().then(() => {
+    $("loadmsg").textContent = "Ready.";
+    $("startBtn").disabled = false;
+    if(AUTO){ $("pid").value = $("pid").value || "AUTOPILOT"; $("lang").selectedIndex = 1; $("mand").selectedIndex = 1; }
+  }).catch(err => {
+    $("loadmsg").textContent = err.message + " — keep index.html next to the stimuli folder.";
+  });
+
+  $("startBtn").onclick = () => {
+    const pid = $("pid").value.trim(), lang = $("lang").value, mand = $("mand").value;
+    if(!pid || !lang || !mand){ alert("Please fill in all three fields."); return; }
+    session = buildSession({pid, lang, mand});
+    blocks = makeBlocks(session.block_order.split(">"));
+    if(AUTO){ document.documentElement.requestFullscreen?.().catch(()=>{}); show("s-instr"); setTimeout(()=>$("instrOk").click(), 300); return; }
+    document.documentElement.requestFullscreen?.().catch(()=>{});
+    show("s-sound");
+  };
+  $("playTest").onclick = async () => {
+    const f = S.stimuli.find(s=>s.condition==="AV_match").file;
+    show("s-trial"); await loadClip(f); await playClip(); player.classList.remove("show"); show("s-sound");
+  };
+  $("soundOk").onclick = () => show("s-instr");
+  $("instrOk").onclick = () => run();
+  $("againBtn").onclick = () => download(session);
+})();
+
+function makeBlocks(pairOrder){
+  return pairOrder.map((pid, bi) => {
+    const p = S.pairs.find(x=>x.pair===pid);
+    const types = S.stimuli.filter(s=>s.pair===pid);
+    let trials = [];
+    for(let r=0;r<REPS;r++) types.forEach(t=>trials.push(t));
+    shuffleNoRepeat(trials);
+    const sides = Math.random()<0.5 ? [p.syllable1, p.syllable2] : [p.syllable2, p.syllable1];
+    return { index: bi+1, pair: pid, language: p.language, left: sides[0], right: sides[1], trials };
+  });
+}
+</script>
+</body>
+</html>
