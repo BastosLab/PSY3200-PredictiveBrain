@@ -1,0 +1,15 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost
+TEST01,1,3,Dog picture only,1,True,15,A A A,True,same,45,True,False
+TEST01,1,3,Dog picture only,2,True,15,A A A,True,same,124,True,False
+TEST01,1,3,Dog picture only,3,False,15,A A A,True,different,121,False,False
+TEST01,1,3,Dog picture only,4,False,17,A A O,False,same,118,False,False
+TEST01,1,3,Dog picture only,5,False,16,A A B,False,same,116,False,False
+TEST01,1,3,Dog picture only,6,False,15,A A A,True,same,114,True,False
+TEST01,1,3,Dog picture only,7,False,15,A A A,True,same,110,True,False
+TEST01,2,5,Bark only,1,True,21,X X X,True,same,51,True,False
+TEST01,2,5,Bark only,2,True,21,X X X,True,different,120,False,False
+TEST01,2,5,Bark only,3,False,23,X X O,False,different,129,True,False
+TEST01,2,5,Bark only,4,False,21,X X X,True,same,127,True,False
+TEST01,2,5,Bark only,5,False,21,X X X,True,different,111,False,False
+TEST01,2,5,Bark only,6,False,21,X X X,True,different,109,False,False
+TEST01,2,5,Bark only,7,False,22,X X Y,False,same,109,False,False
