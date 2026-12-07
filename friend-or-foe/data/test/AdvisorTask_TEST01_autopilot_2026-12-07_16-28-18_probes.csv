@@ -1,0 +1,5 @@
+participant,block,symbol_volatility,advisor,sam_right_last10_reported,circle_correct_last10_reported,sam_right_last10_actual,circle_correct_last10_actual,timestamp
+TEST01,1,volatile,friend,3,1,6,2,2026-12-07T16:28:28
+TEST01,2,stable,friend,8,7,6,7,2026-12-07T16:28:36
+TEST01,3,volatile,foe,3,7,1,2,2026-12-07T16:28:43
+TEST01,4,stable,foe,5,7,2,8,2026-12-07T16:28:51
