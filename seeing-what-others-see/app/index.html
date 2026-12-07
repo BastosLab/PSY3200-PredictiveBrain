@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seeing Shapes in Noise</title>
+<style>
+  :root { --bg:#161616; --fg:#eeeeee; --muted:#a9a9a9; --accent:#4da3ff; --line:#3a3a3a; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  #app { min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; }
+  .card { max-width:680px; width:100%; line-height:1.55; }
+  h1 { font-size:26px; margin:0 0 12px; }
+  h2 { font-size:20px; margin:0 0 10px; }
+  p { margin:0 0 12px; }
+  .muted { color:var(--muted); font-size:14px; }
+  button.main { background:var(--accent); color:#031425; border:0; border-radius:8px; padding:12px 22px;
+    font-size:17px; font-weight:600; cursor:pointer; margin-top:10px; }
+  button.main:disabled { opacity:.35; cursor:not-allowed; }
+  input[type=text], textarea { width:100%; background:#222; color:var(--fg); border:1px solid var(--line);
+    border-radius:6px; padding:10px; font-size:16px; font-family:inherit; }
+  label.row { display:flex; gap:10px; align-items:flex-start; margin:8px 0; cursor:pointer; }
+  .scale { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 14px; }
+  .scale label { border:1px solid var(--line); border-radius:6px; padding:8px 12px; cursor:pointer; }
+  #stage { position:relative; width:var(--img); display:flex; flex-direction:column; align-items:center; }
+  #stage img { width:var(--img); height:var(--img); image-rendering:auto; display:block; background:#808080; border:2px solid #000; }
+  #stat { font-size:18px; min-height:28px; margin-top:12px; color:#d8e6ff; text-align:center; max-width:560px; }
+  #q { font-size:21px; margin:6px 0 12px; min-height:30px; text-align:center; }
+  #fix { font-size:46px; width:var(--img); height:var(--img); display:flex; align-items:center; justify-content:center; color:#ddd; }
+  #reveal { font-size:23px; margin-top:16px; text-align:center; max-width:560px; }
+  .keys { display:flex; gap:10px; margin-top:6px; }
+  .keys button { width:120px; padding:10px 6px; background:#262626; color:var(--fg); border:1px solid #555;
+    border-radius:8px; font-size:15px; cursor:pointer; line-height:1.25; }
+  .keys button b { display:block; font-size:22px; }
+  #hud { position:fixed; top:8px; right:12px; font-size:13px; color:var(--muted); }
+  #demo { position:fixed; top:0; left:0; right:0; background:#b00020; color:#fff; text-align:center; font-size:14px; padding:4px; z-index:9; }
+  .bar { height:8px; background:#2a2a2a; border-radius:4px; overflow:hidden; margin:12px 0; }
+  .bar > div { height:100%; width:0; background:var(--accent); }
+  .err { color:#ff8a8a; }
+  a.dl { display:inline-block; margin:6px 10px 6px 0; }
+  table.mini { border-collapse:collapse; margin:8px 0; }
+  table.mini td, table.mini th { border:1px solid var(--line); padding:4px 10px; font-size:14px; }
+</style>
+</head>
+<body>
+<div id="demo" style="display:none">DEMO STIMULI (placeholder shapes). Do not collect real data with these.</div>
+<div id="hud"></div>
+<div id="app"></div>
+
+<script src="stimuli/manifest.js"></script>
+<script>
+"use strict";
+/* =====================================================================
+   Seeing Shapes in Noise  (PSY 3200 final project)
+   Structure mirrors the class Mooney task: each block = 12 pre trials,
+   1 reveal, 12 post trials (25 rows). The reveal here is a social message.
+   Settings can be overridden in the web address, e.g.  index.html?blocks=2&probe=4&click=1
+   ===================================================================== */
+const Q = new URLSearchParams(location.search);
+const num = (k, d) => (Q.has(k) && !isNaN(+Q.get(k))) ? +Q.get(k) : d;
+const CONFIG = {
+  nBlocks:       num("blocks", 8),        // 8 blocks = each of 4 objects twice (12 trials before and 12 after the message in every block)
+  objects:       ["cat", "bicycle", "umbrella", "bird"],
+  messageReps:   4,                       // same no-object image, repeated (like the class target image)
+  controlImages: 2, controlReps: 2,       // two other no-object images x 2
+  signalImages:  2, signalReps: 2,        // two real-object (Mooney) images x 2
+  probeTrials:   num("probe", 0),         // extra trials per phase: message image, asked about an object NOT in the message
+  click:         num("click", 0) === 1,   // after a yes on a no-object image, ask where the object is
+  fixationMs:    num("fix", 400),
+  itiMs:         num("iti", 250),
+  revealMs:      num("reveal", 3000),
+  gapMs:         500,
+  stat:          Q.get("stat") || "message",   // which post-message images show the note: "message" (the message image only), "all" (every image), "none"
+  imgPx:         num("img", 300),
+  collectNote:   "Please email both downloaded files to the researchers (names are on the sheet next to this computer).",
+  endpoint:      "",                      // paste your own Google Apps Script web app URL here to save data
+  endpointKey:   "CHANGE-ME-TO-YOUR-OWN-KEY",                    // must match KEY in collector.gs
+};
+const AUTO = Q.get("auto") === "1";                  // test mode: the computer answers (files are named AUTO_...)
+if (AUTO && Q.get("endpoint")) CONFIG.endpoint = Q.get("endpoint");   // only in test mode
+if (AUTO) { CONFIG.fixationMs = 1; CONFIG.itiMs = 1; CONFIG.revealMs = 20; CONFIG.gapMs = 1; }
+const KEY_LABELS = {1: "definitely no", 2: "probably no", 3: "probably yes", 4: "definitely yes"};
+const FIELDS = ["participant_id","modality","seed","version","n_blocks","block","trial_number","session_trial","trial_type",
+  "condition","image_id","claimed_object","claimed_percent","probe","asked_object","response","yes","reaction_time_ms",
+  "click_x","click_y","stat_shown","timestamp"];
+
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const app = $("#app");
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function html(strings, ...v) { return strings.reduce((a, s, i) => a + s + (v[i] ?? ""), ""); }
+function xmur3(str) { let h = 1779033703 ^ str.length; for (let i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return () => { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return (h ^= h >>> 16) >>> 0; }; }
+function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, rnd) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function csvCell(v) { if (v === null || v === undefined) return ""; const s = String(v); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+function toCSV(rows, fields) { return fields.join(",") + "\n" + rows.map(r => fields.map(f => csvCell(r[f])).join(",")).join("\n") + "\n"; }
+function download(name, text) {
+  const url = URL.createObjectURL(new Blob([text], {type: "text/csv"}));
+  const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  return url;
+}
+const nowStamp = () => new Date().toISOString();
+
+/* ---------- state ---------- */
+const S = { pid: "", seed: 0, version: 0, rnd: null, blocks: [], rows: [], sessionTrial: 0, questions: {}, abort: false };
+
+/* ---------- design: build all blocks from the participant ID (so a session is reproducible) ---------- */
+function buildDesign() {
+  const M = window.MANIFEST;
+  const rnd = S.rnd;
+  const objs = [];
+  const per = Math.ceil(CONFIG.nBlocks / CONFIG.objects.length);
+  for (let k = 0; k < per; k++) CONFIG.objects.forEach(o => objs.push(o));
+  let order;
+  for (let tries = 0; tries < 500; tries++) {          // no object twice in a row
+    order = shuffle(objs, rnd).slice(0, CONFIG.nBlocks);
+    if (order.every((o, i) => i === 0 || o !== order[i - 1])) break;
+  }
+  const idOf = p => p.split("/").pop().replace(".png", "");
+  if (!M.level || !M.percent) throw new Error("manifest.js has no level/percent: run make_stimuli_web.py again");
+  const sigPool = {}; CONFIG.objects.forEach(o => sigPool[o] = shuffle(M.signal[o], rnd));
+  const levels = M.levels, L = levels.length;
+  const levelOffset = Math.floor(rnd() * L);       // differs between participants (balances object x level)
+  S.version = levelOffset;
+  const byLevel = {}; levels.forEach(l => byLevel[l] = shuffle(M.noise.filter(p => M.level[idOf(p)] === l), rnd));
+  const seen = {};
+  const plan = order.map(obj => {                  // which object and message strength each round gets, and which image carries the message
+    const k = seen[obj] = (seen[obj] ?? -1) + 1;
+    const level = levels[(CONFIG.objects.indexOf(obj) + levelOffset + k * 2) % L];   // each object gets two different levels; each level appears equally often
+    const msg = byLevel[level].pop();
+    if (!msg) throw new Error("Not enough no-object images at level " + level);
+    return {obj, k, level, msg};
+  });
+  const usedMsg = new Set(plan.map(p => p.msg));
+  const rest = shuffle(M.noise.filter(p => !usedMsg.has(p)), rnd);
+  S.blocks = plan.map((pl, b) => {
+    const obj = pl.obj, k = pl.k, level = pl.level, msg = pl.msg;
+    const controls = rest.slice(b * CONFIG.controlImages, (b + 1) * CONFIG.controlImages);
+    const pool = sigPool[obj];
+    const sig = Array.from({length: CONFIG.signalImages}, (_, i) => pool[(k * CONFIG.signalImages + i) % pool.length]);
+    const others = CONFIG.objects.filter(o => o !== obj);
+    const percent = M.percent[idOf(msg)];          // fixed for this image, the same for every participant
+    const set = [];
+    for (let i = 0; i < CONFIG.messageReps; i++) set.push({condition: "message", image: msg, asked: obj, probe: "claimed"});
+    controls.forEach(c => { for (let i = 0; i < CONFIG.controlReps; i++) set.push({condition: "control", image: c, asked: obj, probe: "claimed"}); });
+    sig.forEach(s => { for (let i = 0; i < CONFIG.signalReps; i++) set.push({condition: "signal", image: s, asked: obj, probe: "claimed"}); });
+    for (let i = 0; i < CONFIG.probeTrials; i++) set.push({condition: "message", image: msg, asked: others[i % others.length], probe: "unclaimed"});
+    const shuffleNoRepeat = () => { let a; for (let t = 0; t < 200; t++) { a = shuffle(set, rnd); if (a.every((x, i) => i === 0 || x.image !== a[i - 1].image)) break; } return a; };
+    return {block: b + 1, object: obj, percent, level, msg, pre: shuffleNoRepeat(), post: shuffleNoRepeat()};
+  });
+}
+
+/* ---------- UI blocks ---------- */
+function screen(inner) { app.innerHTML = '<div class="card">' + inner + '</div>'; window.scrollTo(0, 0); }
+function waitClick(selector) { return new Promise(res => { $(selector).addEventListener("click", () => res(), {once: true}); }); }
+
+async function consentScreen() {
+  screen(html`
+    <h1>Seeing Shapes in Noise</h1>
+    <p class="muted">PSY 3200 The Predictive Brain, class project. Researchers: Barock Tesfaye and Ge-Ho (course students). Instructor: Prof. André Bastos.</p>
+    <h2>Consent</h2>
+    <p><b>What you will do.</b> You will look at black-and-white patterns on a screen, one at a time, and rate whether you see an everyday object in each one. It takes about 10 minutes. You will then answer a few short questions.</p>
+    <p><b>Risks and benefits.</b> There are no known risks beyond ordinary computer use. There is no direct benefit to you. Your answers help with a class project on perception.</p>
+    <p><b>Information about the study.</b> Some details of the study are held back until the end, when you will get a full explanation and a chance to remove your data.</p>
+    <p><b>Privacy.</b> We do not collect your name. You get a random code. Your answers are stored only under that code, are used only for this class project, and are reported only as group results.</p>
+    <p><b>Voluntary.</b> You can stop at any time by closing this page. Nothing happens if you stop.</p>
+    <label class="row"><input type="checkbox" id="c1"> <span>I am 18 or older and I agree to take part.</span></label>
+    <button class="main" id="go" disabled>Continue</button>`);
+  $("#c1").addEventListener("change", e => $("#go").disabled = !e.target.checked);
+  await waitClick("#go");
+}
+
+async function idScreen() {
+  const def = (AUTO ? "AUTO_" : "") + "P" + String(Math.floor(1000 + Math.random() * 9000));
+  screen(html`
+    <h2>Your code</h2>
+    <p>This is your random code. Keep it as it is, unless the researcher gave you a different one.</p>
+    <input type="text" id="pid" value="${def}" maxlength="24" autocomplete="off">
+    <p class="muted" id="perr"></p>
+    <button class="main" id="go">Continue</button>`);
+  await new Promise(res => $("#go").addEventListener("click", () => {
+    const v = $("#pid").value.trim().replace(/[^A-Za-z0-9_-]/g, "");
+    if (v.length < 2) { $("#perr").textContent = "Please enter at least 2 letters or numbers."; return; }
+    S.pid = v; res();
+  }));
+  const h = xmur3(S.pid);
+  S.seed = h();
+  S.version = S.seed % 3;
+  S.rnd = mulberry32(S.seed);
+}
+
+async function instructionScreen() {
+  screen(html`
+    <h2>Instructions</h2>
+    <p>In each round you will see a black-and-white pattern. The question under it asks whether you see a particular object, for example <i>"Do you see a cat in this image?"</i></p>
+    <p>Some patterns have an object you can find, and some may not. Answer honestly, based on what you see.</p>
+    <p>Answer with the number keys <b>1 to 4</b> (or click a button):</p>
+    <table class="mini"><tr><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+    <tr><td>definitely no</td><td>probably no</td><td>probably yes</td><td>definitely yes</td></tr></table>
+    <p>Between sets of patterns you will see a short message on screen for a few seconds. Read it, then the next set starts by itself. In that next set, a short note under an image may repeat what earlier participants said about it.</p>
+    <p>Work at your own speed, but go with your first impression. There are ${CONFIG.nBlocks} rounds. Please sit about an arm's length from the screen and do not zoom the page.</p>
+    <button class="main" id="go">Start</button>`);
+  await waitClick("#go");
+}
+
+function preload(urls, onProgress) {
+  let done = 0;
+  return Promise.all(urls.map(u => new Promise(res => {
+    const im = new Image();
+    im.onload = im.onerror = () => { done++; onProgress(done / urls.length); res(); };
+    im.src = u;
+  })));
+}
+
+function allUrls() {
+  const M = window.MANIFEST;
+  return [...M.noise, ...CONFIG.objects.flatMap(o => M.signal[o])];
+}
+
+/* one trial: fixation, image, rating (and optional click) */
+function runTrial(tr, qText, wantClick, statText) {
+  return new Promise(async (resolve) => {
+    $("#stage").innerHTML = '<div id="fix">+</div>';
+    $("#stat").textContent = "";
+    $("#q").textContent = "";
+    $("#reveal").textContent = "";
+    await sleep(CONFIG.fixationMs);
+    const img = new Image();
+    img.src = tr.image;
+    img.alt = "";
+    $("#stage").innerHTML = "";
+    $("#stage").appendChild(img);
+    $("#stat").textContent = statText || "";
+    $("#q").textContent = qText;
+    let t0 = null, answered = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => { t0 = performance.now(); if (AUTO) autoAnswer(); }));
+    function finish(resp) {
+      if (answered || t0 === null) return;
+      answered = true;
+      const rt = Math.round(performance.now() - t0);
+      document.removeEventListener("keydown", onKey);
+      $$keys(false);
+      if (wantClick && resp >= 3) {
+        $("#q").textContent = "Click on the image where you see it.";
+        const handler = ev => {
+          const r = img.getBoundingClientRect();
+          img.removeEventListener("click", handler);
+          resolve({resp, rt, cx: +((ev.clientX - r.left) / r.width).toFixed(3), cy: +((ev.clientY - r.top) / r.height).toFixed(3)});
+        };
+        img.style.cursor = "crosshair";
+        img.addEventListener("click", handler);
+        if (AUTO) setTimeout(() => img.click(), 2);
+      } else resolve({resp, rt, cx: "", cy: ""});
+    }
+    function onKey(e) {
+      const k = e.key.length === 1 ? e.key : "";
+      if (k >= "1" && k <= "4") finish(+k);
+    }
+    function autoAnswer() {
+      const base = tr.condition === "signal" ? 0.7 : 0.25;
+      const r = Math.random() < base ? (Math.random() < 0.5 ? 3 : 4) : (Math.random() < 0.5 ? 1 : 2);
+      setTimeout(() => finish(r), 1);
+    }
+    document.addEventListener("keydown", onKey);
+    $$keys(true, finish);
+  });
+}
+function $$keys(show, cb) {
+  const el = $("#keys");
+  if (!el) return;
+  el.style.visibility = show ? "visible" : "hidden";
+  if (show) el.querySelectorAll("button").forEach(b => b.onclick = () => cb(+b.dataset.k));
+}
+
+function trialUI() {
+  app.innerHTML = html`
+    <div class="card" style="display:flex;flex-direction:column;align-items:center">
+      <div id="stage" style="--img:${CONFIG.imgPx}px"></div>
+      <div id="stat"></div>
+      <div id="q"></div>
+      <div id="keys" class="keys" style="visibility:hidden">
+        ${[1,2,3,4].map(k => `<button data-k="${k}"><b>${k}</b>${KEY_LABELS[k]}</button>`).join("")}
+      </div>
+      <div id="reveal"></div>
+    </div>`;
+  document.documentElement.style.setProperty("--img", CONFIG.imgPx + "px");
+}
+
+function logRow(o) {
+  S.rows.push(Object.assign({participant_id: S.pid, modality: "visual_message", seed: S.seed, version: S.version,
+    n_blocks: CONFIG.nBlocks, timestamp: nowStamp()}, o));
+  try { localStorage.setItem("psy3200_final_" + S.pid, JSON.stringify(S.rows)); } catch (e) {}
+}
+
+async function runPhase(block, phase, list) {
+  const labels = window.MANIFEST.labels;
+  for (let i = 0; i < list.length; i++) {
+    const tr = list[i];
+    const qText = `Do you see ${labels[tr.asked]} in this image?`;
+    const imgId = tr.image.split("/").pop().replace(".png", "");
+    let pct = null;                                  // the note shown on this trial, after the message (never before it)
+    if (phase === "post" && CONFIG.stat === "all") pct = window.MANIFEST.percent[imgId];
+    else if (phase === "post" && CONFIG.stat === "message" && tr.condition === "message") pct = window.MANIFEST.percent[imgId];
+    const statText = pct != null ? `${pct}% of previous participants saw ${labels[block.object]} in this image.` : "";
+    const res = await runTrial(tr, qText, CONFIG.click && tr.condition !== "signal", statText);
+    S.sessionTrial++;
+    logRow({block: block.block, trial_number: (phase === "pre" ? 0 : list.length + 1) + i + 1, session_trial: S.sessionTrial,
+      trial_type: phase, condition: tr.condition, image_id: tr.image.split("/").pop().replace(".png", ""),
+      claimed_object: block.object, claimed_percent: block.percent, probe: tr.probe, asked_object: tr.asked,
+      response: res.resp, yes: res.resp >= 3 ? 1 : 0, reaction_time_ms: res.rt, click_x: res.cx, click_y: res.cy,
+      stat_shown: pct != null ? pct : ""});
+    $("#hud").textContent = `Round ${block.block} of ${CONFIG.nBlocks}`;
+    await sleep(CONFIG.itiMs);
+  }
+}
+
+async function runReveal(block) {
+  const labels = window.MANIFEST.labels;
+  $("#stage").innerHTML = ""; $("#q").textContent = ""; $("#stat").textContent = ""; $$keys(false);
+  const img = new Image(); img.src = block.msg; $("#stage").appendChild(img);
+  $("#reveal").innerHTML = `<b>${block.percent}%</b> of previous participants saw <b>${labels[block.object]}</b> in this image.`;
+  S.sessionTrial++;
+  logRow({block: block.block, trial_number: block.pre.length + 1, session_trial: S.sessionTrial, trial_type: "reveal",
+    condition: "message", image_id: block.msg.split("/").pop().replace(".png", ""), claimed_object: block.object,
+    claimed_percent: block.percent, probe: "claimed", asked_object: block.object, response: "", yes: "", reaction_time_ms: "", click_x: "", click_y: "", stat_shown: block.percent});
+  await sleep(CONFIG.revealMs);
+  $("#stage").innerHTML = ""; $("#reveal").textContent = "";
+  await sleep(CONFIG.gapMs);
+}
+
+async function runAllBlocks() {
+  for (const block of S.blocks) {
+    trialUI();
+    await runPhase(block, "pre", block.pre);
+    await runReveal(block);
+    await runPhase(block, "post", block.post);
+    if (block.block < CONFIG.nBlocks) {
+      screen(html`<h2>Round ${block.block} of ${CONFIG.nBlocks} finished</h2>
+        <p>Take a short break if you like. Press the button when you are ready for the next round.</p>
+        <button class="main" id="go">Next round</button>`);
+      if (AUTO) setTimeout(() => $("#go").click(), 1);
+      await waitClick("#go");
+    }
+  }
+}
+
+async function questionsScreen() {
+  screen(html`
+    <h2>A few last questions</h2>
+    <p><b>1.</b> The messages said what percent of previous participants saw an object in an image. How much did you believe those percentages came from real earlier participants?</p>
+    <div class="scale" id="s1">${[1,2,3,4,5].map(i => `<label><input type="radio" name="bel" value="${i}"> ${i}${i===1?" (not at all)":i===5?" (completely)":""}</label>`).join("")}</div>
+    <p><b>2.</b> In your own words, what do you think this study was about?</p>
+    <textarea id="guess" rows="3"></textarea>
+    <p style="margin-top:14px"><b>3.</b> Are you taking PSY 3200 this semester?</p>
+    <div class="scale">${["yes","no"].map(v => `<label><input type="radio" name="cls" value="${v}"> ${v}</label>`).join("")}</div>
+    <p class="muted" id="qerr"></p>
+    <button class="main" id="go">Continue</button>`);
+  await new Promise(res => $("#go").addEventListener("click", () => {
+    const bel = document.querySelector('input[name=bel]:checked'), cls = document.querySelector('input[name=cls]:checked');
+    if (!bel || !cls) { $("#qerr").textContent = "Please answer questions 1 and 3."; return; }
+    S.questions = {participant_id: S.pid, believed: bel.value, study_guess: $("#guess").value.trim().replace(/\s+/g, " "), in_psy3200: cls.value};
+    res();
+  }));
+}
+
+async function debriefScreen() {
+  screen(html`
+    <h2>Explanation of the study</h2>
+    <p>Thank you. Here is what the study was really about.</p>
+    <p>None of the patterns you rated as "no object" contained any object. They were random noise. The percentages in the messages were <b>made up</b>: no earlier participants had reported seeing those objects. We wanted to know whether a statement from other people can make random noise look like an object (a change in what you actually perceive) or only change how willing you are to say "yes" (a change in your answer). The patterns that did contain an object were made from real photos, so we could check that you could still tell real objects from noise.</p>
+    <p>We held this back because knowing it in advance could change your answers. We are sorry for the mild deception. If you would like your data <b>removed</b>, choose below. No reason is needed.</p>
+    <div class="scale"><label><input type="radio" name="keep" value="keep"> You may use my data</label><label><input type="radio" name="keep" value="remove"> Please remove my data</label></div>
+    <p class="muted" id="derr"></p>
+    <button class="main" id="go">Finish</button>`);
+  await new Promise(res => $("#go").addEventListener("click", () => {
+    const k = document.querySelector('input[name=keep]:checked');
+    if (!k) { $("#derr").textContent = "Please choose one."; return; }
+    S.questions.data_use = k.value; res();
+  }));
+}
+
+function sendToCollector(payload) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 25000);
+  return fetch(CONFIG.endpoint, {method: "POST", body: JSON.stringify(payload), signal: ctl.signal, redirect: "follow"})
+    .then(r => r.json()).then(j => { clearTimeout(timer); return !!(j && j.ok === true); })
+    .catch(() => { clearTimeout(timer); return false; });
+}
+
+async function finishScreen() {
+  const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-");
+  const base = `PSY3200_Final_${S.pid}_${stamp}`;
+  const trialsCSV = toCSV(S.rows, FIELDS);
+  const qCSV = toCSV([S.questions], ["participant_id", "believed", "study_guess", "in_psy3200", "data_use"]);
+  const keepData = S.questions.data_use !== "remove";
+  const submissionId = S.pid + "_" + (S.rows.length ? S.rows[0].timestamp : nowStamp());
+  window.__DONE = {trialsCSV, qCSV, base, keepData, saved: false};
+
+  const backupLinks = () => `<p><a class="dl" id="d1" href="#">${base}_trials.csv</a><br><a class="dl" id="d2" href="#">${base}_questions.csv</a></p>`;
+  function wireLinks(autoDownload) {
+    const u1 = autoDownload ? download(`${base}_trials.csv`, trialsCSV) : URL.createObjectURL(new Blob([trialsCSV], {type: "text/csv"}));
+    const u2 = autoDownload ? download(`${base}_questions.csv`, qCSV) : URL.createObjectURL(new Blob([qCSV], {type: "text/csv"}));
+    const a1 = $("#d1"), a2 = $("#d2");
+    if (a1) { a1.href = u1; a1.download = `${base}_trials.csv`; }
+    if (a2) { a2.href = u2; a2.download = `${base}_questions.csv`; }
+  }
+
+  if (!keepData) {
+    screen(`<h2>All done. Thank you!</h2><p>Your data will not be saved or used. You can close this page.</p>`);
+    return;
+  }
+  if (!CONFIG.endpoint) {                      // no online collector set up: fall back to files
+    screen(`<h2>All done. Thank you!</h2><p>${CONFIG.collectNote}</p><p><b>Download both files:</b></p>${backupLinks()}
+      <p class="muted">If the download did not start, click each link.</p>`);
+    wireLinks(true);
+    return;
+  }
+  screen(`<h2>Saving your answers...</h2><p>Please keep this page open for a few seconds.</p>`);
+  const payload = {key: CONFIG.endpointKey, submission_id: submissionId, participant_id: S.pid, trials: S.rows, questions: S.questions};
+  let ok = false;
+  for (let attempt = 0; attempt < 3 && !ok; attempt++) {
+    ok = await sendToCollector(payload);
+    if (!ok) await sleep(1500 * (attempt + 1));
+  }
+  window.__DONE.saved = ok;
+  if (ok) {
+    screen(`<h2>All done. Thank you!</h2><p>Your answers were saved. You can close this page now.</p>
+      <p class="muted">Please do not discuss the study with other possible participants until data collection is over.</p>`);
+  } else {
+    screen(`<h2>All done, but saving did not work</h2>
+      <p>Your answers could not be sent (maybe the internet dropped). Please download these two files and send them to the researchers. Do not close this page until you have them.</p>
+      ${backupLinks()}<button class="main" id="retry">Try saving again</button><p class="muted" id="rmsg"></p>`);
+    wireLinks(true);
+    $("#retry").addEventListener("click", async () => {
+      $("#rmsg").textContent = "Trying...";
+      const again = await sendToCollector(payload);
+      window.__DONE.saved = again;
+      $("#rmsg").textContent = again ? "Saved. You can close this page." : "Still not saved. Please send the files.";
+    });
+  }
+}
+
+/* ---------- main ---------- */
+(async function main() {
+  if (!window.MANIFEST) { screen('<p class="err">stimuli/manifest.js is missing. Run make_stimuli_web.py first (see README).</p>'); return; }
+  if (window.MANIFEST.demo) $("#demo").style.display = "block";
+  if (CONFIG.nBlocks * (1 + CONFIG.controlImages) > window.MANIFEST.noise.length) { screen('<p class="err">Not enough no-object images for this many blocks. Run make_stimuli_web.py with a larger --n-noise.</p>'); return; }
+  window.addEventListener("beforeunload", e => { if (S.rows.length && !window.__DONE) { e.preventDefault(); e.returnValue = ""; } });
+  if (AUTO) { S.pid = "AUTO_" + Math.floor(Math.random() * 1e6); S.seed = xmur3(S.pid)(); S.version = S.seed % 3; S.rnd = mulberry32(S.seed); }
+  else { await consentScreen(); await idScreen(); await instructionScreen(); }
+  screen('<p>Loading images...</p><div class="bar"><div id="pb"></div></div>');
+  await preload(allUrls(), p => { const b = $("#pb"); if (b) b.style.width = Math.round(p * 100) + "%"; });
+  buildDesign();
+  await runAllBlocks();
+  if (AUTO) { S.questions = {participant_id: S.pid, believed: 3, study_guess: "auto", in_psy3200: "yes", data_use: "keep"}; }
+  else { await questionsScreen(); await debriefScreen(); }
+  await finishScreen();
+})();
+</script>
+</body>
+</html>
