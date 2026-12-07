@@ -1,0 +1,17 @@
+participant_id,native_language,mandarin_ability,session_start,block_order,block,block_pair,block_language,trial_in_block,trial_overall,condition,subtype,audio_syllable,video_syllable,stimulus_file,left_option,right_option,response,response_side,rt_ms,response_matches_audio,response_matches_video,visual_capture,fixation_ms,video_ms,playback_error,reps_per_type,autopilot,time
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,1,ni_nu,Chinese,1,1,AV_match,match,nu,nu,ni_nu__A-nu__V-nu.mp4,ni,nu,ni,left,322,0,0,,484,1639,,1,1,2026-12-07T22:30:32.997Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,1,ni_nu,Chinese,2,2,AV_match,match,ni,ni,ni_nu__A-ni__V-ni.mp4,ni,nu,nu,right,400,0,0,,521,1652,,1,1,2026-12-07T22:30:35.877Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,1,ni_nu,Chinese,3,3,AV_mismatch,reverse_A2V1,nu,ni,ni_nu__A-nu__V-ni.mp4,ni,nu,nu,right,228,1,0,0,559,1641,,1,1,2026-12-07T22:30:38.613Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,1,ni_nu,Chinese,4,4,AV_mismatch,mcgurk_A1V2,ni,nu,ni_nu__A-ni__V-nu.mp4,ni,nu,nu,right,202,0,1,1,527,1641,,1,1,2026-12-07T22:30:41.292Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,2,la_pa,English,1,5,AV_mismatch,reverse_A2V1,pa,la,la_pa__A-pa__V-la.mp4,pa,la,pa,left,398,1,0,0,610,1669,,1,1,2026-12-07T22:30:44.591Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,2,la_pa,English,2,6,AV_mismatch,mcgurk_A1V2,la,pa,la_pa__A-la__V-pa.mp4,pa,la,pa,left,165,0,1,1,655,1642,,1,1,2026-12-07T22:30:47.355Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,2,la_pa,English,3,7,AV_match,match,pa,pa,la_pa__A-pa__V-pa.mp4,pa,la,la,right,184,0,0,,619,1654,,1,1,2026-12-07T22:30:50.115Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,2,la_pa,English,4,8,AV_match,match,la,la,la_pa__A-la__V-la.mp4,pa,la,la,right,190,1,1,,405,1651,,1,1,2026-12-07T22:30:52.669Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,3,qi_qu,Chinese,1,9,AV_mismatch,mcgurk_A1V2,qi,qu,qi_qu__A-qi__V-qu.mp4,qi,qu,qu,right,387,0,1,1,449,1648,,1,1,2026-12-07T22:30:55.769Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,3,qi_qu,Chinese,2,10,AV_mismatch,reverse_A2V1,qu,qi,qi_qu__A-qu__V-qi.mp4,qi,qu,qi,left,291,0,1,1,685,1641,,1,1,2026-12-07T22:30:58.690Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,3,qi_qu,Chinese,3,11,AV_match,match,qu,qu,qi_qu__A-qu__V-qu.mp4,qi,qu,qu,right,273,1,1,,683,1640,,1,1,2026-12-07T22:31:01.603Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,3,qi_qu,Chinese,4,12,AV_match,match,qi,qi,qi_qu__A-qi__V-qi.mp4,qi,qu,qi,left,221,1,1,,404,1646,,1,1,2026-12-07T22:31:04.180Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,4,ba_ga,English,1,13,AV_mismatch,mcgurk_A1V2,ba,ga,ba_ga__A-ba__V-ga.mp4,ga,ba,ga,left,184,0,1,1,549,1650,,1,1,2026-12-07T22:31:07.181Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,4,ba_ga,English,2,14,AV_match,match,ba,ba,ba_ga__A-ba__V-ba.mp4,ga,ba,ba,right,185,1,1,,432,1641,,1,1,2026-12-07T22:31:09.748Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,4,ba_ga,English,3,15,AV_match,match,ga,ga,ba_ga__A-ga__V-ga.mp4,ga,ba,ga,left,253,1,1,,520,1641,,1,1,2026-12-07T22:31:12.464Z
+AUTOPILOT,English,None,2026-12-07_16-30-29,ni_nu>la_pa>qi_qu>ba_ga,4,ba_ga,English,4,16,AV_mismatch,reverse_A2V1,ga,ba,ba_ga__A-ga__V-ba.mp4,ga,ba,ga,left,307,1,0,0,462,1641,,1,1,2026-12-07T22:31:15.187Z
