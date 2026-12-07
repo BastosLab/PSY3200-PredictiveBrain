@@ -21,7 +21,7 @@ There are four blocks of 80 trials, in a random order for each participant, afte
 
 | | Sam is a **friend** (right 80%) | Sam is a **foe** (right 20%) |
 |---|---|---|
-| **Stable** symbols (the good symbol never changes) | stable-friend | stable-foe |
+| **Stable** symbols (the good symbol switches only 1–2 times per block) | stable-friend | stable-foe |
 | **Volatile** symbols (the good symbol switches every 10–16 trials) | volatile-friend | volatile-foe |
 
 The good symbol is correct on 80% of trials. After each block the participant answers two questions: "In the last 10 trials, how many times was Sam right?" and "...was the circle correct?" (0–10). The whole task takes about 15–17 minutes.

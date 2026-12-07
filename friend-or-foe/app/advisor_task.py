@@ -4,7 +4,7 @@ Advisor task (friend-or-foe): learning from symbols and from a social advisor.
 
 Each trial two symbols appear (circle, square). One of them is correct. Two sources of information:
   - Non-social: one symbol is correct on 80% of trials, the other on 20%. In VOLATILE blocks which symbol
-    is the good one flips every 10-16 trials; in STABLE blocks it never flips.
+    is the good one flips every 10-16 trials; in STABLE blocks it flips only 1-2 times per block.
   - Social: Sam, a simulated advisor, points to a symbol. FRIEND blocks: Sam is right on 80% of trials.
     FOE blocks: Sam is right on 20% of trials.
 After every choice the correct symbol is shown, and a tick or cross appears beside Sam's pick.
@@ -37,6 +37,7 @@ W, H = 960, 640
 P_GOOD = 0.8                    # good symbol correct on 80% of trials
 SAM_RIGHT = {"friend": 0.8, "foe": 0.2, "practice": 0.5}
 FLIP_RANGE = (10, 16)           # volatile: trials between flips
+STABLE_FLIPS = (1, 2)           # stable: number of flips per block (long segments)
 FIX_S, FEEDBACK_S, ITI_S = 0.4, 1.0, 0.3
 CHOICE_LIMIT_S = 3.0
 CONDITIONS = [("stable", "friend"), ("stable", "foe"), ("volatile", "friend"), ("volatile", "foe")]
@@ -63,9 +64,15 @@ def make_block(volatility, advisor, n, rng):
     """Trial list for one block."""
     good = rng.choice(["circle", "square"])
     segments, left = [], n
+    if volatility == "stable":
+        k = rng.randint(*STABLE_FLIPS)           # 1 or 2 flips, spread out with some jitter
+        base = n / (k + 1)
+        cuts = [round(base * i + rng.uniform(-0.2, 0.2) * base) for i in range(1, k + 1)]
+        segments = [b - a for a, b in zip([0] + cuts, cuts + [n])]
+        left = 0
     while left > 0:
-        length = left if volatility == "stable" else min(left, rng.randint(*FLIP_RANGE))
-        if volatility == "volatile" and 0 < left - length < FLIP_RANGE[0]:
+        length = min(left, rng.randint(*FLIP_RANGE))
+        if 0 < left - length < FLIP_RANGE[0]:
             length = left                        # avoid a tiny last segment
         segments.append(length)
         left -= length
