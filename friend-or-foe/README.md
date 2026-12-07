@@ -11,7 +11,7 @@ Final project for PSY 3200, The Predictive Brain (Vanderbilt, Fall 2026).
 
 ## The question
 
-Based on Behrens et al. (2008): how do people learn from a non-social source (the history of which symbol wins) and a social source (an advisor's advice), and do they weigh each by how reliable and how changeable it is?
+A predictive brain should learn faster from prediction errors when the world keeps changing, because old predictions go out of date quickly. Advice works like a prior, a prediction handed to us by someone else, so if it keeps producing prediction errors, a predictive brain should learn to ignore it or even reverse it. We ask two things. Do people update their beliefs about which symbol is good more quickly when the symbols are volatile than when they are stable? And do they learn to follow Sam when Sam is a friend, but go against Sam when Sam is a foe, and how quickly do they make that switch?
 
 ## What a participant does
 

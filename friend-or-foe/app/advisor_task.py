@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Advisor task (after Behrens et al., 2008, Nature): learning from symbols and from a social advisor.
+Advisor task (friend-or-foe): learning from symbols and from a social advisor.
 
 Each trial two symbols appear (circle, square). One of them is correct. Two sources of information:
   - Non-social: one symbol is correct on 80% of trials, the other on 20%. In VOLATILE blocks which symbol
