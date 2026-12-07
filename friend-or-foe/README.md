@@ -6,7 +6,44 @@ Final project for PSY 3200, The Predictive Brain (Vanderbilt, Fall 2026).
 
 | Folder | What goes in it |
 |---|---|
-| [`app/`](app/) | All the code and files needed to run the app |
-| [`data/`](data/) | Data the app collects (CSV files etc.) |
+| [`app/`](app/) | The app (`advisor_task.py`) |
+| [`data/`](data/) | Data the app collects (CSV files) |
 
-Describe the project here: the question, what a participant does, and how to run the app.
+## The question
+
+Based on Behrens et al. (2008): how do people learn from a non-social source (the history of which symbol wins) and a social source (an advisor's advice), and do they weigh each by how reliable and how changeable it is?
+
+## What a participant does
+
+Each trial shows a **circle** and a **square**, and one of them is correct. Sam, a simulated advisor, points to one and says "I'd pick this one". The participant picks with ← / → within 3 seconds. Then the correct symbol is outlined in green, and a tick or cross appears beside Sam's pick.
+
+There are four blocks of 80 trials, in a random order for each participant, after 20 practice trials:
+
+| | Sam is a **friend** (right 80%) | Sam is a **foe** (right 20%) |
+|---|---|---|
+| **Stable** symbols (the good symbol never changes) | stable-friend | stable-foe |
+| **Volatile** symbols (the good symbol switches every 10–16 trials) | volatile-friend | volatile-foe |
+
+The good symbol is correct on 80% of trials. After each block the participant answers two questions: "In the last 10 trials, how many times was Sam right?" and "...was the circle correct?" (0–10). The whole task takes about 15–17 minutes.
+
+## How to run the app
+
+You need Python 3 with tkinter (included with the python.org and Anaconda installers). Nothing else needs installing.
+
+```bash
+cd friend-or-foe/app
+python3 advisor_task.py
+```
+
+Type the participant code (P01, P02, ...; never a real name, because this repository is public), then follow the screen. Keys: ← / → choose, SPACE continues, ESC quits (data so far is kept).
+
+Testing:
+
+```bash
+python3 advisor_task.py --trials 12 --practice 4     # short run
+python3 advisor_task.py --autopilot --speed 40       # random answers, very fast
+```
+
+## Data
+
+Each trial is saved to `data/AdvisorTask_<code>_<date>_<time>.csv` as soon as it ends. Columns include the block condition, which symbol was good, flips, the correct symbol, where Sam pointed and whether Sam was right, the choice, whether it followed Sam, correctness, reaction time (ms) and timeouts. The belief answers go to the matching `..._probes.csv`, next to the actual values from the last 10 trials.
