@@ -74,8 +74,8 @@ const CONFIG = {
   stat:          Q.get("stat") || "message",   // which post-message images show the note: "message" (the message image only), "all" (every image), "none"
   imgPx:         num("img", 300),
   collectNote:   "Please email both downloaded files to the researchers (names are on the sheet next to this computer).",
-  endpoint:      "",                      // paste your own Google Apps Script web app URL here to save data
-  endpointKey:   "CHANGE-ME-TO-YOUR-OWN-KEY",                    // must match KEY in collector.gs
+  endpoint:      "https://script.google.com/macros/s/AKfycbzjvq_NB_2D3jm5YmE2ylj7_8OFNc0nDxiQGnblt7UYiplxRsu_tTsrxTANEA-c0GpSzg/exec",                      // paste your own Google Apps Script web app URL here to save data
+  endpointKey:   "psy3200-bd9a8dce9f",                    // must match KEY in collector.gs
 };
 const AUTO = Q.get("auto") === "1";                  // test mode: the computer answers (files are named AUTO_...)
 if (AUTO && Q.get("endpoint")) CONFIG.endpoint = Q.get("endpoint");   // only in test mode

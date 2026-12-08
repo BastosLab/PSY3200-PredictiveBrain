@@ -5,7 +5,7 @@ Seeing Shapes in Noise is a web page. There is nothing to install.
 Live version: https://barockct.github.io/shapes-in-noise/?probe=2
 Open it in Chrome, Edge or Safari on a laptop. Sit about an arm's length from the screen and do not zoom the page. A full session is 8 rounds and takes about 10 to 12 minutes.
 
-Run it on your own computer: open index.html in Chrome (double-click it). In this copy no online collector is set, so at the end the page shows two download links (trials and questions CSV files).
+Run it on your own computer: open index.html in Chrome (double-click it) and add ?probe=2 to the end of the address for the full design. This copy saves to the same Google Sheet as the live version, so a finished session is uploaded to data/ automatically. If you are only testing, type a participant code that starts with TEST so your session is not counted.
 
 Options added to the end of the address:
 - ?probe=2 adds trials where the message image is asked about an object the message never named (needed for H2).

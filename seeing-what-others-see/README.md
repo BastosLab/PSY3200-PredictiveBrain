@@ -50,7 +50,7 @@ H4. A bigger percentage gives a bigger rise (dose-response).
 
 | File | What it is |
 |---|---|
-| `app/index.html` | The experiment (one file; open it in a browser). In this copy the online collector address is empty, so at the end the page offers two CSV downloads instead of saving to our Sheet. |
+| `app/index.html` | The experiment (one file; open it in a browser). It saves finished sessions to our Google Sheet, and from there they are uploaded to `data/` automatically. |
 | `app/stimuli/` | The black and white images and `manifest.js` (which image is which and its fixed percentage). |
 | `app/collector.gs` | Google Apps Script that receives each finished session and writes it to a Google Sheet. |
 | `app/make_stimuli_web.py` | Builds the images from photos (the original photos are not included). |
@@ -61,7 +61,7 @@ H4. A bigger percentage gives a bigger rise (dose-response).
 
 ## Try it locally
 
-Open `app/index.html` in Chrome (double-click it). Add `?blocks=1` to the address for a one-round test, or `?auto=1&blocks=1` to have the computer answer for you. A full session is 8 rounds, about 10 minutes. The live version used for collection is https://barockct.github.io/shapes-in-noise/ .
+Open `app/index.html` in Chrome (double-click it). Add `?blocks=1` to the address for a one-round test, or `?auto=1&blocks=1` to have the computer answer for you. A full session is 8 rounds, about 10 minutes. This copy saves to the same Google Sheet as the live version, so a finished session is uploaded to data/ automatically. If you are only testing, type a participant code that starts with TEST so it is not counted. The live version used for collection is https://barockct.github.io/shapes-in-noise/ .
 
 To test the analysis:
 
@@ -76,7 +76,7 @@ python3 analyze.py sim_data --out analysis --include-test
 
 ## Data and privacy
 
-No names or emails are collected, only a random code. Participants consent first, are told at the end that the percentages were made up, and can choose to remove their data. Real data are not in this repository.
+No names or emails are collected, only a random code. Participants consent first, are told at the end that the percentages were made up, and can choose to remove their data. Finished sessions are uploaded to data/ automatically (see app/README.md), as files named with the random participant code and the date.
 
 ## Known limits
 
