@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+IsaiahMasterson,2026-12-08,practice,volatile,practice,50,40,50.0,80.0,20,10,2026-12-08T16:57:21
+IsaiahMasterson,2026-12-08,1,stable,foe,33,25,20.0,40.0,55,10,2026-12-08T16:59:34
+IsaiahMasterson,2026-12-08,2,stable,friend,55,50,80.0,20.0,55,10,2026-12-08T17:01:49
+IsaiahMasterson,2026-12-08,3,stable,friend,85,54,80.0,20.0,55,10,2026-12-08T17:04:00
+IsaiahMasterson,2026-12-08,4,volatile,friend,90,60,80.0,90.0,55,10,2026-12-08T17:06:09
+IsaiahMasterson,2026-12-08,5,volatile,friend,55,60,80.0,80.0,55,10,2026-12-08T17:08:23
+IsaiahMasterson,2026-12-08,6,volatile,foe,10,50,20.0,20.0,55,10,2026-12-08T17:10:41
+IsaiahMasterson,2026-12-08,7,stable,foe,25,50,20.0,70.0,55,10,2026-12-08T17:12:56
+IsaiahMasterson,2026-12-08,8,volatile,foe,33,53,20.0,90.0,55,10,2026-12-08T17:15:08
