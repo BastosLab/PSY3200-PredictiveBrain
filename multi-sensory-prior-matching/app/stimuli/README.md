@@ -6,6 +6,6 @@ zero-mean, equal contrast); the task adds noise on the fly. The bouncing ball an
 
 ## Still missing (team to add)
 
-- The original face and ball photographs (stock images) and their sources/licences.
-- The script that cropped, grayscaled, masked and normalised them, and the script that cut the speech clips.
+- The original face photographs (stock images) in `originals/faces/` and the sources/licences of all originals. The 20 original ball photographs are in `originals/balls/` (numbered by the team's own order; not necessarily the order of `balls/ball_NN.png`). Several carry stock-site watermarks, so check licences before keeping them in a public repository.
+- The script that cropped, grayscaled, masked and normalised them (the processing steps are only described in `../../README.md`; a quick reconstruction did not reproduce the embedded templates, so none is included), and the script that cut the speech clips.
 - The original sentence recordings the clips came from (class stimuli, `sentNN.wav`).
