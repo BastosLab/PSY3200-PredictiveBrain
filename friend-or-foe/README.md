@@ -24,7 +24,7 @@ There are four blocks of 80 trials, in a random order for each participant, afte
 | **Stable** symbols (the good symbol switches only 1–2 times per block) | stable-friend | stable-foe |
 | **Volatile** symbols (the good symbol switches every 10–16 trials) | volatile-friend | volatile-foe |
 
-The good symbol is correct on 80% of trials. After each block the participant answers two questions: "In the last 10 trials, how many times was Sam right?" and "...was the circle correct?" (0–10). The whole task takes about 15–17 minutes.
+The good symbol is correct on 80% of trials. After the practice and after each block the participant answers two questions, as percentages (0–100): "Across this whole block, how often was Sam right?" and "In the last 10 trials, how often was the CIRCLE (shown as a picture) the right answer?" The whole task takes about 15–17 minutes.
 
 ## How to run the app
 
@@ -46,4 +46,4 @@ python3 advisor_task.py --autopilot --speed 40       # random answers, very fast
 
 ## Data
 
-Each trial is saved to `data/AdvisorTask_<code>_<date>_<time>.csv` as soon as it ends. Columns include the block condition, which symbol was good, flips, the correct symbol, where Sam pointed and whether Sam was right, the choice, whether it followed Sam, correctness, reaction time (ms) and timeouts. The belief answers go to the matching `..._probes.csv`, next to the actual values from the last 10 trials.
+Each trial is saved to `data/AdvisorTask_<code>_<date>_<time>.csv` as soon as it ends. Columns include the block condition, which symbol was good, flips, the correct symbol, where Sam pointed and whether Sam was right, the choice, whether it followed Sam, correctness, reaction time (ms) and timeouts. The belief answers go to the matching `..._probes.csv`, next to the actual values (Sam: whole block; circle: last 10 trials).

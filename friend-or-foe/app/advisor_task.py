@@ -10,7 +10,7 @@ Each trial two symbols appear (circle, square). One of them is correct. Two sour
 After every choice the correct symbol is shown, and a tick or cross appears beside Sam's pick.
 
 4 blocks = symbol volatility (stable, volatile) x advisor (friend, foe), 80 trials each, order shuffled per
-participant, plus 20 practice trials (Sam right 50%). After each block: two belief questions.
+participant, plus 20 practice trials (Sam right 50%). After the practice and after each block: two belief questions in percent (how often Sam was right in the whole block; how often the circle was correct in the last 10 trials).
 
     python3 advisor_task.py                                   # asks for a participant code
     python3 advisor_task.py --participant P01
@@ -45,9 +45,9 @@ TRIAL_FIELDS = ["participant", "seed", "block_order", "block", "phase", "symbol_
                 "trial", "trial_in_block", "good_symbol", "p_circle_correct", "segment", "flip_trial",
                 "correct_symbol", "circle_side", "sam_points_to", "sam_side", "sam_right",
                 "choice", "choice_side", "followed_sam", "correct", "rt_ms", "timeout", "points", "timestamp"]
-PROBE_FIELDS = ["participant", "block", "symbol_volatility", "advisor", "sam_right_last10_reported",
-                "circle_correct_last10_reported", "sam_right_last10_actual", "circle_correct_last10_actual",
-                "timestamp"]
+PROBE_FIELDS = ["participant", "block", "symbol_volatility", "advisor", "sam_right_block_reported_pct",
+                "circle_correct_last10_reported_pct", "sam_right_block_actual_pct", "circle_correct_last10_actual_pct",
+                "n_trials", "n_last10", "timestamp"]
 INK, MUTE, BG = "#16181c", "#6b7078", "#ffffff"
 GREEN, RED, SAM_SHIRT, SKIN = "#1a9b4b", "#d23b2b", "#3d6fb6", "#e9b98f"
 
@@ -172,23 +172,27 @@ class AdvisorTask:
 
     def instructions(self):
         self.clear()
-        lines = [
-            "On every trial a circle and a square appear. One of them is correct.",
-            "Pick the one you think is correct with  ←  or  → .",
-            "",
-            "One symbol tends to be correct more often than the other,",
-            "but which one can change during a block.",
-            "",
-            "Sam, a simulated advisor, points to the symbol Sam would pick.",
-            "Sam's advice can be helpful or misleading, and may differ between blocks.",
-            "",
-            "After each choice you see the correct answer. You get 1 point per correct choice.",
-            "Answer within 3 seconds.",
+        R1, R2 = "#b36b00", SAM_SHIRT
+        # (y, text, size, weight, colour)
+        items = [
+            (42, "How it works", 28, "bold", INK),
+            (92, "On every trial a circle and a square appear. One of them is correct.", 17, "normal", INK),
+            (118, "Pick the one you think is correct with  \u2190  or  \u2192 .", 17, "normal", INK),
+            (166, "In every block, TWO RULES are running at the same time:", 20, "bold", INK),
+            (212, "RULE 1:  THE SHAPES", 19, "bold", R1),
+            (240, "One shape is correct MORE OFTEN than the other.", 17, "normal", INK),
+            (266, "That shape that is more often correct can SWITCH at any time during the block.", 17, "normal", INK),
+            (314, "RULE 2:  SAM", 19, "bold", R2),
+            (342, "Sam will point to the shape he would pick.", 17, "normal", INK),
+            (368, "In each block, Sam is EITHER mostly RIGHT OR mostly WRONG,", 17, "normal", INK),
+            (394, "A new block may have a different Sam.", 17, "normal", INK),
+            (444, "These two rules work independently of each other.", 17, "bold", INK),
+            (494, "After each choice you see the correct answer. You get 1 point per correct choice.", 16, "normal", INK),
+            (520, "Answer within 3 seconds.", 16, "normal", INK),
         ]
-        self.text(W / 2, 90, "How it works", 30, "bold")
-        for i, line in enumerate(lines):
-            self.text(W / 2, 160 + i * 30, line, 17)
-        self.text(W / 2, H - 70, "Press SPACE to start 20 practice trials", 18, "bold")
+        for y, line, size, weight, colour in items:
+            self.text(W / 2, y, line, size, weight, fill=colour)
+        self.text(W / 2, H - 50, "Press SPACE to start 20 practice trials", 18, "bold")
         self.state = {"k": "wait_space", "next": self.block_intro}
         if self.args.autopilot:
             self.after(0.5, self.block_intro)
@@ -254,7 +258,7 @@ class AdvisorTask:
     # ---------- trial ----------
     def next_trial(self):
         if self.t_in_block >= len(self.trials):
-            return self.probe() if self.blocks[self.block_i][0] != "practice" else self.end_block()
+            return self.probe()
         self.clear()
         self.text(W / 2, 450, "+", 40)
         self.after(FIX_S, self.show_choice)
@@ -323,33 +327,43 @@ class AdvisorTask:
     def probe(self):
         self.clear()
         label, vol, adv, _ = self.blocks[self.block_i]
-        last = self.history[-10:]
-        actual = (sum(s for s, _ in last), sum(c for _, c in last))
-        self.text(W / 2, 90, "Quick questions about the last 10 trials", 26, "bold")
+        n = max(1, len(self.history))                 # whole block (history is reset at the start of each block)
+        last = self.history[-10:] or [(0, 0)]
+        actual = (100 * sum(s for s, _ in self.history) / n, 100 * sum(c for _, c in last) / len(last))
+        self.text(W / 2, 80, "Quick questions", 26, "bold")
         self.frame = tk.Frame(self.root, bg=BG)
         scales = []
-        for q in ("How many times was Sam right?", "How many times was the CIRCLE correct?"):
-            tk.Label(self.frame, text=q, font=("Helvetica", 17), bg=BG, fg=INK).pack(pady=(26, 4))
-            s = tk.Scale(self.frame, from_=0, to=10, orient="horizontal", length=420, font=("Helvetica", 13),
-                         bg=BG, highlightthickness=0, tickinterval=1)
-            s.set(5)
+        for i, (q, note) in enumerate((("Across this whole block, how often was Sam right?", "(percent of the trials in this block)"),
+                                       ("In the last 10 trials, how often was the CIRCLE the right answer?", "(percent of the last 10 trials)"))):
+            row = tk.Frame(self.frame, bg=BG)
+            row.pack(pady=(24, 4))
+            tk.Label(row, text=q, font=("Helvetica", 17), bg=BG, fg=INK).pack(side="left")
+            if i == 1:                                # show the circle as it looks in the task
+                pic = tk.Canvas(row, width=34, height=34, bg=BG, highlightthickness=0)
+                pic.create_oval(3, 3, 31, 31, fill="#e08a1e", outline="")
+                pic.pack(side="left", padx=(8, 0))
+            s = tk.Scale(self.frame, from_=0, to=100, orient="horizontal", length=560, font=("Helvetica", 13),
+                         bg=BG, highlightthickness=0, tickinterval=10, resolution=1)
+            s.set(50)
             s.pack()
+            tk.Label(self.frame, text=note, font=("Helvetica", 12), bg=BG, fg=MUTE).pack()
             scales.append(s)
 
         def save():
             with open(self.probe_path, "a", newline="") as f:
                 csv.DictWriter(f, fieldnames=PROBE_FIELDS).writerow({
                     "participant": self.name, "block": label, "symbol_volatility": vol, "advisor": adv,
-                    "sam_right_last10_reported": scales[0].get(), "circle_correct_last10_reported": scales[1].get(),
-                    "sam_right_last10_actual": actual[0], "circle_correct_last10_actual": actual[1],
+                    "sam_right_block_reported_pct": scales[0].get(), "circle_correct_last10_reported_pct": scales[1].get(),
+                    "sam_right_block_actual_pct": round(actual[0], 1), "circle_correct_last10_actual_pct": round(actual[1], 1),
+                    "n_trials": len(self.history), "n_last10": len(last),
                     "timestamp": datetime.now().isoformat(timespec="seconds")})
             self.end_block()
 
         tk.Button(self.frame, text="Continue", command=save, font=("Helvetica", 15), width=12).pack(pady=30)
-        self.cv.create_window(W / 2, 330, window=self.frame)
+        self.cv.create_window(W / 2, 345, window=self.frame)
         if self.args.autopilot:
             for s in scales:
-                s.set(self.rng.randint(0, 10))
+                s.set(self.rng.randint(0, 100))
             self.after(0.5, save)
 
     def end_block(self):
