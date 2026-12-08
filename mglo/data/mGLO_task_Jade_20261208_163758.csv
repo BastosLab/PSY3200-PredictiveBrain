@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+Jade,1,3,Dog picture only,1,True,15,A A A,True,same,10629,True,False,2026-12-08 16:38:33
+Jade,1,3,Dog picture only,2,True,15,A A A,True,same,2711,True,False,2026-12-08 16:38:39
+Jade,1,3,Dog picture only,3,True,15,A A A,True,different,2443,False,False,2026-12-08 16:38:45
+Jade,1,3,Dog picture only,4,True,15,A A A,True,same,3984,True,False,2026-12-08 16:38:52
+Jade,1,3,Dog picture only,5,True,15,A A A,True,same,27290,True,False,2026-12-08 16:39:22
+Jade,1,3,Dog picture only,6,True,15,A A A,True,different,37233,False,False,2026-12-08 16:40:02
+Jade,1,3,Dog picture only,7,True,15,A A A,True,different,1398,False,False,2026-12-08 16:40:07
+Jade,1,3,Dog picture only,8,True,15,A A A,True,different,1838,False,False,2026-12-08 16:40:12
+Jade,1,3,Dog picture only,9,True,15,A A A,True,different,1403,False,False,2026-12-08 16:40:16
+Jade,1,3,Dog picture only,10,True,15,A A A,True,different,2441,False,False,2026-12-08 16:40:22
+Jade,1,3,Dog picture only,11,True,15,A A A,True,different,2809,False,False,2026-12-08 16:40:28
+Jade,1,3,Dog picture only,12,True,15,A A A,True,different,3566,False,False,2026-12-08 16:40:34
+Jade,1,3,Dog picture only,13,True,15,A A A,True,different,1799,False,False,2026-12-08 16:40:39
+Jade,1,3,Dog picture only,14,True,15,A A A,True,different,8336,False,False,2026-12-08 16:40:51
+Jade,1,3,Dog picture only,15,True,15,A A A,True,different,7364,False,False,2026-12-08 16:41:01
+Jade,1,3,Dog picture only,16,True,15,A A A,True,different,3493,False,False,2026-12-08 16:41:08
+Jade,1,3,Dog picture only,17,True,15,A A A,True,different,1548,False,False,2026-12-08 16:41:12
+Jade,1,3,Dog picture only,18,True,15,A A A,True,different,1669,False,False,2026-12-08 16:41:17
+Jade,1,3,Dog picture only,19,True,15,A A A,True,different,1229,False,False,2026-12-08 16:41:21
+Jade,1,3,Dog picture only,20,True,15,A A A,True,different,1627,False,False,2026-12-08 16:41:26
+Jade,1,3,Dog picture only,21,False,17,A A O,False,different,1094,True,False,2026-12-08 16:41:30
+Jade,1,3,Dog picture only,22,False,15,A A A,True,different,1327,False,False,2026-12-08 16:41:34
+Jade,1,3,Dog picture only,23,False,17,A A O,False,different,586,True,False,2026-12-08 16:41:38
+Jade,1,3,Dog picture only,24,False,16,A A B,False,different,1323,True,False,2026-12-08 16:41:42
+Jade,1,3,Dog picture only,25,False,17,A A O,False,different,1089,True,False,2026-12-08 16:41:47
+Jade,1,3,Dog picture only,26,False,15,A A A,True,different,1447,False,False,2026-12-08 16:41:51
+Jade,1,3,Dog picture only,27,False,15,A A A,True,different,1400,False,False,2026-12-08 16:41:56
+Jade,1,3,Dog picture only,28,False,16,A A B,False,different,2465,True,False,2026-12-08 16:42:01
+Jade,1,3,Dog picture only,29,False,15,A A A,True,different,1316,False,False,2026-12-08 16:42:06
+Jade,1,3,Dog picture only,30,False,15,A A A,True,different,1364,False,False,2026-12-08 16:42:10
+Jade,1,3,Dog picture only,31,False,15,A A A,True,different,1943,False,False,2026-12-08 16:42:15
+Jade,1,3,Dog picture only,32,False,15,A A A,True,different,747,False,False,2026-12-08 16:42:19
+Jade,1,3,Dog picture only,33,False,15,A A A,True,different,1376,False,False,2026-12-08 16:42:23
+Jade,1,3,Dog picture only,34,False,16,A A B,False,different,2100,True,False,2026-12-08 16:42:28
+Jade,1,3,Dog picture only,35,False,15,A A A,True,different,678,False,False,2026-12-08 16:42:32
+Jade,1,3,Dog picture only,36,False,16,A A B,False,same,19343,False,True,2026-12-08 16:42:55
+Jade,1,3,Dog picture only,37,False,15,A A A,True,same,872,True,False,2026-12-08 16:42:59
+Jade,1,3,Dog picture only,38,False,17,A A O,False,different,1435,True,False,2026-12-08 16:43:03
+Jade,1,3,Dog picture only,39,False,15,A A A,True,same,1225,True,False,2026-12-08 16:43:07
+Jade,1,3,Dog picture only,40,False,16,A A B,False,different,1109,True,False,2026-12-08 16:43:11
+Jade,1,3,Dog picture only,41,False,15,A A A,True,same,1180,True,False,2026-12-08 16:43:16
+Jade,1,3,Dog picture only,42,False,15,A A A,True,same,1087,True,False,2026-12-08 16:43:20
+Jade,1,3,Dog picture only,43,False,15,A A A,True,same,1006,True,False,2026-12-08 16:43:24
+Jade,1,3,Dog picture only,44,False,15,A A A,True,same,951,True,False,2026-12-08 16:43:28
+Jade,1,3,Dog picture only,45,False,15,A A A,True,same,1015,True,False,2026-12-08 16:43:32
+Jade,1,3,Dog picture only,46,False,16,A A B,False,different,783,True,False,2026-12-08 16:43:36
+Jade,1,3,Dog picture only,47,False,17,A A O,False,same,772,False,False,2026-12-08 16:43:40
+Jade,1,3,Dog picture only,48,False,17,A A O,False,different,498,True,False,2026-12-08 16:43:43
+Jade,1,3,Dog picture only,49,False,15,A A A,True,same,743,True,False,2026-12-08 16:43:47
+Jade,1,3,Dog picture only,50,False,15,A A A,True,same,810,True,False,2026-12-08 16:43:51
+Jade,1,3,Dog picture only,51,False,15,A A A,True,same,915,True,False,2026-12-08 16:43:55
+Jade,1,3,Dog picture only,52,False,17,A A O,False,different,609,True,False,2026-12-08 16:43:59
+Jade,1,3,Dog picture only,53,False,15,A A A,True,same,867,True,False,2026-12-08 16:44:03
+Jade,1,3,Dog picture only,54,False,16,A A B,False,different,662,True,False,2026-12-08 16:44:06
+Jade,1,3,Dog picture only,55,False,15,A A A,True,same,2696,True,False,2026-12-08 16:44:12
+Jade,1,3,Dog picture only,56,False,15,A A A,True,same,1151,True,False,2026-12-08 16:44:16
+Jade,1,3,Dog picture only,57,False,17,A A O,False,different,553,True,False,2026-12-08 16:44:20
+Jade,1,3,Dog picture only,58,False,16,A A B,False,different,879,True,False,2026-12-08 16:44:24
+Jade,1,3,Dog picture only,59,False,16,A A B,False,different,603,True,False,2026-12-08 16:44:28
+Jade,1,3,Dog picture only,60,False,15,A A A,True,same,1036,True,False,2026-12-08 16:44:32
+Jade,1,3,Dog picture only,61,False,15,A A A,True,same,1095,True,False,2026-12-08 16:44:36
+Jade,1,3,Dog picture only,62,False,17,A A O,False,different,842,True,False,2026-12-08 16:44:40
+Jade,1,3,Dog picture only,63,False,15,A A A,True,same,782,True,False,2026-12-08 16:44:44
+Jade,1,3,Dog picture only,64,False,17,A A O,False,same,1495,False,False,2026-12-08 16:44:48
+Jade,1,3,Dog picture only,65,False,15,A A A,True,same,714,True,False,2026-12-08 16:44:52
+Jade,1,3,Dog picture only,66,False,16,A A B,False,different,612,True,False,2026-12-08 16:44:56
+Jade,2,2,Cat + meow,1,True,5,BY BY BY,True,same,653,True,False,2026-12-08 16:45:06
+Jade,2,2,Cat + meow,2,True,5,BY BY BY,True,same,576,True,False,2026-12-08 16:45:10
+Jade,2,2,Cat + meow,3,True,5,BY BY BY,True,same,897,True,False,2026-12-08 16:45:13
+Jade,2,2,Cat + meow,4,True,5,BY BY BY,True,same,523,True,False,2026-12-08 16:45:17
+Jade,2,2,Cat + meow,5,True,5,BY BY BY,True,same,552,True,False,2026-12-08 16:45:21
+Jade,2,2,Cat + meow,6,True,5,BY BY BY,True,same,669,True,False,2026-12-08 16:45:24
+Jade,2,2,Cat + meow,7,True,5,BY BY BY,True,same,1026,True,False,2026-12-08 16:45:29
+Jade,2,2,Cat + meow,8,True,5,BY BY BY,True,same,650,True,False,2026-12-08 16:45:32
+Jade,2,2,Cat + meow,9,True,5,BY BY BY,True,same,548,True,False,2026-12-08 16:45:36
+Jade,2,2,Cat + meow,10,True,5,BY BY BY,True,same,759,True,False,2026-12-08 16:45:40
+Jade,2,2,Cat + meow,11,True,5,BY BY BY,True,same,716,True,False,2026-12-08 16:45:43
+Jade,2,2,Cat + meow,12,True,5,BY BY BY,True,same,532,True,False,2026-12-08 16:45:47
+Jade,2,2,Cat + meow,13,True,5,BY BY BY,True,same,682,True,False,2026-12-08 16:45:51
+Jade,2,2,Cat + meow,14,True,5,BY BY BY,True,same,2825,True,False,2026-12-08 16:45:57
+Jade,2,2,Cat + meow,15,True,5,BY BY BY,True,same,1368,True,False,2026-12-08 16:46:01
+Jade,2,2,Cat + meow,16,True,5,BY BY BY,True,same,2207,True,True,2026-12-08 16:46:06
+Jade,2,2,Cat + meow,17,True,5,BY BY BY,True,same,1624,True,True,2026-12-08 16:46:11
+Jade,2,2,Cat + meow,18,True,5,BY BY BY,True,same,813,True,False,2026-12-08 16:46:15
+Jade,2,2,Cat + meow,19,True,5,BY BY BY,True,same,690,True,False,2026-12-08 16:46:19
+Jade,2,2,Cat + meow,20,True,5,BY BY BY,True,same,1233,True,False,2026-12-08 16:46:23
+Jade,2,2,Cat + meow,21,False,5,BY BY BY,True,same,698,True,False,2026-12-08 16:46:27
+Jade,2,2,Cat + meow,22,False,5,BY BY BY,True,same,798,True,False,2026-12-08 16:46:31
+Jade,2,2,Cat + meow,23,False,5,BY BY BY,True,same,684,True,False,2026-12-08 16:46:34
+Jade,2,2,Cat + meow,24,False,13,BY BY OY,False,same,663,False,False,2026-12-08 16:46:38
+Jade,2,2,Cat + meow,25,False,5,BY BY BY,True,same,758,True,False,2026-12-08 16:46:42
+Jade,2,2,Cat + meow,26,False,5,BY BY BY,True,same,718,True,False,2026-12-08 16:46:46
+Jade,2,2,Cat + meow,27,False,5,BY BY BY,True,same,735,True,False,2026-12-08 16:46:50
+Jade,2,2,Cat + meow,28,False,13,BY BY OY,False,different,591,True,False,2026-12-08 16:46:53
+Jade,2,2,Cat + meow,29,False,13,BY BY OY,False,different,424,True,False,2026-12-08 16:46:57
+Jade,2,2,Cat + meow,30,False,5,BY BY BY,True,same,828,True,False,2026-12-08 16:47:01
+Jade,2,2,Cat + meow,31,False,13,BY BY OY,False,different,403,True,False,2026-12-08 16:47:04
+Jade,2,2,Cat + meow,32,False,5,BY BY BY,True,same,574,True,False,2026-12-08 16:47:08
+Jade,2,2,Cat + meow,33,False,5,BY BY BY,True,same,965,True,False,2026-12-08 16:47:12
+Jade,2,2,Cat + meow,34,False,5,BY BY BY,True,same,632,True,False,2026-12-08 16:47:15
+Jade,2,2,Cat + meow,35,False,14,BY BY OO,False,different,407,True,False,2026-12-08 16:47:19
+Jade,2,2,Cat + meow,36,False,8,BY BY AX,False,different,867,True,False,2026-12-08 16:47:23
+Jade,2,2,Cat + meow,37,False,13,BY BY OY,False,different,803,True,False,2026-12-08 16:47:27
+Jade,2,2,Cat + meow,38,False,13,BY BY OY,False,different,610,True,False,2026-12-08 16:47:30
+Jade,2,2,Cat + meow,39,False,5,BY BY BY,True,same,761,True,False,2026-12-08 16:47:34
+Jade,2,2,Cat + meow,40,False,5,BY BY BY,True,same,1063,True,False,2026-12-08 16:47:38
+Jade,2,2,Cat + meow,41,False,13,BY BY OY,False,different,790,True,False,2026-12-08 16:47:42
+Jade,2,2,Cat + meow,42,False,5,BY BY BY,True,same,1619,True,False,2026-12-08 16:47:47
+Jade,2,2,Cat + meow,43,False,5,BY BY BY,True,same,1290,True,False,2026-12-08 16:47:51
+Jade,2,2,Cat + meow,44,False,5,BY BY BY,True,same,720,True,False,2026-12-08 16:47:55
+Jade,2,2,Cat + meow,45,False,7,BY BY AY,False,different,1005,True,False,2026-12-08 16:47:59
+Jade,2,2,Cat + meow,46,False,5,BY BY BY,True,same,502,True,False,2026-12-08 16:48:03
+Jade,2,2,Cat + meow,47,False,5,BY BY BY,True,same,530,True,False,2026-12-08 16:48:06
+Jade,2,2,Cat + meow,48,False,5,BY BY BY,True,same,634,True,False,2026-12-08 16:48:10
+Jade,2,2,Cat + meow,49,False,5,BY BY BY,True,same,644,True,False,2026-12-08 16:48:14
+Jade,2,2,Cat + meow,50,False,5,BY BY BY,True,same,765,True,False,2026-12-08 16:48:18
+Jade,2,2,Cat + meow,51,False,5,BY BY BY,True,same,740,True,False,2026-12-08 16:48:21
+Jade,2,2,Cat + meow,52,False,5,BY BY BY,True,same,661,True,False,2026-12-08 16:48:25
+Jade,2,2,Cat + meow,53,False,5,BY BY BY,True,same,331,True,False,2026-12-08 16:48:29
+Jade,2,2,Cat + meow,54,False,5,BY BY BY,True,same,518,True,False,2026-12-08 16:48:32
+Jade,2,2,Cat + meow,55,False,12,BY BY BO,False,different,460,True,False,2026-12-08 16:48:36
+Jade,2,2,Cat + meow,56,False,5,BY BY BY,True,same,669,True,False,2026-12-08 16:48:39
+Jade,2,2,Cat + meow,57,False,5,BY BY BY,True,same,661,True,False,2026-12-08 16:48:43
+Jade,2,2,Cat + meow,58,False,5,BY BY BY,True,same,598,True,False,2026-12-08 16:48:47
+Jade,2,2,Cat + meow,59,False,5,BY BY BY,True,same,546,True,False,2026-12-08 16:48:50
+Jade,2,2,Cat + meow,60,False,5,BY BY BY,True,same,500,True,False,2026-12-08 16:48:54
+Jade,2,2,Cat + meow,61,False,5,BY BY BY,True,same,1390,True,False,2026-12-08 16:48:58
+Jade,2,2,Cat + meow,62,False,5,BY BY BY,True,same,640,True,False,2026-12-08 16:49:02
+Jade,2,2,Cat + meow,63,False,5,BY BY BY,True,same,728,True,False,2026-12-08 16:49:06
+Jade,2,2,Cat + meow,64,False,14,BY BY OO,False,different,434,True,False,2026-12-08 16:49:09
+Jade,2,2,Cat + meow,65,False,5,BY BY BY,True,same,539,True,False,2026-12-08 16:49:13
+Jade,2,2,Cat + meow,66,False,6,BY BY BX,False,different,428,True,False,2026-12-08 16:49:17
+Jade,2,2,Cat + meow,67,False,14,BY BY OO,False,different,336,True,False,2026-12-08 16:49:20
+Jade,2,2,Cat + meow,68,False,5,BY BY BY,True,same,727,True,False,2026-12-08 16:49:24
+Jade,2,2,Cat + meow,69,False,6,BY BY BX,False,different,473,True,False,2026-12-08 16:49:27
+Jade,2,2,Cat + meow,70,False,6,BY BY BX,False,different,350,True,False,2026-12-08 16:49:31
+Jade,2,2,Cat + meow,71,False,5,BY BY BY,True,same,635,True,False,2026-12-08 16:49:34
+Jade,2,2,Cat + meow,72,False,6,BY BY BX,False,different,418,True,False,2026-12-08 16:49:38
+Jade,2,2,Cat + meow,73,False,7,BY BY AY,False,different,595,True,False,2026-12-08 16:49:42
+Jade,2,2,Cat + meow,74,False,12,BY BY BO,False,different,944,True,False,2026-12-08 16:49:46
+Jade,2,2,Cat + meow,75,False,5,BY BY BY,True,same,814,True,False,2026-12-08 16:49:49
+Jade,2,2,Cat + meow,76,False,6,BY BY BX,False,different,464,True,False,2026-12-08 16:49:53
+Jade,2,2,Cat + meow,77,False,5,BY BY BY,True,same,781,True,False,2026-12-08 16:49:57
+Jade,2,2,Cat + meow,78,False,8,BY BY AX,False,different,528,True,False,2026-12-08 16:50:00
+Jade,2,2,Cat + meow,79,False,5,BY BY BY,True,same,580,True,False,2026-12-08 16:50:04
+Jade,2,2,Cat + meow,80,False,5,BY BY BY,True,same,808,True,False,2026-12-08 16:50:08
+Jade,2,2,Cat + meow,81,False,14,BY BY OO,False,different,450,True,False,2026-12-08 16:50:11
+Jade,2,2,Cat + meow,82,False,6,BY BY BX,False,different,566,True,False,2026-12-08 16:50:15
+Jade,2,2,Cat + meow,83,False,12,BY BY BO,False,different,435,True,False,2026-12-08 16:50:19
+Jade,2,2,Cat + meow,84,False,5,BY BY BY,True,same,922,True,False,2026-12-08 16:50:23
+Jade,2,2,Cat + meow,85,False,12,BY BY BO,False,different,482,True,False,2026-12-08 16:50:26
+Jade,2,2,Cat + meow,86,False,5,BY BY BY,True,same,823,True,False,2026-12-08 16:50:30
+Jade,2,2,Cat + meow,87,False,5,BY BY BY,True,same,972,True,False,2026-12-08 16:50:34
+Jade,2,2,Cat + meow,88,False,5,BY BY BY,True,same,526,True,False,2026-12-08 16:50:38
+Jade,2,2,Cat + meow,89,False,7,BY BY AY,False,different,532,True,False,2026-12-08 16:50:41
+Jade,2,2,Cat + meow,90,False,7,BY BY AY,False,different,440,True,False,2026-12-08 16:50:45
+Jade,2,2,Cat + meow,91,False,5,BY BY BY,True,same,748,True,False,2026-12-08 16:50:49
+Jade,2,2,Cat + meow,92,False,5,BY BY BY,True,same,740,True,False,2026-12-08 16:50:52
+Jade,2,2,Cat + meow,93,False,5,BY BY BY,True,same,569,True,False,2026-12-08 16:50:56
+Jade,2,2,Cat + meow,94,False,5,BY BY BY,True,same,747,True,False,2026-12-08 16:51:00
+Jade,2,2,Cat + meow,95,False,14,BY BY OO,False,different,675,True,False,2026-12-08 16:51:04
+Jade,2,2,Cat + meow,96,False,14,BY BY OO,False,different,337,True,False,2026-12-08 16:51:07
+Jade,2,2,Cat + meow,97,False,5,BY BY BY,True,same,718,True,False,2026-12-08 16:51:11
+Jade,2,2,Cat + meow,98,False,12,BY BY BO,False,different,666,True,False,2026-12-08 16:51:15
+Jade,2,2,Cat + meow,99,False,8,BY BY AX,False,different,497,True,False,2026-12-08 16:51:18
+Jade,2,2,Cat + meow,100,False,14,BY BY OO,False,different,414,True,False,2026-12-08 16:51:22
+Jade,2,2,Cat + meow,101,False,5,BY BY BY,True,same,745,True,False,2026-12-08 16:51:25
+Jade,2,2,Cat + meow,102,False,5,BY BY BY,True,same,708,True,False,2026-12-08 16:51:29
+Jade,2,2,Cat + meow,103,False,6,BY BY BX,False,different,398,True,False,2026-12-08 16:51:33
+Jade,2,2,Cat + meow,104,False,5,BY BY BY,True,same,630,True,False,2026-12-08 16:51:36
+Jade,2,2,Cat + meow,105,False,5,BY BY BY,True,same,1017,True,False,2026-12-08 16:51:40
+Jade,2,2,Cat + meow,106,False,5,BY BY BY,True,same,574,True,False,2026-12-08 16:51:44
+Jade,2,2,Cat + meow,107,False,5,BY BY BY,True,same,569,True,False,2026-12-08 16:51:48
+Jade,2,2,Cat + meow,108,False,5,BY BY BY,True,same,374,True,False,2026-12-08 16:51:51
+Jade,2,2,Cat + meow,109,False,5,BY BY BY,True,same,724,True,False,2026-12-08 16:51:55
+Jade,2,2,Cat + meow,110,False,13,BY BY OY,False,different,665,True,False,2026-12-08 16:51:59
+Jade,2,2,Cat + meow,111,False,8,BY BY AX,False,different,424,True,False,2026-12-08 16:52:02
+Jade,2,2,Cat + meow,112,False,5,BY BY BY,True,same,650,True,False,2026-12-08 16:52:06
+Jade,2,2,Cat + meow,113,False,5,BY BY BY,True,same,564,True,False,2026-12-08 16:52:10
+Jade,2,2,Cat + meow,114,False,8,BY BY AX,False,different,377,True,False,2026-12-08 16:52:13
+Jade,2,2,Cat + meow,115,False,5,BY BY BY,True,same,622,True,False,2026-12-08 16:52:17
+Jade,2,2,Cat + meow,116,False,7,BY BY AY,False,different,693,True,False,2026-12-08 16:52:20
+Jade,2,2,Cat + meow,117,False,5,BY BY BY,True,same,897,True,False,2026-12-08 16:52:24
+Jade,2,2,Cat + meow,118,False,6,BY BY BX,False,different,536,True,False,2026-12-08 16:52:28
+Jade,2,2,Cat + meow,119,False,5,BY BY BY,True,same,735,True,False,2026-12-08 16:52:32
+Jade,2,2,Cat + meow,120,False,5,BY BY BY,True,same,669,True,False,2026-12-08 16:52:36
+Jade,2,2,Cat + meow,121,False,5,BY BY BY,True,same,608,True,False,2026-12-08 16:52:39
+Jade,2,2,Cat + meow,122,False,5,BY BY BY,True,same,621,True,False,2026-12-08 16:52:43
+Jade,2,2,Cat + meow,123,False,5,BY BY BY,True,same,765,True,False,2026-12-08 16:52:47
+Jade,2,2,Cat + meow,124,False,7,BY BY AY,False,same,842,False,False,2026-12-08 16:52:51
+Jade,2,2,Cat + meow,125,False,5,BY BY BY,True,same,563,True,False,2026-12-08 16:52:54
+Jade,2,2,Cat + meow,126,False,8,BY BY AX,False,different,503,True,False,2026-12-08 16:52:58
+Jade,2,2,Cat + meow,127,False,5,BY BY BY,True,same,628,True,False,2026-12-08 16:53:02
+Jade,2,2,Cat + meow,128,False,5,BY BY BY,True,same,790,True,False,2026-12-08 16:53:05
+Jade,2,2,Cat + meow,129,False,14,BY BY OO,False,different,498,True,False,2026-12-08 16:53:09
+Jade,2,2,Cat + meow,130,False,12,BY BY BO,False,different,623,True,False,2026-12-08 16:53:13
+Jade,2,2,Cat + meow,131,False,5,BY BY BY,True,same,819,True,False,2026-12-08 16:53:17
+Jade,2,2,Cat + meow,132,False,5,BY BY BY,True,same,786,True,False,2026-12-08 16:53:20
+Jade,2,2,Cat + meow,133,False,5,BY BY BY,True,same,660,True,False,2026-12-08 16:53:24
+Jade,2,2,Cat + meow,134,False,6,BY BY BX,False,different,470,True,False,2026-12-08 16:53:28
+Jade,2,2,Cat + meow,135,False,5,BY BY BY,True,same,618,True,False,2026-12-08 16:53:31
+Jade,2,2,Cat + meow,136,False,12,BY BY BO,False,different,794,True,False,2026-12-08 16:53:35
+Jade,2,2,Cat + meow,137,False,5,BY BY BY,True,same,727,True,False,2026-12-08 16:53:39
+Jade,2,2,Cat + meow,138,False,5,BY BY BY,True,same,506,True,False,2026-12-08 16:53:43
+Jade,2,2,Cat + meow,139,False,12,BY BY BO,False,different,421,True,False,2026-12-08 16:53:46
+Jade,2,2,Cat + meow,140,False,5,BY BY BY,True,same,558,True,False,2026-12-08 16:53:50
+Jade,2,2,Cat + meow,141,False,5,BY BY BY,True,same,534,True,False,2026-12-08 16:53:53
+Jade,2,2,Cat + meow,142,False,8,BY BY AX,False,different,404,True,False,2026-12-08 16:53:57
+Jade,2,2,Cat + meow,143,False,5,BY BY BY,True,same,634,True,False,2026-12-08 16:54:01
+Jade,2,2,Cat + meow,144,False,5,BY BY BY,True,same,793,True,False,2026-12-08 16:54:04
+Jade,2,2,Cat + meow,145,False,5,BY BY BY,True,same,628,True,False,2026-12-08 16:54:08
+Jade,2,2,Cat + meow,146,False,5,BY BY BY,True,same,614,True,False,2026-12-08 16:54:12
+Jade,2,2,Cat + meow,147,False,8,BY BY AX,False,different,328,True,False,2026-12-08 16:54:15
+Jade,2,2,Cat + meow,148,False,5,BY BY BY,True,same,491,True,False,2026-12-08 16:54:19
+Jade,2,2,Cat + meow,149,False,7,BY BY AY,False,different,491,True,False,2026-12-08 16:54:22
+Jade,2,2,Cat + meow,150,False,7,BY BY AY,False,different,586,True,False,2026-12-08 16:54:26
+Jade,2,2,Cat + meow,151,False,5,BY BY BY,True,same,693,True,False,2026-12-08 16:54:30
+Jade,2,2,Cat + meow,152,False,13,BY BY OY,False,different,484,True,False,2026-12-08 16:54:33
+Jade,2,2,Cat + meow,153,False,5,BY BY BY,True,same,447,True,False,2026-12-08 16:54:37
+Jade,2,2,Cat + meow,154,False,5,BY BY BY,True,same,489,True,False,2026-12-08 16:54:40
+Jade,2,2,Cat + meow,155,False,5,BY BY BY,True,same,645,True,False,2026-12-08 16:54:44
+Jade,2,2,Cat + meow,156,False,5,BY BY BY,True,same,616,True,False,2026-12-08 16:54:48
+Jade,2,2,Cat + meow,157,False,5,BY BY BY,True,same,654,True,False,2026-12-08 16:54:51
+Jade,2,2,Cat + meow,158,False,5,BY BY BY,True,same,553,True,False,2026-12-08 16:54:55
+Jade,2,2,Cat + meow,159,False,5,BY BY BY,True,same,443,True,False,2026-12-08 16:54:59
+Jade,2,2,Cat + meow,160,False,5,BY BY BY,True,same,431,True,False,2026-12-08 16:55:02
+Jade,2,2,Cat + meow,161,False,5,BY BY BY,True,same,1006,True,False,2026-12-08 16:55:06
+Jade,2,2,Cat + meow,162,False,12,BY BY BO,False,different,540,True,False,2026-12-08 16:55:10
+Jade,2,2,Cat + meow,163,False,5,BY BY BY,True,same,549,True,False,2026-12-08 16:55:13
+Jade,2,2,Cat + meow,164,False,5,BY BY BY,True,same,509,True,False,2026-12-08 16:55:17
+Jade,2,2,Cat + meow,165,False,5,BY BY BY,True,same,468,True,False,2026-12-08 16:55:20
+Jade,2,2,Cat + meow,166,False,5,BY BY BY,True,same,522,True,False,2026-12-08 16:55:24
+Jade,2,2,Cat + meow,167,False,5,BY BY BY,True,same,376,True,False,2026-12-08 16:55:28
+Jade,2,2,Cat + meow,168,False,5,BY BY BY,True,same,551,True,False,2026-12-08 16:55:31
+Jade,2,2,Cat + meow,169,False,8,BY BY AX,False,different,422,True,False,2026-12-08 16:55:35
+Jade,2,2,Cat + meow,170,False,5,BY BY BY,True,same,633,True,False,2026-12-08 16:55:38
+Jade,2,2,Cat + meow,171,False,5,BY BY BY,True,same,543,True,False,2026-12-08 16:55:42
+Jade,2,2,Cat + meow,172,False,5,BY BY BY,True,same,675,True,False,2026-12-08 16:55:46
+Jade,2,2,Cat + meow,173,False,5,BY BY BY,True,same,577,True,False,2026-12-08 16:55:50
+Jade,2,2,Cat + meow,174,False,5,BY BY BY,True,same,691,True,False,2026-12-08 16:55:53
+Jade,2,2,Cat + meow,175,False,5,BY BY BY,True,same,625,True,False,2026-12-08 16:55:57
+Jade,2,2,Cat + meow,176,False,13,BY BY OY,False,different,1022,True,False,2026-12-08 16:56:01
+Jade,2,2,Cat + meow,177,False,5,BY BY BY,True,same,552,True,False,2026-12-08 16:56:05
+Jade,2,2,Cat + meow,178,False,5,BY BY BY,True,same,471,True,False,2026-12-08 16:56:08
+Jade,2,2,Cat + meow,179,False,6,BY BY BX,False,different,385,True,False,2026-12-08 16:56:12
+Jade,2,2,Cat + meow,180,False,5,BY BY BY,True,same,325,True,False,2026-12-08 16:56:15
+Jade,2,2,Cat + meow,181,False,5,BY BY BY,True,same,878,True,False,2026-12-08 16:56:19
+Jade,2,2,Cat + meow,182,False,12,BY BY BO,False,different,701,True,False,2026-12-08 16:56:23
+Jade,2,2,Cat + meow,183,False,5,BY BY BY,True,same,729,True,False,2026-12-08 16:56:27
+Jade,2,2,Cat + meow,184,False,14,BY BY OO,False,different,383,True,False,2026-12-08 16:56:30
+Jade,2,2,Cat + meow,185,False,5,BY BY BY,True,same,532,True,False,2026-12-08 16:56:34
+Jade,2,2,Cat + meow,186,False,5,BY BY BY,True,same,628,True,False,2026-12-08 16:56:37
+Jade,2,2,Cat + meow,187,False,5,BY BY BY,True,different,7403,False,False,2026-12-08 16:56:48
+Jade,2,2,Cat + meow,188,False,7,BY BY AY,False,different,523,True,False,2026-12-08 16:56:52
+Jade,2,2,Cat + meow,189,False,14,BY BY OO,False,different,372,True,False,2026-12-08 16:56:55
+Jade,2,2,Cat + meow,190,False,5,BY BY BY,True,same,310,True,False,2026-12-08 16:56:58
+Jade,2,2,Cat + meow,191,False,5,BY BY BY,True,same,332,True,False,2026-12-08 16:57:02
+Jade,2,2,Cat + meow,192,False,7,BY BY AY,False,different,462,True,False,2026-12-08 16:57:05
+Jade,2,2,Cat + meow,193,False,5,BY BY BY,True,same,410,True,False,2026-12-08 16:57:09
+Jade,2,2,Cat + meow,194,False,8,BY BY AX,False,different,1065,True,False,2026-12-08 16:57:13
+Jade,2,2,Cat + meow,195,False,5,BY BY BY,True,same,2260,True,False,2026-12-08 16:57:18
+Jade,2,2,Cat + meow,196,False,5,BY BY BY,True,same,1128,True,False,2026-12-08 16:57:22
+Jade,2,2,Cat + meow,197,False,5,BY BY BY,True,same,983,True,False,2026-12-08 16:57:27
+Jade,2,2,Cat + meow,198,False,5,BY BY BY,True,same,660,True,False,2026-12-08 16:57:30
+Jade,2,2,Cat + meow,199,False,5,BY BY BY,True,same,1861,True,False,2026-12-08 16:57:35
+Jade,2,2,Cat + meow,200,False,5,BY BY BY,True,same,441,True,False,2026-12-08 16:57:39
+Jade,3,5,Bark only,1,True,21,X X X,True,same,709,True,False,2026-12-08 16:57:49
+Jade,3,5,Bark only,2,True,21,X X X,True,same,433,True,False,2026-12-08 16:57:52
+Jade,3,5,Bark only,3,True,21,X X X,True,same,485,True,False,2026-12-08 16:57:56
+Jade,3,5,Bark only,4,True,21,X X X,True,same,551,True,False,2026-12-08 16:57:59
+Jade,3,5,Bark only,5,True,21,X X X,True,same,326,True,False,2026-12-08 16:58:03
+Jade,3,5,Bark only,6,True,21,X X X,True,same,263,True,False,2026-12-08 16:58:06
+Jade,3,5,Bark only,7,True,21,X X X,True,different,286,False,False,2026-12-08 16:58:10
+Jade,3,5,Bark only,8,True,21,X X X,True,same,231,True,False,2026-12-08 16:58:13
+Jade,3,5,Bark only,9,True,21,X X X,True,same,432,True,False,2026-12-08 16:58:16
+Jade,3,5,Bark only,10,True,21,X X X,True,same,273,True,False,2026-12-08 16:58:20
+Jade,3,5,Bark only,11,True,21,X X X,True,same,233,True,False,2026-12-08 16:58:23
+Jade,3,5,Bark only,12,True,21,X X X,True,different,346,False,False,2026-12-08 16:58:26
+Jade,3,5,Bark only,13,True,21,X X X,True,same,279,True,False,2026-12-08 16:58:30
+Jade,3,5,Bark only,14,True,21,X X X,True,same,565,True,False,2026-12-08 16:58:33
+Jade,3,5,Bark only,15,True,21,X X X,True,same,501,True,False,2026-12-08 16:58:37
+Jade,3,5,Bark only,16,True,21,X X X,True,same,587,True,False,2026-12-08 16:58:41
+Jade,3,5,Bark only,17,True,21,X X X,True,same,478,True,False,2026-12-08 16:58:44
+Jade,3,5,Bark only,18,True,21,X X X,True,same,624,True,False,2026-12-08 16:58:48
+Jade,3,5,Bark only,19,True,21,X X X,True,same,530,True,False,2026-12-08 16:58:51
+Jade,3,5,Bark only,20,True,21,X X X,True,same,508,True,False,2026-12-08 16:58:55
+Jade,3,5,Bark only,21,False,21,X X X,True,same,426,True,False,2026-12-08 16:58:59
+Jade,3,5,Bark only,22,False,23,X X O,False,different,848,True,False,2026-12-08 16:59:02
+Jade,3,5,Bark only,23,False,22,X X Y,False,different,730,True,False,2026-12-08 16:59:06
+Jade,3,5,Bark only,24,False,21,X X X,True,same,404,True,False,2026-12-08 16:59:10
+Jade,3,5,Bark only,25,False,23,X X O,False,different,273,True,False,2026-12-08 16:59:13
+Jade,3,5,Bark only,26,False,21,X X X,True,same,426,True,False,2026-12-08 16:59:17
+Jade,3,5,Bark only,27,False,22,X X Y,False,different,695,True,False,2026-12-08 16:59:20
+Jade,3,5,Bark only,28,False,21,X X X,True,different,689,False,False,2026-12-08 16:59:24
+Jade,3,5,Bark only,29,False,21,X X X,True,same,1390,True,False,2026-12-08 16:59:29
+Jade,3,5,Bark only,30,False,23,X X O,False,different,441,True,False,2026-12-08 16:59:32
+Jade,3,5,Bark only,31,False,22,X X Y,False,different,780,True,False,2026-12-08 16:59:36
+Jade,3,5,Bark only,32,False,21,X X X,True,same,994,True,False,2026-12-08 16:59:40
+Jade,3,5,Bark only,33,False,21,X X X,True,same,5369,True,False,2026-12-08 16:59:48
+Jade,3,5,Bark only,34,False,21,X X X,True,same,524,True,False,2026-12-08 16:59:52
+Jade,3,5,Bark only,35,False,21,X X X,True,same,449,True,False,2026-12-08 16:59:56
+Jade,3,5,Bark only,36,False,21,X X X,True,same,424,True,False,2026-12-08 16:59:59
+Jade,3,5,Bark only,37,False,22,X X Y,False,different,601,True,False,2026-12-08 17:00:03
+Jade,3,5,Bark only,38,False,23,X X O,False,same,2930,False,False,2026-12-08 17:00:09
+Jade,3,5,Bark only,39,False,21,X X X,True,same,589,True,False,2026-12-08 17:00:12
+Jade,3,5,Bark only,40,False,21,X X X,True,same,2330,True,False,2026-12-08 17:00:18
+Jade,3,5,Bark only,41,False,21,X X X,True,same,888,True,False,2026-12-08 17:00:22
+Jade,3,5,Bark only,42,False,21,X X X,True,same,11234,True,False,2026-12-08 17:00:36
+Jade,3,5,Bark only,43,False,21,X X X,True,different,225,False,False,2026-12-08 17:00:39
+Jade,3,5,Bark only,44,False,21,X X X,True,same,493,True,False,2026-12-08 17:00:43
+Jade,3,5,Bark only,45,False,22,X X Y,False,different,719,True,False,2026-12-08 17:00:47
+Jade,3,5,Bark only,46,False,21,X X X,True,same,402,True,False,2026-12-08 17:00:50
+Jade,3,5,Bark only,47,False,22,X X Y,False,different,620,True,False,2026-12-08 17:00:54
+Jade,3,5,Bark only,48,False,22,X X Y,False,different,629,True,False,2026-12-08 17:00:57
+Jade,3,5,Bark only,49,False,22,X X Y,False,different,765,True,False,2026-12-08 17:01:01
+Jade,3,5,Bark only,50,False,23,X X O,False,different,1325,True,False,2026-12-08 17:01:06
+Jade,3,5,Bark only,51,False,21,X X X,True,same,595,True,False,2026-12-08 17:01:09
+Jade,3,5,Bark only,52,False,23,X X O,False,different,396,True,False,2026-12-08 17:01:13
+Jade,3,5,Bark only,53,False,23,X X O,False,different,341,True,False,2026-12-08 17:01:16
+Jade,3,5,Bark only,54,False,23,X X O,False,different,193,True,False,2026-12-08 17:01:20
+Jade,3,5,Bark only,55,False,21,X X X,True,same,582,True,False,2026-12-08 17:01:23
+Jade,3,5,Bark only,56,False,21,X X X,True,same,547,True,False,2026-12-08 17:01:27
+Jade,3,5,Bark only,57,False,21,X X X,True,same,602,True,False,2026-12-08 17:01:30
+Jade,3,5,Bark only,58,False,21,X X X,True,same,579,True,False,2026-12-08 17:01:34
+Jade,3,5,Bark only,59,False,21,X X X,True,same,549,True,False,2026-12-08 17:01:38
+Jade,3,5,Bark only,60,False,23,X X O,False,different,460,True,False,2026-12-08 17:01:41
+Jade,3,5,Bark only,61,False,23,X X O,False,different,1036,True,False,2026-12-08 17:01:45
+Jade,3,5,Bark only,62,False,21,X X X,True,same,677,True,False,2026-12-08 17:01:49
+Jade,3,5,Bark only,63,False,21,X X X,True,same,6005,True,False,2026-12-08 17:01:58
+Jade,3,5,Bark only,64,False,22,X X Y,False,different,449,True,False,2026-12-08 17:02:02
+Jade,3,5,Bark only,65,False,22,X X Y,False,different,392,True,False,2026-12-08 17:02:05
+Jade,3,5,Bark only,66,False,21,X X X,True,same,669,True,False,2026-12-08 17:02:09
+Jade,4,6,Meow only,1,True,24,Y Y Y,True,same,630,True,False,2026-12-08 17:02:17
+Jade,4,6,Meow only,2,True,24,Y Y Y,True,same,485,True,False,2026-12-08 17:02:21
+Jade,4,6,Meow only,3,True,24,Y Y Y,True,same,502,True,False,2026-12-08 17:02:24
+Jade,4,6,Meow only,4,True,24,Y Y Y,True,same,663,True,False,2026-12-08 17:02:28
+Jade,4,6,Meow only,5,True,24,Y Y Y,True,same,363,True,False,2026-12-08 17:02:31
+Jade,4,6,Meow only,6,True,24,Y Y Y,True,same,2448,True,False,2026-12-08 17:02:37
+Jade,4,6,Meow only,7,True,24,Y Y Y,True,same,373,True,False,2026-12-08 17:02:40
+Jade,4,6,Meow only,8,True,24,Y Y Y,True,same,4003,True,False,2026-12-08 17:02:47
+Jade,4,6,Meow only,9,True,24,Y Y Y,True,different,2377,False,False,2026-12-08 17:02:53
+Jade,4,6,Meow only,10,True,24,Y Y Y,True,same,5818,True,False,2026-12-08 17:03:02
+Jade,4,6,Meow only,11,True,24,Y Y Y,True,same,626,True,False,2026-12-08 17:03:05
+Jade,4,6,Meow only,12,True,24,Y Y Y,True,same,413,True,False,2026-12-08 17:03:09
+Jade,4,6,Meow only,13,True,24,Y Y Y,True,same,3303,True,False,2026-12-08 17:03:15
+Jade,4,6,Meow only,14,True,24,Y Y Y,True,same,590,True,False,2026-12-08 17:03:19
+Jade,4,6,Meow only,15,True,24,Y Y Y,True,same,752,True,False,2026-12-08 17:03:23
+Jade,4,6,Meow only,16,True,24,Y Y Y,True,same,465,True,False,2026-12-08 17:03:26
+Jade,4,6,Meow only,17,True,24,Y Y Y,True,same,410,True,False,2026-12-08 17:03:30
+Jade,4,6,Meow only,18,True,24,Y Y Y,True,same,466,True,False,2026-12-08 17:03:33
+Jade,4,6,Meow only,19,True,24,Y Y Y,True,same,548,True,False,2026-12-08 17:03:37
+Jade,4,6,Meow only,20,True,24,Y Y Y,True,same,447,True,False,2026-12-08 17:03:40
+Jade,4,6,Meow only,21,False,24,Y Y Y,True,same,3571,True,False,2026-12-08 17:03:47
+Jade,4,6,Meow only,22,False,24,Y Y Y,True,same,2230,True,False,2026-12-08 17:03:52
+Jade,4,6,Meow only,23,False,24,Y Y Y,True,same,997,True,False,2026-12-08 17:03:56
+Jade,4,6,Meow only,24,False,26,Y Y O,False,different,416,True,False,2026-12-08 17:04:00
+Jade,4,6,Meow only,25,False,24,Y Y Y,True,same,473,True,False,2026-12-08 17:04:03
+Jade,4,6,Meow only,26,False,26,Y Y O,False,different,352,True,False,2026-12-08 17:04:07
+Jade,4,6,Meow only,27,False,25,Y Y X,False,different,605,True,False,2026-12-08 17:04:10
+Jade,4,6,Meow only,28,False,24,Y Y Y,True,same,603,True,False,2026-12-08 17:04:14
+Jade,4,6,Meow only,29,False,24,Y Y Y,True,same,501,True,False,2026-12-08 17:04:18
+Jade,4,6,Meow only,30,False,24,Y Y Y,True,same,397,True,False,2026-12-08 17:04:21
+Jade,4,6,Meow only,31,False,25,Y Y X,False,different,569,True,False,2026-12-08 17:04:25
+Jade,4,6,Meow only,32,False,24,Y Y Y,True,same,3340,True,False,2026-12-08 17:04:31
+Jade,4,6,Meow only,33,False,24,Y Y Y,True,same,622,True,False,2026-12-08 17:04:35
+Jade,4,6,Meow only,34,False,25,Y Y X,False,different,601,True,False,2026-12-08 17:04:39
+Jade,4,6,Meow only,35,False,25,Y Y X,False,same,3733,False,False,2026-12-08 17:04:45
+Jade,4,6,Meow only,36,False,24,Y Y Y,True,same,952,True,False,2026-12-08 17:04:49
+Jade,4,6,Meow only,37,False,24,Y Y Y,True,same,928,True,False,2026-12-08 17:04:53
+Jade,4,6,Meow only,38,False,24,Y Y Y,True,same,763,True,False,2026-12-08 17:04:57
+Jade,4,6,Meow only,39,False,25,Y Y X,False,different,487,True,False,2026-12-08 17:05:01
+Jade,4,6,Meow only,40,False,26,Y Y O,False,different,445,True,False,2026-12-08 17:05:04
+Jade,4,6,Meow only,41,False,25,Y Y X,False,different,868,True,False,2026-12-08 17:05:08
+Jade,4,6,Meow only,42,False,24,Y Y Y,True,same,1087,True,False,2026-12-08 17:05:12
+Jade,4,6,Meow only,43,False,26,Y Y O,False,different,453,True,False,2026-12-08 17:05:16
+Jade,4,6,Meow only,44,False,25,Y Y X,False,different,626,True,False,2026-12-08 17:05:20
+Jade,4,6,Meow only,45,False,24,Y Y Y,True,same,541,True,False,2026-12-08 17:05:23
+Jade,4,6,Meow only,46,False,24,Y Y Y,True,same,1247,True,False,2026-12-08 17:05:28
+Jade,4,6,Meow only,47,False,24,Y Y Y,True,same,955,True,False,2026-12-08 17:05:32
+Jade,4,6,Meow only,48,False,24,Y Y Y,True,same,696,True,False,2026-12-08 17:05:35
+Jade,4,6,Meow only,49,False,24,Y Y Y,True,same,764,True,False,2026-12-08 17:05:39
+Jade,4,6,Meow only,50,False,26,Y Y O,False,different,643,True,False,2026-12-08 17:05:43
+Jade,4,6,Meow only,51,False,24,Y Y Y,True,same,753,True,False,2026-12-08 17:05:47
+Jade,4,6,Meow only,52,False,24,Y Y Y,True,same,649,True,False,2026-12-08 17:05:50
+Jade,4,6,Meow only,53,False,24,Y Y Y,True,same,810,True,False,2026-12-08 17:05:54
+Jade,4,6,Meow only,54,False,26,Y Y O,False,different,551,True,False,2026-12-08 17:05:58
+Jade,4,6,Meow only,55,False,26,Y Y O,False,different,461,True,False,2026-12-08 17:06:01
+Jade,4,6,Meow only,56,False,26,Y Y O,False,different,422,True,False,2026-12-08 17:06:05
+Jade,4,6,Meow only,57,False,25,Y Y X,False,different,675,True,False,2026-12-08 17:06:09
+Jade,4,6,Meow only,58,False,24,Y Y Y,True,same,1562,True,False,2026-12-08 17:06:13
+Jade,4,6,Meow only,59,False,26,Y Y O,False,different,857,True,False,2026-12-08 17:06:17
+Jade,4,6,Meow only,60,False,24,Y Y Y,True,same,756,True,False,2026-12-08 17:06:21
+Jade,4,6,Meow only,61,False,26,Y Y O,False,different,650,True,False,2026-12-08 17:06:25
+Jade,4,6,Meow only,62,False,25,Y Y X,False,different,450,True,False,2026-12-08 17:06:28
+Jade,4,6,Meow only,63,False,24,Y Y Y,True,same,1374,True,False,2026-12-08 17:06:33
+Jade,4,6,Meow only,64,False,24,Y Y Y,True,same,846,True,False,2026-12-08 17:06:37
+Jade,4,6,Meow only,65,False,24,Y Y Y,True,same,538,True,False,2026-12-08 17:06:40
+Jade,4,6,Meow only,66,False,25,Y Y X,False,different,574,True,False,2026-12-08 17:06:44
+Jade,5,1,Dog + bark,1,True,1,AX AX AX,True,same,524,True,False,2026-12-08 17:06:55
+Jade,5,1,Dog + bark,2,True,1,AX AX AX,True,same,590,True,False,2026-12-08 17:06:59
+Jade,5,1,Dog + bark,3,True,1,AX AX AX,True,same,547,True,False,2026-12-08 17:07:02
+Jade,5,1,Dog + bark,4,True,1,AX AX AX,True,same,639,True,False,2026-12-08 17:07:06
+Jade,5,1,Dog + bark,5,True,1,AX AX AX,True,same,1278,True,False,2026-12-08 17:07:10
+Jade,5,1,Dog + bark,6,True,1,AX AX AX,True,same,639,True,False,2026-12-08 17:07:14
+Jade,5,1,Dog + bark,7,True,1,AX AX AX,True,same,539,True,False,2026-12-08 17:07:18
+Jade,5,1,Dog + bark,8,True,1,AX AX AX,True,same,182,True,False,2026-12-08 17:07:21
+Jade,5,1,Dog + bark,9,True,1,AX AX AX,True,same,295,True,False,2026-12-08 17:07:24
+Jade,5,1,Dog + bark,10,True,1,AX AX AX,True,same,364,True,False,2026-12-08 17:07:28
+Jade,5,1,Dog + bark,11,True,1,AX AX AX,True,same,491,True,False,2026-12-08 17:07:31
+Jade,5,1,Dog + bark,12,True,1,AX AX AX,True,same,338,True,False,2026-12-08 17:07:35
+Jade,5,1,Dog + bark,13,True,1,AX AX AX,True,same,519,True,False,2026-12-08 17:07:38
+Jade,5,1,Dog + bark,14,True,1,AX AX AX,True,same,549,True,False,2026-12-08 17:07:42
+Jade,5,1,Dog + bark,15,True,1,AX AX AX,True,same,379,True,False,2026-12-08 17:07:45
+Jade,5,1,Dog + bark,16,True,1,AX AX AX,True,same,239,True,False,2026-12-08 17:07:49
+Jade,5,1,Dog + bark,17,True,1,AX AX AX,True,same,216,True,False,2026-12-08 17:07:52
+Jade,5,1,Dog + bark,18,True,1,AX AX AX,True,same,341,True,False,2026-12-08 17:07:55
+Jade,5,1,Dog + bark,19,True,1,AX AX AX,True,same,289,True,False,2026-12-08 17:07:59
+Jade,5,1,Dog + bark,20,True,1,AX AX AX,True,same,236,True,False,2026-12-08 17:08:02
+Jade,5,1,Dog + bark,21,False,10,AX AX OX,False,different,863,True,False,2026-12-08 17:08:06
+Jade,5,1,Dog + bark,22,False,2,AX AX AY,False,different,665,True,False,2026-12-08 17:08:10
+Jade,5,1,Dog + bark,23,False,2,AX AX AY,False,different,676,True,False,2026-12-08 17:08:13
+Jade,5,1,Dog + bark,24,False,1,AX AX AX,True,same,525,True,False,2026-12-08 17:08:17
+Jade,5,1,Dog + bark,25,False,1,AX AX AX,True,same,457,True,False,2026-12-08 17:08:20
+Jade,5,1,Dog + bark,26,False,1,AX AX AX,True,same,321,True,False,2026-12-08 17:08:24
+Jade,5,1,Dog + bark,27,False,1,AX AX AX,True,same,388,True,False,2026-12-08 17:08:27
+Jade,5,1,Dog + bark,28,False,4,AX AX BY,False,different,523,True,False,2026-12-08 17:08:31
+Jade,5,1,Dog + bark,29,False,1,AX AX AX,True,same,411,True,False,2026-12-08 17:08:34
+Jade,5,1,Dog + bark,30,False,10,AX AX OX,False,different,605,True,False,2026-12-08 17:08:38
+Jade,5,1,Dog + bark,31,False,1,AX AX AX,True,same,350,True,False,2026-12-08 17:08:41
+Jade,5,1,Dog + bark,32,False,1,AX AX AX,True,same,413,True,False,2026-12-08 17:08:45
+Jade,5,1,Dog + bark,33,False,1,AX AX AX,True,same,431,True,False,2026-12-08 17:08:48
+Jade,5,1,Dog + bark,34,False,3,AX AX BX,False,different,695,True,False,2026-12-08 17:08:52
+Jade,5,1,Dog + bark,35,False,3,AX AX BX,False,same,490,False,False,2026-12-08 17:08:56
+Jade,5,1,Dog + bark,36,False,3,AX AX BX,False,different,544,True,False,2026-12-08 17:08:59
+Jade,5,1,Dog + bark,37,False,1,AX AX AX,True,same,605,True,False,2026-12-08 17:09:03
+Jade,5,1,Dog + bark,38,False,3,AX AX BX,False,different,637,True,False,2026-12-08 17:09:07
+Jade,5,1,Dog + bark,39,False,9,AX AX AO,False,different,1015,True,False,2026-12-08 17:09:11
+Jade,5,1,Dog + bark,40,False,2,AX AX AY,False,different,508,True,False,2026-12-08 17:09:14
+Jade,5,1,Dog + bark,41,False,1,AX AX AX,True,same,1363,True,False,2026-12-08 17:09:19
+Jade,5,1,Dog + bark,42,False,1,AX AX AX,True,same,703,True,False,2026-12-08 17:09:23
+Jade,5,1,Dog + bark,43,False,1,AX AX AX,True,same,482,True,False,2026-12-08 17:09:26
+Jade,5,1,Dog + bark,44,False,1,AX AX AX,True,same,500,True,False,2026-12-08 17:09:30
+Jade,5,1,Dog + bark,45,False,1,AX AX AX,True,same,401,True,False,2026-12-08 17:09:33
+Jade,5,1,Dog + bark,46,False,1,AX AX AX,True,same,487,True,False,2026-12-08 17:09:37
+Jade,5,1,Dog + bark,47,False,1,AX AX AX,True,same,954,True,False,2026-12-08 17:09:41
+Jade,5,1,Dog + bark,48,False,1,AX AX AX,True,same,2366,True,False,2026-12-08 17:09:46
+Jade,5,1,Dog + bark,49,False,1,AX AX AX,True,same,1283,True,False,2026-12-08 17:09:51
+Jade,5,1,Dog + bark,50,False,10,AX AX OX,False,different,892,True,False,2026-12-08 17:09:55
+Jade,5,1,Dog + bark,51,False,4,AX AX BY,False,different,598,True,False,2026-12-08 17:09:58
+Jade,5,1,Dog + bark,52,False,1,AX AX AX,True,same,931,True,False,2026-12-08 17:10:02
+Jade,5,1,Dog + bark,53,False,1,AX AX AX,True,same,827,True,False,2026-12-08 17:10:06
+Jade,5,1,Dog + bark,54,False,10,AX AX OX,False,different,432,True,False,2026-12-08 17:10:10
+Jade,5,1,Dog + bark,55,False,1,AX AX AX,True,same,471,True,False,2026-12-08 17:10:13
+Jade,5,1,Dog + bark,56,False,1,AX AX AX,True,same,399,True,False,2026-12-08 17:10:17
+Jade,5,1,Dog + bark,57,False,10,AX AX OX,False,different,452,True,False,2026-12-08 17:10:20
+Jade,5,1,Dog + bark,58,False,1,AX AX AX,True,same,576,True,False,2026-12-08 17:10:24
+Jade,5,1,Dog + bark,59,False,1,AX AX AX,True,same,483,True,False,2026-12-08 17:10:27
+Jade,5,1,Dog + bark,60,False,9,AX AX AO,False,different,469,True,False,2026-12-08 17:10:31
+Jade,5,1,Dog + bark,61,False,1,AX AX AX,True,same,718,True,False,2026-12-08 17:10:35
+Jade,5,1,Dog + bark,62,False,11,AX AX OO,False,different,608,True,False,2026-12-08 17:10:38
+Jade,5,1,Dog + bark,63,False,1,AX AX AX,True,same,1187,True,False,2026-12-08 17:10:43
+Jade,5,1,Dog + bark,64,False,1,AX AX AX,True,same,548,True,False,2026-12-08 17:10:46
+Jade,5,1,Dog + bark,65,False,1,AX AX AX,True,same,488,True,False,2026-12-08 17:10:50
+Jade,5,1,Dog + bark,66,False,9,AX AX AO,False,different,1774,True,False,2026-12-08 17:10:55
+Jade,5,1,Dog + bark,67,False,4,AX AX BY,False,different,572,True,False,2026-12-08 17:10:58
+Jade,5,1,Dog + bark,68,False,1,AX AX AX,True,same,436,True,False,2026-12-08 17:11:02
+Jade,5,1,Dog + bark,69,False,1,AX AX AX,True,same,729,True,False,2026-12-08 17:11:06
+Jade,5,1,Dog + bark,70,False,10,AX AX OX,False,different,515,True,False,2026-12-08 17:11:09
+Jade,5,1,Dog + bark,71,False,1,AX AX AX,True,same,577,True,False,2026-12-08 17:11:13
+Jade,5,1,Dog + bark,72,False,1,AX AX AX,True,same,520,True,False,2026-12-08 17:11:16
+Jade,5,1,Dog + bark,73,False,1,AX AX AX,True,same,505,True,False,2026-12-08 17:11:20
+Jade,5,1,Dog + bark,74,False,1,AX AX AX,True,same,449,True,False,2026-12-08 17:11:24
+Jade,5,1,Dog + bark,75,False,10,AX AX OX,False,different,448,True,False,2026-12-08 17:11:27
+Jade,5,1,Dog + bark,76,False,1,AX AX AX,True,same,563,True,False,2026-12-08 17:11:31
+Jade,5,1,Dog + bark,77,False,1,AX AX AX,True,same,560,True,False,2026-12-08 17:11:34
+Jade,5,1,Dog + bark,78,False,1,AX AX AX,True,same,669,True,False,2026-12-08 17:11:38
+Jade,5,1,Dog + bark,79,False,1,AX AX AX,True,same,436,True,False,2026-12-08 17:11:42
+Jade,5,1,Dog + bark,80,False,1,AX AX AX,True,same,335,True,False,2026-12-08 17:11:45
+Jade,5,1,Dog + bark,81,False,11,AX AX OO,False,different,430,True,False,2026-12-08 17:11:48
+Jade,5,1,Dog + bark,82,False,1,AX AX AX,True,same,554,True,False,2026-12-08 17:11:52
+Jade,5,1,Dog + bark,83,False,1,AX AX AX,True,same,789,True,False,2026-12-08 17:11:56
+Jade,5,1,Dog + bark,84,False,1,AX AX AX,True,different,2652,False,False,2026-12-08 17:12:02
+Jade,5,1,Dog + bark,85,False,2,AX AX AY,False,different,641,True,False,2026-12-08 17:12:05
+Jade,5,1,Dog + bark,86,False,1,AX AX AX,True,same,468,True,False,2026-12-08 17:12:09
+Jade,5,1,Dog + bark,87,False,10,AX AX OX,False,different,404,True,False,2026-12-08 17:12:12
+Jade,5,1,Dog + bark,88,False,1,AX AX AX,True,same,556,True,False,2026-12-08 17:12:16
+Jade,5,1,Dog + bark,89,False,1,AX AX AX,True,same,402,True,False,2026-12-08 17:12:19
+Jade,5,1,Dog + bark,90,False,1,AX AX AX,True,same,832,True,False,2026-12-08 17:12:23
+Jade,5,1,Dog + bark,91,False,11,AX AX OO,False,different,350,True,False,2026-12-08 17:12:27
+Jade,5,1,Dog + bark,92,False,1,AX AX AX,True,same,672,True,False,2026-12-08 17:12:31
+Jade,5,1,Dog + bark,93,False,1,AX AX AX,True,same,275,True,False,2026-12-08 17:12:34
+Jade,5,1,Dog + bark,94,False,1,AX AX AX,True,same,432,True,False,2026-12-08 17:12:37
+Jade,5,1,Dog + bark,95,False,11,AX AX OO,False,different,368,True,False,2026-12-08 17:12:41
+Jade,5,1,Dog + bark,96,False,1,AX AX AX,True,same,328,True,False,2026-12-08 17:12:44
+Jade,5,1,Dog + bark,97,False,1,AX AX AX,True,same,499,True,False,2026-12-08 17:12:48
+Jade,5,1,Dog + bark,98,False,1,AX AX AX,True,same,343,True,False,2026-12-08 17:12:51
+Jade,5,1,Dog + bark,99,False,1,AX AX AX,True,same,400,True,False,2026-12-08 17:12:55
+Jade,5,1,Dog + bark,100,False,1,AX AX AX,True,same,466,True,False,2026-12-08 17:12:58
+Jade,5,1,Dog + bark,101,False,1,AX AX AX,True,same,371,True,False,2026-12-08 17:13:02
+Jade,5,1,Dog + bark,102,False,9,AX AX AO,False,different,474,True,False,2026-12-08 17:13:05
+Jade,5,1,Dog + bark,103,False,1,AX AX AX,True,same,1685,True,False,2026-12-08 17:13:10
+Jade,5,1,Dog + bark,104,False,1,AX AX AX,True,same,931,True,False,2026-12-08 17:13:14
+Jade,5,1,Dog + bark,105,False,1,AX AX AX,True,same,544,True,False,2026-12-08 17:13:18
+Jade,5,1,Dog + bark,106,False,1,AX AX AX,True,same,1562,True,False,2026-12-08 17:13:22
+Jade,5,1,Dog + bark,107,False,1,AX AX AX,True,same,1305,True,False,2026-12-08 17:13:27
+Jade,5,1,Dog + bark,108,False,3,AX AX BX,False,different,828,True,False,2026-12-08 17:13:31
+Jade,5,1,Dog + bark,109,False,1,AX AX AX,True,same,623,True,False,2026-12-08 17:13:34
+Jade,5,1,Dog + bark,110,False,1,AX AX AX,True,same,696,True,False,2026-12-08 17:13:38
+Jade,5,1,Dog + bark,111,False,1,AX AX AX,True,same,381,True,False,2026-12-08 17:13:41
+Jade,5,1,Dog + bark,112,False,1,AX AX AX,True,same,433,True,False,2026-12-08 17:13:45
+Jade,5,1,Dog + bark,113,False,4,AX AX BY,False,different,2092,True,False,2026-12-08 17:13:50
+Jade,5,1,Dog + bark,114,False,1,AX AX AX,True,same,667,True,False,2026-12-08 17:13:54
+Jade,5,1,Dog + bark,115,False,1,AX AX AX,True,same,416,True,False,2026-12-08 17:13:57
+Jade,5,1,Dog + bark,116,False,1,AX AX AX,True,same,377,True,False,2026-12-08 17:14:01
+Jade,5,1,Dog + bark,117,False,1,AX AX AX,True,same,334,True,False,2026-12-08 17:14:04
+Jade,5,1,Dog + bark,118,False,3,AX AX BX,False,different,471,True,False,2026-12-08 17:14:08
+Jade,5,1,Dog + bark,119,False,1,AX AX AX,True,same,821,True,False,2026-12-08 17:14:12
+Jade,5,1,Dog + bark,120,False,3,AX AX BX,False,same,533,False,False,2026-12-08 17:14:15
+Jade,5,1,Dog + bark,121,False,1,AX AX AX,True,same,437,True,False,2026-12-08 17:14:19
+Jade,5,1,Dog + bark,122,False,4,AX AX BY,False,different,538,True,False,2026-12-08 17:14:22
+Jade,5,1,Dog + bark,123,False,11,AX AX OO,False,same,3151,False,False,2026-12-08 17:14:29
+Jade,5,1,Dog + bark,124,False,1,AX AX AX,True,same,571,True,False,2026-12-08 17:14:32
+Jade,5,1,Dog + bark,125,False,2,AX AX AY,False,different,1964,True,False,2026-12-08 17:14:37
+Jade,5,1,Dog + bark,126,False,1,AX AX AX,True,same,4359,True,False,2026-12-08 17:14:45
+Jade,5,1,Dog + bark,127,False,4,AX AX BY,False,different,485,True,False,2026-12-08 17:14:48
+Jade,5,1,Dog + bark,128,False,1,AX AX AX,True,same,5565,True,False,2026-12-08 17:14:57
+Jade,5,1,Dog + bark,129,False,1,AX AX AX,True,same,272,True,False,2026-12-08 17:15:00
+Jade,5,1,Dog + bark,130,False,1,AX AX AX,True,same,335,True,False,2026-12-08 17:15:04
+Jade,5,1,Dog + bark,131,False,1,AX AX AX,True,same,5979,True,False,2026-12-08 17:15:13
+Jade,5,1,Dog + bark,132,False,1,AX AX AX,True,same,314,True,False,2026-12-08 17:15:16
+Jade,5,1,Dog + bark,133,False,9,AX AX AO,False,same,6139,False,False,2026-12-08 17:15:25
+Jade,5,1,Dog + bark,134,False,1,AX AX AX,True,same,410,True,False,2026-12-08 17:15:29
+Jade,5,1,Dog + bark,135,False,1,AX AX AX,True,same,5383,True,False,2026-12-08 17:15:37
+Jade,5,1,Dog + bark,136,False,1,AX AX AX,True,same,328,True,False,2026-12-08 17:15:41
+Jade,5,1,Dog + bark,137,False,4,AX AX BY,False,different,503,True,False,2026-12-08 17:15:44
+Jade,5,1,Dog + bark,138,False,2,AX AX AY,False,different,609,True,False,2026-12-08 17:15:48
+Jade,5,1,Dog + bark,139,False,1,AX AX AX,True,same,5913,True,False,2026-12-08 17:15:57
+Jade,5,1,Dog + bark,140,False,4,AX AX BY,False,different,461,True,False,2026-12-08 17:16:00
+Jade,5,1,Dog + bark,141,False,10,AX AX OX,False,different,521,True,False,2026-12-08 17:16:04
+Jade,5,1,Dog + bark,142,False,11,AX AX OO,False,different,458,True,False,2026-12-08 17:16:07
+Jade,5,1,Dog + bark,143,False,9,AX AX AO,False,different,706,True,False,2026-12-08 17:16:11
+Jade,5,1,Dog + bark,144,False,1,AX AX AX,True,same,360,True,False,2026-12-08 17:16:15
+Jade,5,1,Dog + bark,145,False,2,AX AX AY,False,different,336,True,False,2026-12-08 17:16:18
+Jade,5,1,Dog + bark,146,False,1,AX AX AX,True,same,300,True,False,2026-12-08 17:16:21
+Jade,5,1,Dog + bark,147,False,3,AX AX BX,False,same,480,False,False,2026-12-08 17:16:25
+Jade,5,1,Dog + bark,148,False,4,AX AX BY,False,same,4586,False,False,2026-12-08 17:16:33
+Jade,5,1,Dog + bark,149,False,1,AX AX AX,True,same,4860,True,False,2026-12-08 17:16:41
+Jade,5,1,Dog + bark,150,False,1,AX AX AX,True,same,426,True,False,2026-12-08 17:16:44
+Jade,5,1,Dog + bark,151,False,1,AX AX AX,True,same,3784,True,False,2026-12-08 17:16:51
+Jade,5,1,Dog + bark,152,False,1,AX AX AX,True,same,4137,True,False,2026-12-08 17:16:58
+Jade,5,1,Dog + bark,153,False,1,AX AX AX,True,same,284,True,False,2026-12-08 17:17:02
+Jade,5,1,Dog + bark,154,False,1,AX AX AX,True,same,406,True,False,2026-12-08 17:17:05
+Jade,5,1,Dog + bark,155,False,1,AX AX AX,True,same,402,True,False,2026-12-08 17:17:08
+Jade,5,1,Dog + bark,156,False,10,AX AX OX,False,different,549,True,False,2026-12-08 17:17:12
+Jade,5,1,Dog + bark,157,False,2,AX AX AY,False,different,534,True,False,2026-12-08 17:17:16
+Jade,5,1,Dog + bark,158,False,1,AX AX AX,True,same,517,True,False,2026-12-08 17:17:19
+Jade,5,1,Dog + bark,159,False,1,AX AX AX,True,same,312,True,False,2026-12-08 17:17:23
+Jade,5,1,Dog + bark,160,False,1,AX AX AX,True,same,437,True,False,2026-12-08 17:17:26
+Jade,5,1,Dog + bark,161,False,1,AX AX AX,True,same,336,True,False,2026-12-08 17:17:30
+Jade,5,1,Dog + bark,162,False,1,AX AX AX,True,same,3959,True,False,2026-12-08 17:17:37
+Jade,5,1,Dog + bark,163,False,1,AX AX AX,True,same,300,True,False,2026-12-08 17:17:40
+Jade,5,1,Dog + bark,164,False,9,AX AX AO,False,different,910,True,False,2026-12-08 17:17:44
+Jade,5,1,Dog + bark,165,False,1,AX AX AX,True,same,2536,True,False,2026-12-08 17:17:50
+Jade,5,1,Dog + bark,166,False,3,AX AX BX,False,same,674,False,False,2026-12-08 17:17:53
+Jade,5,1,Dog + bark,167,False,1,AX AX AX,True,same,4912,True,False,2026-12-08 17:18:01
+Jade,5,1,Dog + bark,168,False,1,AX AX AX,True,same,497,True,False,2026-12-08 17:18:05
+Jade,5,1,Dog + bark,169,False,1,AX AX AX,True,same,385,True,False,2026-12-08 17:18:08
+Jade,5,1,Dog + bark,170,False,1,AX AX AX,True,same,336,True,False,2026-12-08 17:18:12
+Jade,5,1,Dog + bark,171,False,9,AX AX AO,False,different,505,True,False,2026-12-08 17:18:15
+Jade,5,1,Dog + bark,172,False,1,AX AX AX,True,same,302,True,False,2026-12-08 17:18:19
+Jade,5,1,Dog + bark,173,False,1,AX AX AX,True,different,576,False,False,2026-12-08 17:18:22
+Jade,5,1,Dog + bark,174,False,1,AX AX AX,True,same,1063,True,False,2026-12-08 17:18:27
+Jade,5,1,Dog + bark,175,False,3,AX AX BX,False,different,606,True,False,2026-12-08 17:18:30
+Jade,5,1,Dog + bark,176,False,11,AX AX OO,False,same,403,False,False,2026-12-08 17:18:34
+Jade,5,1,Dog + bark,177,False,1,AX AX AX,True,same,407,True,False,2026-12-08 17:18:37
+Jade,5,1,Dog + bark,178,False,1,AX AX AX,True,same,356,True,False,2026-12-08 17:18:41
+Jade,5,1,Dog + bark,179,False,1,AX AX AX,True,same,439,True,False,2026-12-08 17:18:44
+Jade,5,1,Dog + bark,180,False,2,AX AX AY,False,different,444,True,False,2026-12-08 17:18:48
+Jade,5,1,Dog + bark,181,False,9,AX AX AO,False,different,1571,True,False,2026-12-08 17:18:52
+Jade,5,1,Dog + bark,182,False,1,AX AX AX,True,same,814,True,False,2026-12-08 17:18:56
+Jade,5,1,Dog + bark,183,False,1,AX AX AX,True,same,283,True,False,2026-12-08 17:18:59
+Jade,5,1,Dog + bark,184,False,11,AX AX OO,False,different,354,True,False,2026-12-08 17:19:03
+Jade,5,1,Dog + bark,185,False,1,AX AX AX,True,same,541,True,False,2026-12-08 17:19:07
+Jade,5,1,Dog + bark,186,False,9,AX AX AO,False,different,391,True,False,2026-12-08 17:19:10
+Jade,5,1,Dog + bark,187,False,11,AX AX OO,False,different,665,True,False,2026-12-08 17:19:14
+Jade,5,1,Dog + bark,188,False,1,AX AX AX,True,same,1266,True,False,2026-12-08 17:19:18
+Jade,5,1,Dog + bark,189,False,1,AX AX AX,True,same,399,True,False,2026-12-08 17:19:22
+Jade,5,1,Dog + bark,190,False,4,AX AX BY,False,different,599,True,False,2026-12-08 17:19:25
+Jade,5,1,Dog + bark,191,False,1,AX AX AX,True,same,732,True,False,2026-12-08 17:19:29
+Jade,5,1,Dog + bark,192,False,1,AX AX AX,True,same,733,True,False,2026-12-08 17:19:33
+Jade,5,1,Dog + bark,193,False,1,AX AX AX,True,same,9394,True,False,2026-12-08 17:19:45
+Jade,5,1,Dog + bark,194,False,11,AX AX OO,False,different,690,True,False,2026-12-08 17:19:49
+Jade,5,1,Dog + bark,195,False,1,AX AX AX,True,same,348,True,False,2026-12-08 17:19:52
+Jade,5,1,Dog + bark,196,False,1,AX AX AX,True,different,5609,False,False,2026-12-08 17:20:01
+Jade,5,1,Dog + bark,197,False,1,AX AX AX,True,same,388,True,False,2026-12-08 17:20:05
+Jade,5,1,Dog + bark,198,False,2,AX AX AY,False,different,653,True,False,2026-12-08 17:20:08
+Jade,5,1,Dog + bark,199,False,1,AX AX AX,True,same,405,True,False,2026-12-08 17:20:12
+Jade,5,1,Dog + bark,200,False,1,AX AX AX,True,same,482,True,False,2026-12-08 17:20:15
+Jade,6,4,Cat picture only,1,True,18,B B B,True,same,288,True,False,2026-12-08 17:20:23
+Jade,6,4,Cat picture only,2,True,18,B B B,True,same,682,True,False,2026-12-08 17:20:27
+Jade,6,4,Cat picture only,3,True,18,B B B,True,same,5701,True,False,2026-12-08 17:20:36
+Jade,6,4,Cat picture only,4,True,18,B B B,True,same,594,True,False,2026-12-08 17:20:39
+Jade,6,4,Cat picture only,5,True,18,B B B,True,same,432,True,False,2026-12-08 17:20:43
+Jade,6,4,Cat picture only,6,True,18,B B B,True,same,286,True,False,2026-12-08 17:20:46
+Jade,6,4,Cat picture only,7,True,18,B B B,True,same,548,True,False,2026-12-08 17:20:50
+Jade,6,4,Cat picture only,8,True,18,B B B,True,same,459,True,False,2026-12-08 17:20:53
+Jade,6,4,Cat picture only,9,True,18,B B B,True,same,331,True,False,2026-12-08 17:20:57
+Jade,6,4,Cat picture only,10,True,18,B B B,True,same,375,True,False,2026-12-08 17:21:00
+Jade,6,4,Cat picture only,11,True,18,B B B,True,same,444,True,False,2026-12-08 17:21:04
+Jade,6,4,Cat picture only,12,True,18,B B B,True,same,804,True,False,2026-12-08 17:21:08
+Jade,6,4,Cat picture only,13,True,18,B B B,True,same,502,True,False,2026-12-08 17:21:11
+Jade,6,4,Cat picture only,14,True,18,B B B,True,same,466,True,False,2026-12-08 17:21:15
+Jade,6,4,Cat picture only,15,True,18,B B B,True,same,347,True,False,2026-12-08 17:21:18
+Jade,6,4,Cat picture only,16,True,18,B B B,True,same,601,True,False,2026-12-08 17:21:22
+Jade,6,4,Cat picture only,17,True,18,B B B,True,same,382,True,False,2026-12-08 17:21:25
+Jade,6,4,Cat picture only,18,True,18,B B B,True,same,714,True,False,2026-12-08 17:21:29
+Jade,6,4,Cat picture only,19,True,18,B B B,True,same,243,True,False,2026-12-08 17:21:32
+Jade,6,4,Cat picture only,20,True,18,B B B,True,same,381,True,False,2026-12-08 17:21:36
+Jade,6,4,Cat picture only,21,False,20,B B O,False,different,1160,True,False,2026-12-08 17:21:40
+Jade,6,4,Cat picture only,22,False,18,B B B,True,same,794,True,False,2026-12-08 17:21:44
+Jade,6,4,Cat picture only,23,False,19,B B A,False,different,871,True,False,2026-12-08 17:21:48
+Jade,6,4,Cat picture only,24,False,20,B B O,False,same,9737,False,False,2026-12-08 17:22:01
+Jade,6,4,Cat picture only,25,False,18,B B B,True,same,306,True,False,2026-12-08 17:22:04
+Jade,6,4,Cat picture only,26,False,18,B B B,True,different,411,False,False,2026-12-08 17:22:07
+Jade,6,4,Cat picture only,27,False,18,B B B,True,same,156,True,False,2026-12-08 17:22:11
+Jade,6,4,Cat picture only,28,False,20,B B O,False,different,410,True,False,2026-12-08 17:22:14
+Jade,6,4,Cat picture only,29,False,18,B B B,True,same,300,True,False,2026-12-08 17:22:18
+Jade,6,4,Cat picture only,30,False,19,B B A,False,same,315,False,False,2026-12-08 17:22:21
+Jade,6,4,Cat picture only,31,False,19,B B A,False,different,438,True,False,2026-12-08 17:22:24
+Jade,6,4,Cat picture only,32,False,19,B B A,False,different,480,True,False,2026-12-08 17:22:28
+Jade,6,4,Cat picture only,33,False,18,B B B,True,same,420,True,False,2026-12-08 17:22:31
+Jade,6,4,Cat picture only,34,False,18,B B B,True,same,326,True,False,2026-12-08 17:22:35
+Jade,6,4,Cat picture only,35,False,20,B B O,False,different,695,True,False,2026-12-08 17:22:39
+Jade,6,4,Cat picture only,36,False,18,B B B,True,same,775,True,False,2026-12-08 17:22:43
+Jade,6,4,Cat picture only,37,False,18,B B B,True,different,366,False,False,2026-12-08 17:22:46
+Jade,6,4,Cat picture only,38,False,18,B B B,True,same,570,True,False,2026-12-08 17:22:50
+Jade,6,4,Cat picture only,39,False,19,B B A,False,different,542,True,False,2026-12-08 17:22:53
+Jade,6,4,Cat picture only,40,False,18,B B B,True,same,391,True,False,2026-12-08 17:22:57
+Jade,6,4,Cat picture only,41,False,19,B B A,False,different,732,True,False,2026-12-08 17:23:00
+Jade,6,4,Cat picture only,42,False,18,B B B,True,same,508,True,False,2026-12-08 17:23:04
+Jade,6,4,Cat picture only,43,False,18,B B B,True,same,451,True,False,2026-12-08 17:23:08
+Jade,6,4,Cat picture only,44,False,18,B B B,True,same,400,True,False,2026-12-08 17:23:11
+Jade,6,4,Cat picture only,45,False,18,B B B,True,same,391,True,False,2026-12-08 17:23:14
+Jade,6,4,Cat picture only,46,False,20,B B O,False,different,446,True,False,2026-12-08 17:23:18
+Jade,6,4,Cat picture only,47,False,18,B B B,True,same,657,True,False,2026-12-08 17:23:22
+Jade,6,4,Cat picture only,48,False,18,B B B,True,same,594,True,False,2026-12-08 17:23:25
+Jade,6,4,Cat picture only,49,False,20,B B O,False,different,397,True,False,2026-12-08 17:23:29
+Jade,6,4,Cat picture only,50,False,18,B B B,True,same,249,True,False,2026-12-08 17:23:32
+Jade,6,4,Cat picture only,51,False,18,B B B,True,same,580,True,False,2026-12-08 17:23:36
+Jade,6,4,Cat picture only,52,False,18,B B B,True,same,458,True,False,2026-12-08 17:23:39
+Jade,6,4,Cat picture only,53,False,18,B B B,True,same,385,True,False,2026-12-08 17:23:43
+Jade,6,4,Cat picture only,54,False,19,B B A,False,different,610,True,False,2026-12-08 17:23:47
+Jade,6,4,Cat picture only,55,False,19,B B A,False,different,473,True,False,2026-12-08 17:23:50
+Jade,6,4,Cat picture only,56,False,18,B B B,True,different,996,False,False,2026-12-08 17:23:54
+Jade,6,4,Cat picture only,57,False,18,B B B,True,same,710,True,False,2026-12-08 17:23:58
+Jade,6,4,Cat picture only,58,False,18,B B B,True,same,536,True,False,2026-12-08 17:24:02
+Jade,6,4,Cat picture only,59,False,19,B B A,False,different,509,True,False,2026-12-08 17:24:05
+Jade,6,4,Cat picture only,60,False,20,B B O,False,different,638,True,False,2026-12-08 17:24:09
+Jade,6,4,Cat picture only,61,False,20,B B O,False,different,431,True,False,2026-12-08 17:24:12
+Jade,6,4,Cat picture only,62,False,20,B B O,False,different,399,True,False,2026-12-08 17:24:16
+Jade,6,4,Cat picture only,63,False,19,B B A,False,different,234,True,False,2026-12-08 17:24:19
+Jade,6,4,Cat picture only,64,False,18,B B B,True,same,569,True,False,2026-12-08 17:24:23
+Jade,6,4,Cat picture only,65,False,18,B B B,True,same,761,True,False,2026-12-08 17:24:27
+Jade,6,4,Cat picture only,66,False,20,B B O,False,different,653,True,False,2026-12-08 17:24:30
