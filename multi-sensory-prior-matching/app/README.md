@@ -31,4 +31,5 @@ Settings for the researcher are under **Researcher settings** on the start scree
 | `serve.py` | Local server that saves each session's CSV into `../data/` and uploads it to GitHub (`--upload`, `--check`) |
 | `extract_stimuli.py` | Unpacks the stimuli embedded in `index.html` into `stimuli/` |
 | `make_templates.py` | Processes `stimuli/originals/` into the 160x160 face and ball templates (reconstruction; `--fit` re-estimates the crop boxes) |
+| `make_speech_clips.py` | Cuts the four 1.5 s speech clips from `stimuli/originals/speech/` (reconstruction) |
 | `stimuli/` | The face and ball templates and speech clips as plain files (see its README) |

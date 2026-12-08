@@ -13,6 +13,9 @@ and writes `templates_rebuilt/`. It is a **reconstruction**: the team's original
 were fitted to the embedded templates, so results look the same but are not byte-identical
 (correlation with the embedded templates 0.62 to 0.94, typically about 0.85; the script prints it per image).
 
-## Still missing (team to add)
+## Speech clips
 
-- The script that cut the 1.5 s speech clips, and the original sentence recordings (class stimuli, `sentNN.wav`) they came from.
+`originals/speech/` has the class sentence recordings the four clips were cut from (`sent02`, `sent07`, `sent08`, `sent09`;
+clips 1 to 4 in that order). `../make_speech_clips.py` cuts 1.5 s, fades in and out, equalises loudness and resamples to 24 kHz,
+and writes `speech_rebuilt/` (WAV; mp3 too if `ffmpeg` is installed). Reconstruction: the aligned correlation with the embedded
+clips is 0.985 to 0.992; the embedded clips are mp3, so they are not byte-identical.

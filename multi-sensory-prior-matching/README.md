@@ -55,7 +55,7 @@ The main measure is how often the answer follows the sound on conflict and noise
 ## Stimuli
 
 Face and ball photographs are stock images collected by the team, converted to grayscale, cropped, masked and
-matched in brightness and contrast (embedded in `index.html`; unpacked copies in [`app/stimuli/`](app/stimuli/), see its README). Speech clips come from the class sentence recordings;
+matched in brightness and contrast (embedded in `index.html`; originals and the scripts that rebuild them are in [`app/stimuli/`](app/stimuli/), see its README). Speech clips come from the class sentence recordings (`app/make_speech_clips.py`);
 the bouncing ball and tone are synthesized.
 
 ## Hypothesis (to be finalised with the instructors)
