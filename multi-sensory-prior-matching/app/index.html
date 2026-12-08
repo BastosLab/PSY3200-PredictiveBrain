@@ -92,7 +92,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
   <section id="intro" class="wrap" style="gap:20px">
     <div class="card">
       <h2>Run the task</h2>
-      <p>Each trial: a fixation cross (0.5 s), then a noisy image with a sound (0.5 s), then your answer. Most images show a face or a ball hidden in noise, and some show only noise. Always answer: if you are unsure, guess the one that seems more likely. The noise level changes from block to block. The sounds are informative: speech goes with a face and the bouncing ball with a ball on three of four trials, and conflicts with the image on the rest. The control tone says nothing about the image. You will do a short practice, then the blocks.</p>
+      <p>Each trial: a fixation cross (0.5 s), then a noisy image with a sound (0.5 s), then your answer. Most images show a face or a ball hidden in noise, and some show only noise. Always answer: if you are unsure, guess the one that seems more likely. The noise level changes from block to block. A block may start with a note ("This is a face block" or "This is a ball block") or with no note. The note is only a hint about what is likely; it is not always right. The sounds are informative: speech goes with a face and the bouncing ball with a ball on three of four trials, and conflicts with the image on the rest. The control tone says nothing about the image. You will do a short practice, then the blocks.</p>
       <div class="refs" id="refs" aria-label="What you are looking for"></div>
       <p class="note">Examples of the faces and balls you may see, shown almost without noise. Each trial uses one of several different faces or balls.</p>
       <div class="keys" aria-label="Response keys">
@@ -106,9 +106,9 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       <div class="row">
         <label class="field" for="len">Session
           <select id="len">
-            <option value="demo">Quick demo (6 short blocks)</option>
-            <option value="pilot">Pilot (3 blocks of 75 trials, one per noise level)</option>
-            <option value="full" selected>Full experiment (15 blocks of 75 trials)</option>
+            <option value="demo">Quick demo (6 short blocks of 16 trials)</option>
+            <option value="pilot">Pilot (3 blocks of 80 trials, one per noise level)</option>
+            <option value="full" selected>Full experiment (15 blocks of 80 trials)</option>
           </select>
         </label>
         <label class="field" for="order">Block order
@@ -159,7 +159,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       <h2>About this design</h2>
       <p><b>Question.</b> Does a sound that usually goes with a face (speech) or a ball (bouncing ball) change what people report seeing in noisy images, and does that pull get weaker when the image is clearer?</p>
       <p><b>Hypotheses.</b> H0: the sound does not affect the answers. H1: at high noise, answers are pulled toward the category the sound predicts. H2: at low noise people overcome the expectation and answer by the image. Alternative: the pull is the same at every noise level, or any sound has the same effect.</p>
-      <p><b>Structure.</b> Fifteen blocks of 75 trials, one noise level each: every level appears five times (order counterbalanced within each round of three). A pilot session (three blocks) is run first to check timing and noise levels. Within a block: face or ball images (one of 21 different face photos or 20 different ball photos each time), plus about 20% noise-only catch trials, with speech, bouncing ball or a control tone. Speech and bouncing ball match the image on three of four trials. Answers: face or ball (forced choice); guess if unsure. The image and sound last 0.5 s.</p>
+      <p><b>Structure.</b> Fifteen blocks of 80 trials, one noise level each (every level five times, random order). Five blocks say "This is a face block", five say "This is a ball block", five have no note. In each group of five: two blocks have 75% images of the labeled category (the other 25% split between the other category and noise-only images), two blocks have 75% images of the other category (the other 25% split between the labeled category and noise-only images), and one block has the usual mix (40% faces, 40% balls, 20% noise-only). In the unlabeled group the 75% blocks are two face-heavy and two ball-heavy. A pilot session (three unlabeled blocks, one per noise level) is run first to check timing and noise levels. Images are one of 21 different face photos or 20 different ball photos, with speech, bouncing ball or a control tone. Speech and bouncing ball match the image on three of four trials. Answers: face or ball (forced choice); guess if unsure. The image and sound last 0.5 s.</p>
       <p><b>Measures.</b> Per trial: noise level, image, sound, response, correct or not, reaction time. Main comparison: how often the answer follows the sound on conflict trials and on noise-only trials, at each noise level.</p>
       <p class="note">Placeholders in this demo: the speech is recorded (short clips from the class sentence recordings), but the bouncing ball and the tone are synthesized, the faces and balls are stock photographs (21 faces, 20 balls), and the noise levels are fixed (0.25, 0.5, 0.75).</p>
     </div>
@@ -474,18 +474,55 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
     }, 1000);
   }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-  /* One set = 12 trials (15 with catch trials). Speech and bouncing ball match the image on 3 of 4 trials. */
-  function makeBlock(units, withCatch) {
-    const arr = [];
-    const add = (image, sound, n) => { for (let i = 0; i < n; i++) arr.push({ image, sound }); };
-    for (let u = 0; u < units; u++) {
-      add('face', 'speech', 3); add('ball', 'speech', 1);
-      add('ball', 'bounce', 3); add('face', 'bounce', 1);
-      add('face', 'control', 2); add('ball', 'control', 2);
-      if (withCatch) { add('none', 'speech', 1); add('none', 'bounce', 1); add('none', 'control', 1); }
-    }
+  /* A block has n trials. Image prevalence depends on the block mix:
+       face75 / ball75: 75% of the images are faces (balls), 12.5% the other category, 12.5% noise-only (nothing hidden);
+       random: 40% faces, 40% balls, 20% noise-only.
+     Without noise-only trials (catch off) the 25% goes to the other category (random: 50/50).
+     Sounds are chosen as before: speech/bouncing ball match the image 75% of the time they are informative. */
+  function allot(n, w) {  /* largest-remainder rounding of n into shares w */
+    const raw = w.map(x => x * n), out = raw.map(Math.floor);
+    let left = n - out.reduce((p, c) => p + c, 0);
+    raw.map((r, i) => [r - out[i], i]).sort((p, q) => q[0] - p[0] || p[1] - q[1]).slice(0, left).forEach(([, i]) => out[i]++);
+    return out;
+  }
+  const SOUND_SHARE = { face: [0.5, 1 / 6, 1 / 3], ball: [1 / 6, 0.5, 1 / 3], none: [1 / 3, 1 / 3, 1 / 3] }; /* speech, bounce, control */
+  function makeBlock(mix, n, withCatch) {
+    let w = mix === 'face75' ? [0.75, withCatch ? 0.125 : 0.25, withCatch ? 0.125 : 0]
+          : mix === 'ball75' ? [withCatch ? 0.125 : 0.25, 0.75, withCatch ? 0.125 : 0]
+          : withCatch ? [0.4, 0.4, 0.2] : [0.5, 0.5, 0];
+    const cnt = allot(n, w), arr = [];
+    ['face', 'ball', 'none'].forEach((image, k) => {
+      const per = allot(cnt[k], SOUND_SHARE[image]);
+      ['speech', 'bounce', 'control'].forEach((sound, j) => { for (let i = 0; i < per[j]; i++) arr.push({ image, sound }); });
+    });
     return shuffle(arr);
   }
+  /* Block plan. label: the note shown before the block ('face', 'ball' or 'none' = no note).
+     mix: image prevalence. type: match / conflict / random (labeled) or face_heavy / ball_heavy / random (unlabeled). */
+  function buildPlan(key, orderMode) {
+    let specs = [];
+    if (key === 'full') {
+      const perm = shuffle(LEVELS.slice()), labels = shuffle(['face', 'ball', 'none']);
+      const slot = (label, j) => {
+        if (label === 'none') return [{ mix: 'face75', type: 'face_heavy' }, { mix: 'ball75', type: 'ball_heavy' }, { mix: 'face75', type: 'face_heavy' }, { mix: 'ball75', type: 'ball_heavy' }, { mix: 'random', type: 'random' }][j];
+        const own = label + '75', other = (label === 'face' ? 'ball' : 'face') + '75';
+        return [{ mix: own, type: 'match' }, { mix: own, type: 'match' }, { mix: other, type: 'conflict' }, { mix: other, type: 'conflict' }, { mix: 'random', type: 'random' }][j];
+      };
+      labels.forEach((label, i) => { for (let j = 0; j < 5; j++) specs.push(Object.assign({ label, level: perm[(i + j) % 3] }, slot(label, j))); });
+    } else if (key === 'pilot') {
+      shuffle(LEVELS.slice()).forEach(level => specs.push({ label: 'none', mix: 'random', type: 'random', level }));
+    } else {
+      specs = [
+        { label: 'face', mix: 'face75', type: 'match', level: 'low' }, { label: 'ball', mix: 'face75', type: 'conflict', level: 'high' },
+        { label: 'none', mix: 'random', type: 'random', level: 'medium' }, { label: 'none', mix: 'ball75', type: 'ball_heavy', level: 'high' },
+        { label: 'ball', mix: 'ball75', type: 'match', level: 'low' }, { label: 'face', mix: 'ball75', type: 'conflict', level: 'medium' }];
+    }
+    shuffle(specs);
+    if (orderMode === 'up') specs.sort((p, q) => LEVELS.indexOf(p.level) - LEVELS.indexOf(q.level));
+    if (orderMode === 'down') specs.sort((p, q) => LEVELS.indexOf(q.level) - LEVELS.indexOf(p.level));
+    return specs;
+  }
+  const labelText = l => l === 'face' ? 'This is a FACE block' : l === 'ball' ? 'This is a BALL block' : '';
   function congruence(image, sound) {
     const p = PRED[sound];
     if (!p) return 'control';
@@ -493,8 +530,8 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
     return image === p ? 'congruent' : 'conflict';
   }
 
-  async function runTrial(tr, level, b, i, n, practice = false) {
-    $('status').textContent = `Block ${b + 1} of ${NBL} · Trial ${i + 1} of ${n}`;
+  async function runTrial(tr, level, b, i, n, practice = false, spec = {}) {
+    $('status').textContent = `Block ${b + 1} of ${NBL}${labelText(spec.label) ? ' · ' + labelText(spec.label) : ''} · Trial ${i + 1} of ${n}`;
     if (practice) $('status').textContent = `Practice · Trial ${i + 1} of ${n}`;
     setStage('fix'); await sleep(500); if (aborted) return;
     const variant = Math.floor(Math.random() * nVar(tr.image));
@@ -512,7 +549,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       return;
     }
     data.push({
-      subject: ($('pid').value.trim().replace(/,/g, ' ')) || 'anon', date: sessionDate, session: $('len').value, block: b + 1, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
+      subject: ($('pid').value.trim().replace(/,/g, ' ')) || 'anon', date: sessionDate, session: $('len').value, block: b + 1, block_label: spec.label, block_mix: spec.mix, block_type: spec.type, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
       congruence: congruence(tr.image, tr.sound), response: resp,
       correct: tr.image === 'none' ? (forced ? 'NA' : (resp === 'neither' ? 1 : 0)) : (resp === tr.image ? 1 : 0), rt_ms: rt
     });
@@ -525,11 +562,9 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       sessionDate = `${day} ${clock}`;
       fileName = `PriorMatching_${id}_${day}_${clock.replace(/:/g, '-')}.csv`; }
     getAudio();
-    const plan = PLAN[$('len').value], reps = plan.sets;
-    const o = $('order').value;
-    const mk = () => o === 'up' ? LEVELS.slice() : o === 'down' ? LEVELS.slice().reverse() : shuffle(LEVELS.slice());
-    let order = []; for (let r = 0; r < plan.rounds; r++) order = order.concat(mk());
-    const NB = order.length; NBL = NB;
+    const plan = PLAN[$('len').value];
+    const specs = buildPlan($('len').value, $('order').value);
+    const NB = specs.length; NBL = NB;
     show('task'); $('status').textContent = '';
     if ($('practice').checked) {
       $('brk-text').textContent = 'Practice (6 trials with feedback)';
@@ -539,21 +574,21 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       for (let i = 0; i < pt.length && !aborted; i++) await runTrial(pt[i], 'practice', -1, i, pt.length, true);
     }
     for (let b = 0; b < NB && !aborted; b++) {
-      $('brk-text').textContent = `Block ${b + 1} of ${NB}`;
+      $('brk-text').textContent = `Block ${b + 1} of ${NB}` + (labelText(specs[b].label) ? ' · ' + labelText(specs[b].label) : '');
       setStage('brk'); $('status').textContent = '';
       const bw = waitFor('break'); autoBreak(b === 0 ? 15 : 30); const go = await bw; clearInterval(brkTimer);
       if (go === null || aborted) break;
-      const trials = makeBlock(reps, $('catch').checked);
-      for (let i = 0; i < trials.length && !aborted; i++) await runTrial(trials[i], order[b], b, i, trials.length);
+      const trials = makeBlock(specs[b].mix, plan.n, $('catch').checked);
+      for (let i = 0; i < trials.length && !aborted; i++) await runTrial(trials[i], specs[b].level, b, i, trials.length, false, specs[b]);
       saveCsv(false);
     }
     mode = 'idle';
     if (data.length) showResults(); else show('intro');
   }
-  const PLAN = { demo: { rounds: 2, sets: 1 }, pilot: { rounds: 1, sets: 5 }, full: { rounds: 5, sets: 5 } };
+  const PLAN = { demo: { blocks: 6, n: 16 }, pilot: { blocks: 3, n: 80 }, full: { blocks: 15, n: 80 } };
   let NBL = 15;
   function lenInfo() {
-    const pl = PLAN[$('len').value], n = pl.sets * ($('catch').checked ? 15 : 12), nb = pl.rounds * 3;
+    const pl = PLAN[$('len').value], n = pl.n, nb = pl.blocks;
     $('len-info').textContent = `${nb} blocks of ${n} trials = ${n * nb} trials, about ${Math.round(n * nb * 2 / 60 + nb * 0.5)} min with breaks.` + ($('len').value === 'pilot' ? ' Use the pilot to check timing, noise levels and instructions before the full run.' : '');
   }
   $('len').addEventListener('change', lenInfo); $('catch').addEventListener('change', lenInfo); lenInfo();
@@ -574,7 +609,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 
   /* ---------- results ---------- */
   const pct = (k, n) => n ? Math.round(100 * k / n) + '%' : '–';
-  const COLS = ['subject', 'date', 'session', 'block', 'noise_level', 'noise_sigma', 'resp_mode', 'trial', 'image', 'exemplar', 'sound', 'congruence', 'response', 'correct', 'rt_ms'];
+  const COLS = ['subject', 'date', 'session', 'block', 'block_label', 'block_mix', 'block_type', 'noise_level', 'noise_sigma', 'resp_mode', 'trial', 'image', 'exemplar', 'sound', 'congruence', 'response', 'correct', 'rt_ms'];
   const buildCsv = () => [COLS.join(',')].concat(data.map(d => COLS.map(c => d[c]).join(','))).join('\n');
   let fileName = 'data.csv', sessionDate = '', savedOnce = false;
   /* Saves to data/ through serve.py (POST /save). Without the server, the final save downloads the file instead. */

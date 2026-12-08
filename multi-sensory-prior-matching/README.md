@@ -27,9 +27,17 @@ Each trial: a fixation cross (0.5 s), then a noisy grayscale photo of a face or 
 then a two-choice answer: **Face** (left arrow) or **Ball** (right arrow). Guess if unsure.
 
 - Sounds: speech (predicts face), bouncing ball (predicts ball), control tone (predicts nothing).
-  The sound matches the image on 3 of 4 trials and conflicts on 1 of 4; 20% of trials are noise-only catch trials.
-- Noise: three fixed levels, the same for every participant (low 0.25, medium 0.5, high 0.75, as `noise_sigma`), one per block. The full experiment is **15 blocks of 75 trials** (1,125 trials, about 45 min);
-  the **pilot** is 3 blocks (225 trials, about 9 min). A short practice with feedback comes first.
+  When a sound is informative it matches the image on 3 of 4 trials and conflicts on 1 of 4.
+- Blocks: the full experiment is **15 blocks of 80 trials** (1,200 trials, about 48 min). Five blocks start with the note
+  "This is a face block", five with "This is a ball block", and five have no note (the note is a hint, not always right).
+  In each group of five:
+  - 2 blocks with **75% images of the labeled category** (the other 25% split equally between the other category and noise-only images);
+  - 2 blocks with **75% images of the other category** (the other 25% split between the labeled category and noise-only images);
+  - 1 block with the usual mix (40% faces, 40% balls, 20% noise-only).
+  In the unlabeled group the four 75% blocks are two face-heavy and two ball-heavy.
+  Block order is random; each noise level occurs in 5 blocks, spread over the block types.
+- Noise: three fixed levels, the same for every participant (low 0.25, medium 0.5, high 0.75, as `noise_sigma`), one per block.
+  The **pilot** is 3 unlabeled random-mix blocks, one per noise level (240 trials, about 10 min). A short practice with feedback comes first.
 - After one click on **Begin** everything runs on its own, with rest breaks between blocks.
 
 ## How to run
@@ -47,8 +55,10 @@ Use participant codes (P01, P02, ...), never real names.
 
 ## Data columns
 
-`subject, date, session, block, noise_level, noise_sigma, resp_mode, trial, image, exemplar, sound, congruence, response, correct, rt_ms`
+`subject, date, session, block, block_label, block_mix, block_type, noise_level, noise_sigma, resp_mode, trial, image, exemplar, sound, congruence, response, correct, rt_ms`
 
+`block_label` is face / ball / none (the note shown before the block); `block_mix` is face75 / ball75 / random (image prevalence);
+`block_type` is match / conflict / random for labeled blocks (mix versus label) and face_heavy / ball_heavy / random for unlabeled blocks.
 `congruence` is congruent / conflict / control / noise-only. `correct` is `NA` on noise-only trials.
 The main measure is how often the answer follows the sound on conflict and noise-only trials, by noise level.
 
@@ -69,7 +79,7 @@ the bouncing ball and tone are synthesized.
 - `follows_sound = 1` if `response == "face"` when `sound == "speech"`, or `response == "ball"` when `sound == "bounce"`; otherwise 0.
   On conflict trials this equals `1 - correct`.
 - For each `subject` and each `noise_level` (low, medium, high), the proportion of conflict trials with `follows_sound = 1`.
-  The full experiment gives 50 conflict trials per subject per noise level (10 per block, 5 blocks per level).
+  The full experiment gives about 174 conflict trials per subject (12 in each of the 12 face-heavy or ball-heavy blocks, 10 in each of the 3 random blocks), about 58 per noise level. Block type changes how many conflict trials there are, so also report `block_mix`/`block_type` and check that the noise effect holds across them.
 
 **Tests.**
 - H1: at `noise_level == "high"`, a one-sample t-test across subjects of the proportion against 0.5 (one-sided, alpha = .05).
