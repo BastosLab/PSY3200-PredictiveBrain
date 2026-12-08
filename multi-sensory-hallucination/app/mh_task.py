@@ -9,8 +9,10 @@ an AUDITORY block (order counterbalanced). White noise plays the whole time. Eac
   1. Calibration (35 trials): faint target in noise -> 25 / 50 / 75 % detection levels.
   2. Training (80 trials, ~5 min): the cue and a faint target together for 0.5 s, then
      yes/no. CS+ -> target at the 75 % level on 90 % of trials; CS- -> on 10 %.
-  3. Test (40 trials + 16 reminders): CS+ and CS- get the same mix, mostly no target or a
-     25 % target. A "yes" after CS+ with no target = conditioned hallucination.
+  3. Test, 4 sub-blocks of 20 trials (18 test + 2 reminders): CS+ and CS- get the same mix,
+     over half with no target. Targets are +0 / +3 / +6 / +9 dB stronger than calibrated in sub-blocks 1-4
+     (noise unchanged), so they get easier to detect. A "yes" after CS+ with no target =
+     conditioned hallucination.
        visual:   cue = beep (CS+) or nothing (CS-); target = faint green circle in visual noise.
        auditory: cue = blue circle (CS+) or purple square (CS-); target = faint beep.
 Headphones required. About 30 minutes in total.
@@ -68,8 +70,8 @@ FRAME_S = 0.05                  # visual noise refreshes at 20 Hz
 ITI_S = 1.0                     # blank screen after each answer
 FIX_S = (0.8, 1.2)              # '+' before each trial (jittered)
 SHORT_COND = {('plus', 75): 9, ('plus', 0): 1, ('minus', 75): 1, ('minus', 0): 9}   # --short demo
-SHORT_TEST = {('plus', 0): 3, ('plus', 25): 1, ('minus', 0): 3, ('minus', 25): 1}
-SHORT_REMINDERS = {('plus', 75): 2, ('minus', 0): 2}
+SHORT_TEST = {('plus', 0): 1, ('plus', 25): 1, ('minus', 0): 1, ('minus', 25): 1}   # per sub-block
+SHORT_REMINDERS = {('plus', 75): 1}
 CUE_SHAPES = {'plus': 'blue_circle', 'minus': 'purple_square'}   # auditory block cues
 TONE_HZ = 1000
 RAMP_S = 0.02
@@ -387,19 +389,25 @@ class TaskGUI:
                     "and a faint beep may or may not play.")
         q = "Did you SEE the green circle?" if visual else "Did you HEAR the beep?"
         cond, test, rem = self.counts
-        phases = [("training", core.conditioning_schedule(self.rng, cond)),
-                  ("test", core.test_schedule(self.rng, test, rem))]
+        subs = core.test_schedule(self.rng, test, rem)
+        phases = [("training", core.conditioning_schedule(self.rng, cond))] + \
+                 [(f"test {k} of {len(subs)}", s) for k, s in enumerate(subs, start=1)]
         ch = []
         for k, (pname, trials) in enumerate(phases):
-            intro = (f"{cues}\n\nAnswer every time: {q}\nNO (←)        YES (→)"
-                     if k == 0 else "Same as before: answer every time.\n\n" + q)
+            if k == 0:
+                intro = f"{cues}\n\nAnswer every time: {q}\nNO (←)        YES (→)"
+            elif k == 1:
+                intro = "Same as before: answer every time.\n\n" + q
+            else:
+                intro = "Take a few seconds' break if you like.\n\nSame as before: " + q
             self.display.set(shape=None, fix=True)
             self.screen(f"{part}  ·  {pname}  ({len(trials)} trials)",
                         f"{intro}\n\nPress SPACE to start.")
             if not self.wait(['space']):
                 return
             for i, t in enumerate(trials, start=1):
-                lvl = lv[t['pct']] if t['target_present'] else None
+                boost = t.get('boost', 0)
+                lvl = core.target_level(mod, lv, t['pct'], boost) if t['target_present'] else None
                 ans = self.trial(mod, t['cue'], lvl, f"{name} {pname}  ·  trial {i} of {len(trials)}")
                 if ans is None:
                     return
@@ -409,6 +417,8 @@ class TaskGUI:
                 self.data.write(block=b, modality=mod, phase=t['phase'], cue=t['cue'],
                                 shape=core.TARGET_CUE[mod][t['cue']],
                                 target_present=t['target_present'], target_pct=t['pct'],
+                                test_block=t.get('test_block', ''),
+                                boost_db=boost if 'test_block' in t else '',
                                 level_db='' if lvl is None else round(lvl, 2),
                                 response='yes' if yes else 'no', rt=round(rt, 4),
                                 threshold_db=round(lv[50], 2), fit_method=method)
@@ -540,7 +550,7 @@ def main():
     p.add_argument('--participant', help="participant ID (default: a random anonymous ID)")
     p.add_argument('--order', choices=['visual', 'auditory', 'random'], default='random',
                    help="which block comes first (default: random, for counterbalancing)")
-    p.add_argument('--short', action='store_true', help="demo: 20 training + 12 test trials per block")
+    p.add_argument('--short', action='store_true', help="demo: 20 training + 4x5 test trials per block")
     p.add_argument('--data-dir', help="where to save (default ../data/, or ../data/test/ with --autopilot or --short)")
     p.add_argument('--seed', type=int)
     p.add_argument('--autopilot', action='store_true', help="a simulated participant answers (testing)")

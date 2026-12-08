@@ -12,13 +12,17 @@ For each participant and each sense, from the TEST trials:
 Main test: Pearson correlation of visual vs auditory CH rate across participants
 (H1: positive). The same test on the CH effect is the stricter version. Spearman is also given.
 
+Test sub-blocks: every target in sub-block 1/2/3/4 is +0/+3/+6/+9 dB stronger than calibrated.
+For each, % yes on CS+ no-target, CS- no-target and target-present trials, and a within-subject
+trend test (each person's slope across sub-blocks, one-sample t-test against 0).
+
 Exclusions use only the staircase (before conditioning): > 50 % yes on catch trials, or
 < 20 % yes on target trials.
 
 Usage:
   python3 analyze_mh.py                                       # ../data/
   python3 analyze_mh.py --data ../data/sim --tag mh_SIM_      # simulated class
-Writes ../analysis/<tag>correlation.png, <tag>conditions.png, <tag>per_participant.csv,
+Writes ../analysis/<tag>correlation.png, <tag>conditions.png, <tag>subblocks.png, <tag>per_participant.csv,
 <tag>summary.txt.
 """
 
@@ -34,7 +38,9 @@ import matplotlib.pyplot as plt
 
 HERE = Path(__file__).parent
 OUT = HERE.parent / 'analysis'
-BLUE, ORANGE = '#257de0', '#f47230'
+BLUE, ORANGE, AQUA = '#257de0', '#f47230', '#00b894'
+SUB_MEASURES = (('ch', 'CS+, no target (CH)', ORANGE), ('fa_minus', 'CS−, no target', AQUA),
+                ('hit', 'Target present', BLUE))
 TEXT, GRID = '#1a1a1a', '#e3e3e3'
 
 
@@ -60,6 +66,14 @@ def per_participant(df: pd.DataFrame) -> pd.DataFrame:
             r[f'{mod}_threshold_db'] = te['threshold_db'].iloc[0] if len(te) else np.nan
             r[f'{mod}_catch_fa'] = catch_fa
             r[f'{mod}_n_test'] = len(te)
+            # per test sub-block (targets +0/+3/+6/+9 dB stronger than calibrated)
+            if 'test_block' in te and te['test_block'].notna().any():
+                for k, s in te.groupby('test_block'):
+                    k = int(k)
+                    r[f'{mod}_boost_b{k}'] = s['boost_db'].iloc[0]
+                    r[f'{mod}_ch_b{k}'] = pct_yes(s[(s['cue'] == 'plus') & (s['target_present'] == 0)])
+                    r[f'{mod}_fa_minus_b{k}'] = pct_yes(s[(s['cue'] == 'minus') & (s['target_present'] == 0)])
+                    r[f'{mod}_hit_b{k}'] = pct_yes(s[s['target_present'] == 1])
             if len(te) == 0:
                 excluded.append(f'{mod}: no test trials')
             elif catch_fa > 50:
@@ -173,6 +187,45 @@ def main():
     fig.savefig(OUT / f'{a.tag}conditions.png', dpi=150)
     plt.close(fig)
 
+    # ---- figure 3: % yes per test sub-block (targets get stronger), within subject
+    nsub = sorted({int(c.rsplit('_b', 1)[1]) for c in ok.columns if c.startswith('visual_ch_b')})
+    sub_lines = []
+    if nsub and len(ok):
+        boosts = [ok[f'visual_boost_b{k}'].iloc[0] for k in nsub]
+        fig, axes = plt.subplots(1, 2, figsize=(11, 4.6), sharey=True)
+        for ax, mod in zip(axes, ('visual', 'auditory')):
+            for key, lab, color in SUB_MEASURES:
+                cols = [f'{mod}_{key}_b{k}' for k in nsub]
+                m, e = ok[cols].mean().values, ok[cols].sem().values
+                ax.errorbar(boosts, m, yerr=e, color=color, lw=2, marker='o', ms=8, mec='white',
+                            mew=2, capsize=3, label=lab, zorder=3)
+            ax.set_xticks(boosts, [f'+{b:g} dB' for b in boosts])
+            ax.set_xlabel('Target strength above calibrated level (test sub-block)', color=TEXT)
+            ax.set_ylim(0, 105)
+            ax.set_title(f"{mod.title()} block: % yes by sub-block", color=TEXT, fontsize=12, loc='left')
+            style(ax)
+        axes[0].set_ylabel('% yes', color=TEXT, fontsize=11)
+        axes[1].legend(frameon=False, fontsize=10)
+        fig.tight_layout()
+        fig.savefig(OUT / f'{a.tag}subblocks.png', dpi=150)
+        plt.close(fig)
+
+        # within-subject trend: each person's slope of % yes against boost, t-test against 0
+        sub_lines = ["", "Test sub-blocks (targets stronger by " +
+                     ", ".join(f"+{b:g}" for b in boosts) + " dB): mean % yes (SEM)"]
+        for mod in ('visual', 'auditory'):
+            for key, lab, _ in SUB_MEASURES:
+                cols = [f'{mod}_{key}_b{k}' for k in nsub]
+                vals = "  ".join(f"{ok[c].mean():5.1f} ({ok[c].sem():.1f})" for c in cols)
+                slopes = [np.polyfit(boosts, row.values.astype(float), 1)[0] * 3
+                          for _, row in ok[cols].iterrows() if row.notna().all()]
+                trend = ""
+                if len(slopes) > 1 and np.ptp(slopes) > 0:
+                    t = stats.ttest_1samp(slopes, 0)
+                    trend = (f"   change per +3 dB: {np.mean(slopes):+.1f} points, "
+                             f"t({len(slopes) - 1}) = {t.statistic:.2f}, p = {t.pvalue:.4f}")
+                sub_lines.append(f"  {mod:8s} {lab:20s} {vals}{trend}")
+
     # ---- summary
     def fmt(res):
         return (f"n = {res['n']}, Pearson r = {res['r']:.3f}, p (two-sided) = {res['p_two']:.4f}, "
@@ -195,13 +248,14 @@ def main():
                          f"t({len(ok) - 1}) = {t.statistic:.2f}, p = {t.pvalue:.4f}")
     lines += ["", "Main test, visual vs auditory CH rate:", "  " + fmt(raw),
               "Stricter test, visual vs auditory CH effect (CS+ minus CS-):", "  " + fmt(eff)]
+    lines += sub_lines
     if len(ok) >= 3:
         order = ok['block_order'].value_counts().to_dict()
         lines += ["", f"Block order: {order}"]
     text = "\n".join(lines)
     (OUT / f'{a.tag}summary.txt').write_text(text + "\n")
     print(text)
-    print(f"\nSaved to {OUT}: {a.tag}correlation.png, {a.tag}conditions.png, "
+    print(f"\nSaved to {OUT}: {a.tag}correlation.png, {a.tag}conditions.png, {a.tag}subblocks.png, "
           f"{a.tag}per_participant.csv, {a.tag}summary.txt")
 
 

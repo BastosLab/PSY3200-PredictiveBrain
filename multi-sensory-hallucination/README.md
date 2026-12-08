@@ -33,11 +33,16 @@ Each block has three parts:
 
 1. **Calibration** (35 trials) finds the person's 25 / 50 / 75 % detection levels.
 2. **Training** (80 trials) builds the expectation: CS+ comes with a target (at the 75 % level) on 90 % of trials, CS− on 10 %.
-3. **Test** (40 trials, plus 16 reminder trials that are not analysed) gives CS+ and CS− the same mix, mostly no target or a very faint one.
+3. **Test**, in 4 sub-blocks of 20 trials each: 18 test trials and 2 reminder trials (not analysed). CS+ and CS− get the same mix: per cue, 5 trials with no target and 4 with a target at the person's 25 / 50 / 75 % level (2 / 1 / 1). Within subject, the targets get **stronger** from one sub-block to the next: **+0, +3, +6 and +9 dB** above the calibrated levels (the noise stays the same), so they get easier to detect.
 
 A **conditioned hallucination** is a "yes" after CS+ when no target was shown. The analysis
 correlates each person's visual and auditory rate (Pearson r), and also the stricter
-CS+ minus CS− version that removes a general tendency to say yes.
+CS+ minus CS− version that removes a general tendency to say yes. It also reports the
+conditioned hallucination rate and the hit rate in each test sub-block, with a within-subject
+test of how they change as the targets get stronger.
+
+The data file records each test trial's sub-block (`test_block`, 1–4) and how much stronger its
+target was (`boost_db`: 0, 3, 6 or 9); `level_db` is the strength actually shown.
 
 ## How to run the app
 
@@ -70,9 +75,5 @@ Analyse everything in `data/` (writes figures and a summary to `analysis/`):
 ```bash
 python3 analyze_mh.py
 ```
-
-**Browser version:** `app/web/index.html` is the same task as a single web page (no install;
-open it in Chrome, Safari or Firefox). At the end the participant downloads their CSV file;
-put it in `data/` and run `python3 mh_task.py --upload` to add it to the repository.
 
 More options (`--order`, `--autopilot` for testing, the class simulation) are in [`app/README.md`](app/README.md).

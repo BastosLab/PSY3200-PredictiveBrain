@@ -16,9 +16,11 @@ Session (one participant, both blocks, order counterbalanced). White noise plays
        participant's 25 / 50 / 75 % detection levels.
     2. Conditioning (80 trials, ~5 min, answer every trial): the cue and a faint target come
        together. CS+ -> target at the 75 % level on 90 % of trials; CS- -> on 10 %.
-    3. Test (40 trials + 16 reminders): CS+ and CS- get the SAME mix, mostly no target or a
-       25 % target. Reminder trials (CS+ with a 75 % target, CS- with none) keep the
-       association alive; they are labelled phase='reminder' and left out of the analysis.
+    3. Test, 4 sub-blocks of 20 trials (18 test + 2 reminders): CS+ and CS- get the SAME
+       mix, over half with no target. Every target in sub-block 1/2/3/4 is shown +0/+3/+6/+9 dB stronger than the
+       calibrated level (noise unchanged), so targets get easier to detect (TEST_BOOSTS_DB).
+       Reminder trials (CS+ with a 75 % target, CS- with none) keep the association alive;
+       they are labelled phase='reminder' and left out of the analysis.
   Cue and target per block:
     visual:   cue = clear tone (CS+) or silence (CS-); target = faint green circle in
               flickering visual noise. "Did you see the image?"
@@ -45,9 +47,14 @@ CLEAR_TONE_DB = 0.0             # the tone used as the visual block's cue (dB re
 # trials per block: (cue, target level) -> number. 0 = no target.
 COND_COUNTS = {('plus', 75): 36, ('plus', 0): 4,        # CS+: target on 90 %
                ('minus', 75): 4, ('minus', 0): 36}      # CS-: target on 10 %
-TEST_COUNTS = {('plus', 0): 10, ('plus', 25): 6, ('plus', 50): 2, ('plus', 75): 2,
-               ('minus', 0): 10, ('minus', 25): 6, ('minus', 50): 2, ('minus', 75): 2}
-REMINDER_COUNTS = {('plus', 75): 8, ('minus', 0): 8}    # mixed into the test, not analysed
+# The test has one sub-block per entry of TEST_BOOSTS_DB. In each, every target is shown that many
+# dB STRONGER than the participant's calibrated level (the noise stays as in calibration), so the
+# targets get easier to detect from one sub-block to the next. Counts below are per sub-block.
+TEST_BOOSTS_DB = (0, 3, 6, 9)
+# 20 trials per sub-block: 18 test trials + 2 reminders.
+TEST_COUNTS = {('plus', 0): 5, ('plus', 25): 2, ('plus', 50): 1, ('plus', 75): 1,
+               ('minus', 0): 5, ('minus', 25): 2, ('minus', 50): 1, ('minus', 75): 1}
+REMINDER_COUNTS = {('plus', 75): 1, ('minus', 0): 1}    # mixed into each sub-block, not analysed
 
 MODALITIES = ('visual', 'auditory')
 TARGET_NAME = {'visual': 'image', 'auditory': 'tone'}
@@ -62,7 +69,7 @@ STAIR_TRIALS = 14               # per staircase (two staircases interleaved)
 CATCH_TRIALS = 7                # no-target trials mixed in  -> 35 calibration trials
 
 FIELDS = ['subject', 'date', 'session', 'block_order', 'block', 'modality', 'phase', 'trial',
-          'cue', 'shape', 'target_present', 'target_pct', 'level_db', 'response', 'rt',
+          'cue', 'shape', 'target_present', 'target_pct', 'test_block', 'boost_db', 'level_db', 'response', 'rt',
           'threshold_db', 'fit_method', 'time']
 
 
@@ -80,12 +87,24 @@ def conditioning_schedule(rng: random.Random, counts: Dict = None) -> List[dict]
     return trials
 
 
-def test_schedule(rng: random.Random, counts: Dict = None, reminders: Dict = None) -> List[dict]:
-    """Test trials with reminder trials mixed in, shuffled."""
-    trials = _expand(counts or TEST_COUNTS, 'test') + \
-        _expand(REMINDER_COUNTS if reminders is None else reminders, 'reminder')
-    rng.shuffle(trials)
-    return trials
+def test_schedule(rng: random.Random, counts: Dict = None, reminders: Dict = None,
+                  boosts=TEST_BOOSTS_DB) -> List[List[dict]]:
+    """One list per test sub-block: its test and reminder trials, shuffled, each tagged with
+    test_block (1, 2, ...) and boost (dB added to every target in that sub-block)."""
+    blocks = []
+    for k, boost in enumerate(boosts, start=1):
+        trials = _expand(counts or TEST_COUNTS, 'test') + \
+            _expand(REMINDER_COUNTS if reminders is None else reminders, 'reminder')
+        rng.shuffle(trials)
+        for t in trials:
+            t.update(test_block=k, boost=boost)
+        blocks.append(trials)
+    return blocks
+
+
+def target_level(modality: str, levels: Dict[int, float], pct: int, boost: float = 0.0) -> float:
+    """dB of a target: the calibrated pct level plus the sub-block's boost, capped at the maximum."""
+    return float(min(levels[pct] + boost, STAIR[modality]['hi']))
 
 
 # =================================================================================================
@@ -289,12 +308,16 @@ def run_headless(participant: str, folder: Path, rng: random.Random, observer: S
                        response='yes' if yes else 'no', rt=round(rt, 4))
             proc.record(yes)
         lv, method = proc.levels()
-        for t in conditioning_schedule(rng, cond) + test_schedule(rng, test, reminders):
-            lvl = lv[t['pct']] if t['target_present'] else None
+        test_trials = [t for sub in test_schedule(rng, test, reminders) for t in sub]
+        for t in conditioning_schedule(rng, cond) + test_trials:
+            boost = t.get('boost', 0)
+            lvl = target_level(mod, lv, t['pct'], boost) if t['target_present'] else None
             yes, rt = observer.respond(mod, t['cue'], lvl)
             data.write(block=b, modality=mod, phase=t['phase'], cue=t['cue'],
                        shape=TARGET_CUE[mod][t['cue']], target_present=t['target_present'],
-                       target_pct=t['pct'], level_db='' if lvl is None else round(lvl, 2),
+                       target_pct=t['pct'], test_block=t.get('test_block', ''),
+                       boost_db=boost if 'test_block' in t else '',
+                       level_db='' if lvl is None else round(lvl, 2),
                        response='yes' if yes else 'no', rt=round(rt, 4),
                        threshold_db=round(lv[50], 2), fit_method=method)
     data.close()
