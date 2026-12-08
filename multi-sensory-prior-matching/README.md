@@ -28,7 +28,7 @@ then a two-choice answer: **Face** (left arrow) or **Ball** (right arrow). Guess
 
 - Sounds: speech (predicts face), bouncing ball (predicts ball), control tone (predicts nothing).
   The sound matches the image on 3 of 4 trials and conflicts on 1 of 4; 20% of trials are noise-only catch trials.
-- Noise: three levels (low, medium, high), one per block. The full experiment is **15 blocks of 75 trials** (1,125 trials, about 45 min);
+- Noise: three fixed levels, the same for every participant (low 0.25, medium 0.5, high 0.75, as `noise_sigma`), one per block. The full experiment is **15 blocks of 75 trials** (1,125 trials, about 45 min);
   the **pilot** is 3 blocks (225 trials, about 9 min). A short practice with feedback comes first.
 - After one click on **Begin** everything runs on its own, with rest breaks between blocks.
 

@@ -125,12 +125,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       <div class="row">
         <label class="field" for="practice" style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" id="practice" checked> Practice first (6 easy trials with feedback)</label>
       </div>
-      <div class="row">
-        <label class="field" for="nz-low">Low noise<input id="nz-low" type="number" min="0" max="2" step="0.05" value="0.1"></label>
-        <label class="field" for="nz-medium">Medium noise<input id="nz-medium" type="number" min="0" max="2" step="0.05" value="0.25"></label>
-        <label class="field" for="nz-high">High noise<input id="nz-high" type="number" min="0" max="2" step="0.05" value="0.45"></label>
-      </div>
-      <p class="note">Noise levels are set for this demo. In the real study they are calibrated in a pilot, so that the face or ball is easy to see at low noise and only barely visible at high noise.</p>
+      <p class="note">Noise levels are fixed for everyone: low 0.25, medium 0.5, high 0.75 (standard deviation of the noise).</p>
       <p class="note" id="len-info"></p>
       </div>
       </details>
@@ -166,7 +161,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       <p><b>Hypotheses.</b> H0: the sound does not affect the answers. H1: at high noise, answers are pulled toward the category the sound predicts. H2: at low noise people overcome the expectation and answer by the image. Alternative: the pull is the same at every noise level, or any sound has the same effect.</p>
       <p><b>Structure.</b> Fifteen blocks of 75 trials, one noise level each: every level appears five times (order counterbalanced within each round of three). A pilot session (three blocks) is run first to check timing and noise levels. Within a block: face or ball images (one of 21 different face photos or 20 different ball photos each time), plus about 20% noise-only catch trials, with speech, bouncing ball or a control tone. Speech and bouncing ball match the image on three of four trials. Answers: face or ball (forced choice); guess if unsure. The image and sound last 0.5 s.</p>
       <p><b>Measures.</b> Per trial: noise level, image, sound, response, correct or not, reaction time. Main comparison: how often the answer follows the sound on conflict trials and on noise-only trials, at each noise level.</p>
-      <p class="note">Placeholders in this demo: the speech is recorded (short clips from the class sentence recordings), but the bouncing ball and the tone are synthesized, the faces and balls are stock photographs (21 faces, 20 balls), and the noise levels are not yet calibrated.</p>
+      <p class="note">Placeholders in this demo: the speech is recorded (short clips from the class sentence recordings), but the bouncing ball and the tone are synthesized, the faces and balls are stock photographs (21 faces, 20 balls), and the noise levels are fixed (0.25, 0.5, 0.75).</p>
     </div>
   </section>
 
@@ -223,7 +218,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 (() => {
   const $ = id => document.getElementById(id);
   const S = 160;
-  const NOISE = { low: 0.1, medium: 0.25, high: 0.45, practice: 0.1 };
+  const NOISE = { low: 0.25, medium: 0.5, high: 0.75, practice: 0.1 };  /* fixed for all participants */
   const LEVELS = ['low', 'medium', 'high'];
   const IMGS = ['face', 'ball'];
   const SOUNDS = ['speech', 'bounce', 'control'];
@@ -530,7 +525,6 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       sessionDate = `${day} ${clock}`;
       fileName = `PriorMatching_${id}_${day}_${clock.replace(/:/g, '-')}.csv`; }
     getAudio();
-    for (const lv of LEVELS) { const v = parseFloat($('nz-' + lv).value); if (!isNaN(v) && v >= 0) NOISE[lv] = v; }
     const plan = PLAN[$('len').value], reps = plan.sets;
     const o = $('order').value;
     const mk = () => o === 'up' ? LEVELS.slice() : o === 'down' ? LEVELS.slice().reverse() : shuffle(LEVELS.slice());
