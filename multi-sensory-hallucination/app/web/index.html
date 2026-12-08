@@ -89,7 +89,7 @@ const SHORT = {
 const STAIR = {auditory:{lo:-50,hi:5,sh:-12,sl:-18}, visual:{lo:-60,hi:0,sh:-20,sl:-26}};
 const STAIR_N = 14, CATCH_N = 7;
 const TARGET_CUE = {visual:{plus:'tone',minus:'silence'}, auditory:{plus:'blue_circle',minus:'purple_square'}};
-const FIELDS = ['participant','session','mode','block_order','block','modality','phase','trial','cue','shape',
+const FIELDS = ['subject','date','session','mode','block_order','block','modality','phase','trial','cue','shape',
   'target_present','target_pct','level_db','response','rt','threshold_db','fit_method','time'];
 
 const $ = id => document.getElementById(id);
@@ -215,7 +215,8 @@ async function cont(title, html, prog, alt) {
 // ------------------------------------------------------------------ data
 const ID = 'P-' + Array.from({length: 4}, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(rnd() * 32)]).join('');
 const now = new Date(), p2 = n => String(n).padStart(2, '0');
-const SESSION = `${now.getFullYear()}${p2(now.getMonth() + 1)}${p2(now.getDate())}_${p2(now.getHours())}${p2(now.getMinutes())}${p2(now.getSeconds())}`;
+const DATE = `${now.getFullYear()}-${p2(now.getMonth() + 1)}-${p2(now.getDate())}`;
+const SESSION = `${DATE}_${p2(now.getHours())}-${p2(now.getMinutes())}-${p2(now.getSeconds())}`;
 const rows = []; let base = {}, nTrial = 0;
 function write(r) { nTrial++; rows.push(Object.assign({}, base, {trial: nTrial, time: new Date().toISOString()}, r)); }
 const esc = v => { v = v === undefined || v === null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
@@ -229,7 +230,7 @@ let db = null, me = null, dl = null;
 async function saveDb() {
   if (!db || !me || !rows.length) return false;
   try { await db.doc(`sessions/${me}`).set({updated: new Date().toISOString(), last: SESSION});
-    await db.doc(`sessions/${me}/runs/${SESSION}_${ID}`).set({participant: ID, session: SESSION, n: rows.length, csv: toCSV(rows)});
+    await db.doc(`sessions/${me}/runs/${SESSION}_${ID}`).set({subject: ID, session: SESSION, n: rows.length, csv: toCSV(rows)});
     return true; } catch (e) { return false; }
 }
 async function research() {
@@ -299,7 +300,7 @@ async function run(short) {
   started = true; initAudio(); try { await ac.resume(); } catch (e) {}
   $('research').classList.add('hidden'); $('stage').classList.remove('hide');
   const order = shuffle(['visual', 'auditory']);
-  base = {participant: ID, session: SESSION, mode: short ? 'demo' : 'full', block_order: order.join('-')};
+  base = {subject: ID, date: DATE, session: SESSION, mode: short ? 'demo' : 'full', block_order: order.join('-')};
   setView({noise: false, shape: null, fix: true});
   while (!quitting) {
     const k = await cont('Sound check', '<p>Put on your headphones. Press <b>Continue</b> to hear the hissing noise with three clear beeps.</p><p>Set your volume so the noise is clearly audible but comfortable and the beeps are easy to hear. Press <b>Done</b> when it is right, and don\'t change it after that.</p>', '', true);

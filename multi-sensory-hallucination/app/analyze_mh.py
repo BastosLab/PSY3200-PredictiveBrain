@@ -44,8 +44,8 @@ def pct_yes(d: pd.DataFrame) -> float:
 
 def per_participant(df: pd.DataFrame) -> pd.DataFrame:
     rows = []
-    for (pid, sess), d in df.groupby(['participant', 'session']):
-        r = dict(participant=pid, session=sess, block_order=d['block_order'].iloc[0])
+    for (pid, sess), d in df.groupby(['subject', 'session']):
+        r = dict(subject=pid, session=sess, block_order=d['block_order'].iloc[0])
         excluded = []
         for mod in ('visual', 'auditory'):
             m = d[d['modality'] == mod]
@@ -111,15 +111,17 @@ def main():
     p.add_argument('--data', default=str(HERE.parent / 'data'), help="folder of session CSVs (default ../data)")
     p.add_argument('--tag', default='mh_', help="prefix for output files")
     p.add_argument('--include-test-runs', action='store_true',
-                   help="keep autopilot sessions (participant 'Autopilot')")
+                   help="keep autopilot sessions (subject 'Autopilot')")
     a = p.parse_args()
 
     files = sorted(Path(a.data).glob('MultiSensoryCH_*.csv'))
     if not files:
         raise SystemExit(f"No MultiSensoryCH_*.csv files in {a.data}")
-    df = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
+    # files from before the 'subject' column was added call it 'participant'
+    df = pd.concat([pd.read_csv(f).rename(columns={'participant': 'subject'}) for f in files],
+                   ignore_index=True)
     if not a.include_test_runs:
-        df = df[df['participant'] != 'Autopilot']
+        df = df[df['subject'] != 'Autopilot']
     pp = per_participant(df)
     ok = pp[pp['excluded'] == ''].dropna(subset=['visual_ch', 'auditory_ch'])
 
@@ -180,7 +182,7 @@ def main():
     lines = [f"Multisensory conditioned hallucination: {len(files)} file(s) in {a.data}",
              f"Participants: {len(pp)}, excluded: {len(pp) - len(ok)}"]
     for _, r in pp[pp['excluded'] != ''].iterrows():
-        lines.append(f"  excluded {r['participant']}: {r['excluded']}")
+        lines.append(f"  excluded {r['subject']}: {r['excluded']}")
     lines += ["", "Mean % yes (SEM) over included participants:"]
     for mod in ('visual', 'auditory'):
         for c, lab in (('ch', 'CS+, no target (CH rate)'), ('fa_minus', 'CS-, no target'),

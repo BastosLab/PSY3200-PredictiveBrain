@@ -61,7 +61,7 @@ STAIR = {'auditory': dict(lo=-50.0, hi=5.0, start_high=-12.0, start_low=-18.0),
 STAIR_TRIALS = 14               # per staircase (two staircases interleaved)
 CATCH_TRIALS = 7                # no-target trials mixed in  -> 35 calibration trials
 
-FIELDS = ['participant', 'session', 'block_order', 'block', 'modality', 'phase', 'trial',
+FIELDS = ['subject', 'date', 'session', 'block_order', 'block', 'modality', 'phase', 'trial',
           'cue', 'shape', 'target_present', 'target_pct', 'level_db', 'response', 'rt',
           'threshold_db', 'fit_method', 'time']
 
@@ -237,11 +237,13 @@ class SimObserver:
 class DataWriter:
     """One CSV per session; every trial is written (and flushed) the moment it ends."""
 
-    def __init__(self, folder: Path, participant: str, block_order: List[str]):
+    def __init__(self, folder: Path, subject: str, block_order: List[str]):
         folder.mkdir(parents=True, exist_ok=True)
-        self.session = datetime.now().strftime('%Y%m%d_%H%M%S')
-        self.path = folder / f"MultiSensoryCH_{participant}_{self.session}.csv"
-        self.base = dict(participant=participant, session=self.session,
+        start = datetime.now()
+        self.session = start.strftime('%Y-%m-%d_%H-%M-%S')
+        # MultiSensoryCH_<subject>_<YYYY-MM-DD>_<HH-MM-SS>.csv
+        self.path = folder / f"MultiSensoryCH_{subject}_{self.session}.csv"
+        self.base = dict(subject=subject, date=start.strftime('%Y-%m-%d'), session=self.session,
                          block_order='-'.join(block_order))
         self.f = open(self.path, 'w', newline='')
         self.w = csv.DictWriter(self.f, fieldnames=FIELDS)

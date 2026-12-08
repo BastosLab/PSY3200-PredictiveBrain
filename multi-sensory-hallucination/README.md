@@ -61,7 +61,9 @@ Quick demo (about 8 minutes; saved to `data/test/`):
 python3 mh_task.py --short
 ```
 
-Data are saved trial by trial to `data/MultiSensoryCH_<ID>_<date>_<time>.csv`.
+Data are saved trial by trial to `data/MultiSensoryCH_<subject>_<YYYY-MM-DD>_<HH-MM-SS>.csv`
+and uploaded automatically to the same path on this branch at the end of the session (with the
+GitHub CLI). If the upload fails, the file is kept and `python3 mh_task.py --upload` sends it later.
 
 Analyse everything in `data/` (writes figures and a summary to `analysis/`):
 
@@ -71,6 +73,6 @@ python3 analyze_mh.py
 
 **Browser version:** `app/web/index.html` is the same task as a single web page (no install;
 open it in Chrome, Safari or Firefox). At the end the participant downloads their CSV file;
-put it in `data/` before running the analysis.
+put it in `data/` and run `python3 mh_task.py --upload` to add it to the repository.
 
 More options (`--order`, `--autopilot` for testing, the class simulation) are in [`app/README.md`](app/README.md).

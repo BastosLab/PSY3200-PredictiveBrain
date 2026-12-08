@@ -19,17 +19,27 @@ Usage:
   python3 mh_task.py                                    # anonymous ID, e.g. P-7K3Q
   python3 mh_task.py --participant P01 --order visual   # set the ID; visual block first
   python3 mh_task.py --short                            # quick demo (~8 min)
-  python3 mh_task.py --autopilot --speed 20             # simulated participant, for testing
+  python3 mh_task.py --autopilot --speed 20             # simulated participant, for testing (not uploaded)
+  python3 mh_task.py --upload                           # upload data files not on GitHub yet
 
 Keys: → yes, ← no, SPACE continue, ESC quit (asks first).
-Data: ../data/MultiSensoryCH_<ID>_<date>_<time>.csv (the project's data/ folder), written trial by
-trial; demo and autopilot runs go to ../data/test/. No names are stored.
+Data: ../data/MultiSensoryCH_<subject>_<YYYY-MM-DD>_<HH-MM-SS>.csv (the project's data/ folder),
+written trial by trial; demo, autopilot and stopped-early runs go to ../data/test/. No names are stored.
+At the end of the session the file is uploaded to the same path on branch
+final-multi-sensory-hallucination with the GitHub CLI (gh). If that fails, the file stays here and
+`python3 mh_task.py --upload` uploads it later.
 """
 
 import argparse
+import base64
+import hashlib
+import json
 import math
 import os
 import random
+import re
+import shutil
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -47,7 +57,9 @@ import pygame
 
 import mh_core as core
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent
+DATA = HERE.parent / 'data'                 # the project's data/ folder
+REPO, BRANCH = "BastosLab/PSY3200-PredictiveBrain", "final-multi-sensory-hallucination"
 BG = '#808080'                  # mid gray = mean of the visual noise
 PATCH = 360                     # stimulus area (pixels)
 GRAIN = 4                       # visual noise pixel size
@@ -66,6 +78,78 @@ NOISE_RMS = 0.08                # white noise level (of full scale); tone dB is 
 
 COLORS = {'green_circle': (0, 200, 0), 'orange_triangle': (255, 150, 30),
           'blue_circle': (0, 40, 255), 'purple_square': (140, 0, 255), 'frame': (40, 40, 40)}
+
+
+# =================================================================================================
+# Upload to the class repository (GitHub contents API through the GitHub CLI, as mglo's upload())
+# =================================================================================================
+class UploadError(Exception):
+    pass
+
+
+def gh(*args, input_text=None, timeout=60):
+    exe = shutil.which("gh")
+    if exe is None:
+        raise UploadError("the GitHub CLI (gh) is not installed")
+    try:
+        r = subprocess.run([exe, *args], input=input_text, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        raise UploadError("GitHub did not answer in time (no internet?)")
+    if r.returncode != 0:
+        raise UploadError((r.stderr or r.stdout).strip() or f"gh {args[0]} failed")
+    return r.stdout
+
+
+def upload(path: Path) -> str:
+    """Put one data file at the same path on branch BRANCH. Returns its path there.
+    Uploading the same content again does nothing."""
+    path = Path(path).resolve()
+    try:
+        rel = path.relative_to(DATA)
+    except ValueError:
+        raise UploadError(f"only files inside {DATA} are uploaded")
+    dest = f"{HERE.parent.name}/data/{rel.as_posix()}"
+    data = path.read_bytes()
+    local_sha = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()   # the SHA GitHub reports for it
+    for attempt in range(6):
+        try:
+            sha = gh("api", f"repos/{REPO}/contents/{dest}?ref={BRANCH}", "--jq", ".sha").strip()
+        except UploadError as e:
+            if "HTTP 404" not in str(e):
+                raise
+            sha = None
+        if sha == local_sha:
+            return dest
+        body = {"message": f"multi-sensory-hallucination data: {path.name}",
+                "content": base64.b64encode(data).decode(), "branch": BRANCH}
+        if sha:
+            body["sha"] = sha
+        try:
+            gh("api", "--method", "PUT", f"repos/{REPO}/contents/{dest}", "--input", "-",
+               input_text=json.dumps(body))
+            return dest
+        except UploadError as e:
+            if re.search(r"HTTP 40[134]", str(e)):
+                raise UploadError("no permission to upload to the class repository (check 'gh auth status')")
+            if attempt == 5 or not re.search(r"HTTP (409|422|5\d\d)", str(e)):
+                raise
+        time.sleep((1 + random.random()) * (attempt + 1))   # someone else uploaded at the same moment
+
+
+def upload_all() -> int:
+    """--upload: upload every session file in data/ (and data/test/) that is not on GitHub yet."""
+    files = sorted(f for f in DATA.rglob("MultiSensoryCH_*.csv")
+                   if 'sim' not in f.relative_to(DATA).parts and '_Autopilot_' not in f.name)
+    if not files:
+        print(f"No data files in {DATA}")
+    failed = 0
+    for f in files:
+        try:
+            print(f"Uploaded {f.relative_to(DATA.parent)} -> {upload(f)}")
+        except UploadError as e:
+            failed += 1
+            print(f"NOT uploaded {f.relative_to(DATA.parent)}: {e}")
+    return failed
 
 
 # =================================================================================================
@@ -371,14 +455,32 @@ class TaskGUI:
             return self.auto_answer
         return key == 'yes', time.perf_counter() - t0
 
+    def save_and_upload(self) -> str:
+        """End of session: file a stopped-early session under data/test/, then upload. Returns a status line."""
+        path = self.data.path
+        if self.quit_requested and path.parent.resolve() == DATA.resolve():
+            (DATA / 'test').mkdir(exist_ok=True)
+            path = path.rename(DATA / 'test' / path.name)    # stopped early: keep it out of the analysis
+            self.data.path = path
+        if self.autopilot or self.args.no_upload:
+            return "Not uploaded (test run)."
+        self.screen("Saving", "Uploading your data file to GitHub…")
+        try:
+            return f"Uploaded to GitHub: {upload(path)}"
+        except UploadError as e:
+            return (f"NOT uploaded to GitHub: {e}\nYour data file is safe on this computer. "
+                    "Upload it later with:  python3 mh_task.py --upload")
+
     def show_end(self):
         n = self.data.trial if self.data else 0
+        status = self.save_and_upload() if self.data else ""
+        print(status, flush=True)
         rates = "\n".join(f"{m.title()}: you said YES on {r:.0f} % of the trials with no target "
                           "after the predictive cue." for m, r in self.ch_rates.items())
         self.display.set(noise=False, shape=None, fix=False)
         self.screen("Session ended early" if self.quit_requested else "All done. Thank you!",
                     f"Trials saved: {n}\n\n{rates}\n\nYour data file:\n"
-                    f"{self.data.path if self.data else ''}\n\n"
+                    f"{self.data.path if self.data else ''}\n\n{status}\n\n"
                     "Please don't tell classmates what the task is about until everyone has done it.")
         tk.Button(self.frame, text="Close", width=12, command=self.root.destroy).pack(pady=10)
         if self.autopilot:
@@ -444,10 +546,14 @@ def main():
     p.add_argument('--autopilot', action='store_true', help="a simulated participant answers (testing)")
     p.add_argument('--speed', type=float, default=1.0, help="autopilot: run this many times faster")
     p.add_argument('--sound', action='store_true', help="autopilot: play sound too")
+    p.add_argument('--upload', action='store_true',
+                   help="upload the data files in data/ that are not on GitHub yet, then exit")
+    p.add_argument('--no-upload', action='store_true', help="do not upload at the end of the session")
     args = p.parse_args()
+    if args.upload:
+        sys.exit(1 if upload_all() else 0)
     if not args.data_dir:
-        data = HERE.parent / 'data'                 # the project's data/ folder
-        args.data_dir = str(data / 'test' if (args.autopilot or args.short) else data)
+        args.data_dir = str(DATA / 'test' if (args.autopilot or args.short) else DATA)
     TaskGUI(args).run()
 
 
