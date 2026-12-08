@@ -1,0 +1,5 @@
+subject,date,native_language,mandarin_ability,session_start,block_order,block,block_pair,block_language,trial_in_block,trial_overall,condition,subtype,audio_syllable,video_syllable,stimulus_file,left_option,right_option,response,response_side,rt_ms,response_matches_audio,response_matches_video,visual_capture,fixation_ms,video_ms,playback_error,reps_per_type,autopilot,time
+UPLOADTEST,2026-12-08,English,None,2026-12-08_15-59-50,la_pa,1,la_pa,English,1,1,AV_match,match,la,la,la_pa__A-la__V-la.mp4,la,pa,la,left,387,1,1,,563,1646,,1,1,2026-12-08T21:59:53.945Z
+UPLOADTEST,2026-12-08,English,None,2026-12-08_15-59-50,la_pa,1,la_pa,English,2,2,AV_mismatch,reverse_A2V1,pa,la,la_pa__A-pa__V-la.mp4,la,pa,pa,right,265,1,0,0,546,1654,,1,1,2026-12-08T21:59:56.717Z
+UPLOADTEST,2026-12-08,English,None,2026-12-08_15-59-50,la_pa,1,la_pa,English,3,3,AV_match,match,pa,pa,la_pa__A-pa__V-pa.mp4,la,pa,la,left,376,0,0,,475,1645,,1,1,2026-12-08T21:59:59.514Z
+UPLOADTEST,2026-12-08,English,None,2026-12-08_15-59-50,la_pa,1,la_pa,English,4,4,AV_mismatch,mcgurk_A1V2,la,pa,la_pa__A-la__V-pa.mp4,la,pa,la,left,264,1,0,0,463,1646,,1,1,2026-12-08T22:00:02.191Z
