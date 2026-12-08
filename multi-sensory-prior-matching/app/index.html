@@ -181,6 +181,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
         <div class="panel resp" id="st-fb" hidden><p id="fb-text"></p></div>
         <div class="panel brk" id="st-brk" hidden>
           <p id="brk-text">Block 1 of 6</p>
+          <p id="brk-label" style="font-size:1.6em;font-weight:700;margin:6px 0 10px" hidden></p>
           <span class="note" style="color:inherit">Take a break if you need one.</span>
           <button class="primary" id="brk-go">Start block (Space)</button>
         </div>
@@ -567,14 +568,15 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
     const NB = specs.length; NBL = NB;
     show('task'); $('status').textContent = '';
     if ($('practice').checked) {
-      $('brk-text').textContent = 'Practice (6 trials with feedback)';
+      $('brk-text').textContent = 'Practice (6 trials with feedback)'; $('brk-label').hidden = true;
       setStage('brk');
       const pw = waitFor('break'); autoBreak(15); await pw; clearInterval(brkTimer);
       const pt = shuffle([{ image: 'face', sound: 'control' }, { image: 'face', sound: 'control' }, { image: 'face', sound: 'control' }, { image: 'ball', sound: 'control' }, { image: 'ball', sound: 'control' }, { image: 'ball', sound: 'control' }]);
       for (let i = 0; i < pt.length && !aborted; i++) await runTrial(pt[i], 'practice', -1, i, pt.length, true);
     }
     for (let b = 0; b < NB && !aborted; b++) {
-      $('brk-text').textContent = `Block ${b + 1} of ${NB}` + (labelText(specs[b].label) ? ' · ' + labelText(specs[b].label) : '');
+      $('brk-text').textContent = `Block ${b + 1} of ${NB}`;
+      $('brk-label').textContent = labelText(specs[b].label); $('brk-label').hidden = !labelText(specs[b].label);
       setStage('brk'); $('status').textContent = '';
       const bw = waitFor('break'); autoBreak(b === 0 ? 15 : 30); const go = await bw; clearInterval(brkTimer);
       if (go === null || aborted) break;
