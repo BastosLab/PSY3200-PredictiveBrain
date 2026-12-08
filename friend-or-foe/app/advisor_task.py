@@ -12,8 +12,8 @@ After every choice the correct symbol is shown, and a tick or cross appears besi
 4 blocks = symbol volatility (stable, volatile) x advisor (friend, foe), 80 trials each, order shuffled per
 participant, plus 20 practice trials (Sam right 50%). After the practice and after each block: two belief questions in percent (how often Sam was right in the whole block; how often the circle was correct in the last 10 trials).
 
-    python3 advisor_task.py                                   # asks for a participant code
-    python3 advisor_task.py --participant P01
+    python3 advisor_task.py                                   # asks for your name
+    python3 advisor_task.py --participant "Jade Noh"
     python3 advisor_task.py --trials 12 --practice 4          # quick test
     python3 advisor_task.py --autopilot --speed 20            # random answers, for testing
 
@@ -28,6 +28,7 @@ import csv
 import random
 import re
 import time
+import unicodedata
 import tkinter as tk
 from datetime import datetime
 from pathlib import Path
@@ -54,6 +55,12 @@ PROBE_FIELDS = ["subject", "date", "block", "symbol_volatility", "advisor", "sam
                 "n_trials", "n_last10", "timestamp"]
 INK, MUTE, BG = "#16181c", "#6b7078", "#ffffff"
 GREEN, RED, SAM_SHIRT, SKIN = "#1a9b4b", "#d23b2b", "#3d6fb6", "#e9b98f"
+
+
+def clean_name(text):
+    """'André  bastos' -> 'AndreBastos' (a name or a code like P01 both work; safe in a file name)."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Za-z0-9_-]", "", "".join(w[:1].upper() + w[1:] for w in text.split()))
 
 
 def balanced(n, p, rng):
@@ -165,7 +172,7 @@ class AdvisorTask:
     def ask_name(self):
         self.clear()
         self.text(W / 2, 200, "Advisor Task", 34, "bold")
-        self.text(W / 2, 260, "Type your participant code (e.g. P01), then press Start.", 16, fill=MUTE)
+        self.text(W / 2, 260, "Type your name (e.g. Jade Noh), then press Start.", 16, fill=MUTE)
         self.frame = tk.Frame(self.root, bg=BG)
         entry = tk.Entry(self.frame, font=("Helvetica", 16), width=24)
         entry.pack(pady=8)
@@ -176,7 +183,7 @@ class AdvisorTask:
         self.cv.create_window(W / 2, 340, window=self.frame)
 
     def start(self, name):
-        self.name = re.sub(r"[^A-Za-z0-9-]", "", name.upper()) or "Anon"
+        self.name = clean_name(name) or "Anon"        # "Jade Noh" -> "JadeNoh": safe in a file name
         DATA_DIR.mkdir(exist_ok=True)
         stamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
         tag = "_autopilot" if self.args.autopilot else ""
@@ -417,7 +424,7 @@ class AdvisorTask:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--participant", help="participant code, e.g. P01 (skips the code screen)")
+    ap.add_argument("--participant", help="participant name or code, e.g. \"Jade Noh\" or P01 (skips the name screen)")
     ap.add_argument("--trials", type=int, default=80, help="trials per main block (default 80)")
     ap.add_argument("--practice", type=int, default=20, help="practice trials (default 20)")
     ap.add_argument("--seed", type=int, help="fix the random sequence")

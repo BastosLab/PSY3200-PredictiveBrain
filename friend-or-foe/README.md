@@ -54,7 +54,7 @@ cd friend-or-foe/app
 python3 advisor_task.py
 ```
 
-Type the participant code (P01, P02, ...; never a real name, because this repository is public), then follow the screen. Keys: ← / → choose, SPACE continues, ESC quits (data so far is kept).
+Type your name (for example Jade Noh; a code such as P01 also works), then follow the screen. Your name is used in the data file name and in the `subject` column, and the data are uploaded to this public repository. Keys: ← / → choose, SPACE continues, ESC quits (data so far is kept).
 
 Testing:
 
