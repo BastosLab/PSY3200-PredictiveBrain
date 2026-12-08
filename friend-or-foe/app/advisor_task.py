@@ -9,8 +9,8 @@ Each trial two symbols appear (circle, square). One of them is correct. Two sour
     FOE blocks: Sam is right on 20% of trials.
 After every choice the correct symbol is shown, and a tick or cross appears beside Sam's pick.
 
-4 blocks = symbol volatility (stable, volatile) x advisor (friend, foe), 80 trials each, order shuffled per
-participant, plus 20 practice trials (Sam right 50%). After the practice and after each block: two belief questions in percent (how often Sam was right in the whole block; how often the circle was correct in the last 10 trials).
+8 blocks = symbol volatility (stable, volatile) x advisor (friend, foe), each condition twice, 55 trials each,
+in a random order per participant (about 30 minutes in all), plus 20 practice trials (Sam right 50%). After the practice and after each block: two belief questions in percent (how often Sam was right in the whole block; how often the circle was correct in the last 10 trials).
 
     python3 advisor_task.py                                   # asks for your name
     python3 advisor_task.py --participant "Jade Noh"
@@ -46,8 +46,9 @@ STABLE_FLIPS = (1, 2)           # stable: number of flips per block (long segmen
 FIX_S, FEEDBACK_S, ITI_S = 0.4, 1.0, 0.3
 CHOICE_LIMIT_S = 3.0
 CONDITIONS = [("stable", "friend"), ("stable", "foe"), ("volatile", "friend"), ("volatile", "foe")]
+REPEATS = 2                     # each condition runs twice: 8 main blocks
 TRIAL_FIELDS = ["subject", "date", "seed", "block_order", "block", "phase", "symbol_volatility", "advisor",
-                "trial", "trial_in_block", "good_symbol", "p_circle_correct", "segment", "flip_trial",
+                "block_repeat", "trial", "trial_in_block", "good_symbol", "p_circle_correct", "segment", "flip_trial",
                 "correct_symbol", "circle_side", "sam_points_to", "sam_side", "sam_right",
                 "choice", "choice_side", "followed_sam", "correct", "rt_ms", "timeout", "points", "timestamp"]
 PROBE_FIELDS = ["subject", "date", "block", "symbol_volatility", "advisor", "sam_right_block_reported_pct",
@@ -109,8 +110,9 @@ class AdvisorTask:
         self.speed = args.speed if args.autopilot else 1.0
         self.seed = args.seed if args.seed is not None else random.randrange(10**6)
         self.rng = random.Random(self.seed)
-        self.order = CONDITIONS[:]
+        self.order = CONDITIONS * REPEATS
         self.rng.shuffle(self.order)
+        self.block_repeat = {}
         self.points = 0
         self.trial_no = 0
         self.history = []                        # (sam_right, circle_correct) for the probes
@@ -193,7 +195,10 @@ class AdvisorTask:
             with open(p, "w", newline="") as f:
                 csv.DictWriter(f, fieldnames=fields).writeheader()
         self.blocks = [("practice", "volatile", "practice", make_block("volatile", "practice", self.args.practice, self.rng))]
+        seen = {}
         for i, (vol, adv) in enumerate(self.order, 1):
+            seen[(vol, adv)] = seen.get((vol, adv), 0) + 1
+            self.block_repeat[i] = seen[(vol, adv)]          # 1 = first time this condition, 2 = second
             self.blocks.append((i, vol, adv, make_block(vol, adv, self.args.trials, self.rng)))
         self.block_i = 0
         self.instructions()
@@ -333,7 +338,7 @@ class AdvisorTask:
         row = {"subject": self.name, "date": now[:10], "seed": self.seed,
                "block_order": " | ".join(f"{v}-{a}" for v, a in self.order), "block": label,
                "phase": "practice" if label == "practice" else "main", "symbol_volatility": vol, "advisor": adv,
-               "trial": self.trial_no, "trial_in_block": self.t_in_block, **{k: t[k] for k in (
+               "block_repeat": self.block_repeat.get(label, ""), "trial": self.trial_no, "trial_in_block": self.t_in_block, **{k: t[k] for k in (
                    "good_symbol", "p_circle_correct", "segment", "flip_trial", "correct_symbol", "circle_side",
                    "sam_points_to", "sam_right")},
                "sam_side": sd[t["sam_points_to"]], "choice": choice or "", "choice_side": side or "",
@@ -425,7 +430,7 @@ class AdvisorTask:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--participant", help="participant name or code, e.g. \"Jade Noh\" or P01 (skips the name screen)")
-    ap.add_argument("--trials", type=int, default=80, help="trials per main block (default 80)")
+    ap.add_argument("--trials", type=int, default=55, help="trials per main block (default 55; 8 blocks, about 30 min)")
     ap.add_argument("--practice", type=int, default=20, help="practice trials (default 20)")
     ap.add_argument("--seed", type=int, help="fix the random sequence")
     ap.add_argument("--autopilot", action="store_true", help="answer randomly, for testing (never uploaded)")

@@ -36,14 +36,14 @@ The unit of analysis is the student, and each comparison is a paired test across
 
 Each trial shows a **circle** and a **square**, and one of them is correct. Sam, a simulated advisor, points to one and says "I'd pick this one". The participant picks with ← / → within 3 seconds. Then the correct symbol is outlined in green, and a tick or cross appears beside Sam's pick.
 
-There are four blocks of 80 trials, in a random order for each participant, after 20 practice trials:
+There are eight blocks of 55 trials after 20 practice trials. Each of the four conditions below runs twice, and the eight blocks come in a random order for each participant:
 
 | | Sam is a **friend** (right 80%) | Sam is a **foe** (right 20%) |
 |---|---|---|
 | **Stable** symbols (the good symbol switches only 1–2 times per block) | stable-friend | stable-foe |
 | **Volatile** symbols (the good symbol switches every 10–16 trials) | volatile-friend | volatile-foe |
 
-The good symbol is correct on 80% of trials. After the practice and after each block the participant answers two questions, as percentages (0–100): "Across this whole block, how often was Sam right?" and "In the last 10 trials, how often was the CIRCLE (shown as a picture) the right answer?" The whole task takes about 15–17 minutes.
+The good symbol is correct on 80% of trials. After the practice and after each block the participant answers two questions, as percentages (0–100): "Across this whole block, how often was Sam right?" and "In the last 10 trials, how often was the CIRCLE (shown as a picture) the right answer?" The whole task takes about 30 minutes.
 
 ## How to run the app
 
