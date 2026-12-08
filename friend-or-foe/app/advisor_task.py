@@ -19,7 +19,9 @@ participant, plus 20 practice trials (Sam right 50%). After the practice and aft
 
 Keys: <- / -> choose the left / right symbol, SPACE continue, ESC quit (asks first).
 Every trial is written to friend-or-foe/data/AdvisorTask_<Code>_<date>_<time>.csv the moment it ends;
-belief answers go to the matching ..._probes.csv.
+belief answers go to the matching ..._probes.csv. Every row has a `subject` and a `date` column.
+At the end of every session (and on quit) the files are uploaded automatically to friend-or-foe/data/ on the
+GitHub branch final-friend-or-foe (see github_upload.py).
 """
 import argparse
 import csv
@@ -31,6 +33,8 @@ from datetime import datetime
 from pathlib import Path
 from tkinter import messagebox
 
+import github_upload
+
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT.parent / "data"   # friend-or-foe/data/
 W, H = 960, 640
@@ -41,11 +45,11 @@ STABLE_FLIPS = (1, 2)           # stable: number of flips per block (long segmen
 FIX_S, FEEDBACK_S, ITI_S = 0.4, 1.0, 0.3
 CHOICE_LIMIT_S = 3.0
 CONDITIONS = [("stable", "friend"), ("stable", "foe"), ("volatile", "friend"), ("volatile", "foe")]
-TRIAL_FIELDS = ["participant", "seed", "block_order", "block", "phase", "symbol_volatility", "advisor",
+TRIAL_FIELDS = ["subject", "date", "seed", "block_order", "block", "phase", "symbol_volatility", "advisor",
                 "trial", "trial_in_block", "good_symbol", "p_circle_correct", "segment", "flip_trial",
                 "correct_symbol", "circle_side", "sam_points_to", "sam_side", "sam_right",
                 "choice", "choice_side", "followed_sam", "correct", "rt_ms", "timeout", "points", "timestamp"]
-PROBE_FIELDS = ["participant", "block", "symbol_volatility", "advisor", "sam_right_block_reported_pct",
+PROBE_FIELDS = ["subject", "date", "block", "symbol_volatility", "advisor", "sam_right_block_reported_pct",
                 "circle_correct_last10_reported_pct", "sam_right_block_actual_pct", "circle_correct_last10_actual_pct",
                 "n_trials", "n_last10", "timestamp"]
 INK, MUTE, BG = "#16181c", "#6b7078", "#ffffff"
@@ -137,8 +141,25 @@ class AdvisorTask:
         return self.cv.create_text(x, y, text=s, font=("Helvetica", size, weight), fill=fill, **kw)
 
     def request_quit(self):
-        if self.args.autopilot or messagebox.askyesno("Quit?", "Quit the task? Your data so far is saved."):
+        if self.args.autopilot or messagebox.askyesno("Quit?", "Quit the task? Your data so far is saved and will be uploaded."):
+            if hasattr(self, "path"):
+                self.upload_data()
             self.root.destroy()
+
+    def upload_data(self):
+        """Upload this and any earlier unsent session files to GitHub (no manual steps). Returns a status line."""
+        a = self.args
+        if a.no_upload or (a.autopilot and not a.force_upload):
+            return "Upload skipped (test run)."
+        try:
+            done, failed = github_upload.upload_pending(DATA_DIR, subdir=a.upload_subdir,
+                                                        include_autopilot=a.force_upload, dry_run=a.dry_run_upload)
+        except Exception as e:                       # never let an upload problem break the task
+            return f"Not uploaded: {e}. The data stay in the data folder and upload at the next session."
+        if failed:
+            return f"Not uploaded: {failed[0][1]} The data stay in the data folder and upload at the next session."
+        print("Uploaded:", *done, sep="\n  ")
+        return "Uploaded to GitHub." if done else "Nothing new to upload."
 
     # ---------- start ----------
     def ask_name(self):
@@ -301,7 +322,8 @@ class AdvisorTask:
         self.t_in_block += 1
         label, vol, adv, _ = self.blocks[self.block_i]
         self.history.append((t["sam_right"], int(t["correct_symbol"] == "circle")))
-        row = {"participant": self.name, "seed": self.seed,
+        now = datetime.now().isoformat(timespec="seconds")
+        row = {"subject": self.name, "date": now[:10], "seed": self.seed,
                "block_order": " | ".join(f"{v}-{a}" for v, a in self.order), "block": label,
                "phase": "practice" if label == "practice" else "main", "symbol_volatility": vol, "advisor": adv,
                "trial": self.trial_no, "trial_in_block": self.t_in_block, **{k: t[k] for k in (
@@ -310,7 +332,7 @@ class AdvisorTask:
                "sam_side": sd[t["sam_points_to"]], "choice": choice or "", "choice_side": side or "",
                "followed_sam": "" if choice is None else int(choice == t["sam_points_to"]),
                "correct": correct, "rt_ms": "" if side is None else round(rt, 1), "timeout": int(side is None),
-               "points": self.points, "timestamp": datetime.now().isoformat(timespec="seconds")}
+               "points": self.points, "timestamp": now}
         with open(self.path, "a", newline="") as f:
             csv.DictWriter(f, fieldnames=TRIAL_FIELDS).writerow(row)
         # feedback: correct symbol outlined green, a wrong pick outlined red, tick/cross beside Sam's pick
@@ -352,7 +374,7 @@ class AdvisorTask:
         def save():
             with open(self.probe_path, "a", newline="") as f:
                 csv.DictWriter(f, fieldnames=PROBE_FIELDS).writerow({
-                    "participant": self.name, "block": label, "symbol_volatility": vol, "advisor": adv,
+                    "subject": self.name, "date": datetime.now().strftime("%Y-%m-%d"), "block": label, "symbol_volatility": vol, "advisor": adv,
                     "sam_right_block_reported_pct": scales[0].get(), "circle_correct_last10_reported_pct": scales[1].get(),
                     "sam_right_block_actual_pct": round(actual[0], 1), "circle_correct_last10_actual_pct": round(actual[1], 1),
                     "n_trials": len(self.history), "n_last10": len(last),
@@ -380,7 +402,11 @@ class AdvisorTask:
         self.text(W / 2, 300, f"You scored {self.points} points.", 20)
         self.text(W / 2, 350, f"Your data ({n} trials) is saved in:", 15, fill=MUTE)
         self.text(W / 2, 380, f"friend-or-foe/data/{self.path.name}", 14, fill=MUTE)
-        self.text(W / 2, 460, "You can close this window.", 16)
+        status = self.text(W / 2, 430, "Uploading your data to GitHub...", 16, fill=MUTE)
+        self.root.update()
+        msg = self.upload_data()
+        self.cv.itemconfig(status, text=msg, fill=GREEN if msg.startswith(("Uploaded", "Nothing", "Upload skipped")) else RED)
+        self.text(W / 2, 490, "You can close this window.", 16)
         print(f"Saved {self.path}\nSaved {self.probe_path}")
         if self.args.autopilot:
             self.after(0.5, self.root.destroy)
@@ -395,7 +421,11 @@ def main():
     ap.add_argument("--trials", type=int, default=80, help="trials per main block (default 80)")
     ap.add_argument("--practice", type=int, default=20, help="practice trials (default 20)")
     ap.add_argument("--seed", type=int, help="fix the random sequence")
-    ap.add_argument("--autopilot", action="store_true", help="answer randomly, for testing")
+    ap.add_argument("--autopilot", action="store_true", help="answer randomly, for testing (never uploaded)")
+    ap.add_argument("--no-upload", action="store_true", help="do not upload to GitHub (for testing)")
+    ap.add_argument("--force-upload", action="store_true", help="upload even an autopilot run (testing only)")
+    ap.add_argument("--dry-run-upload", action="store_true", help="show what would be uploaded, send nothing")
+    ap.add_argument("--upload-subdir", default="", help="upload into friend-or-foe/data/<subdir>/ (testing only)")
     ap.add_argument("--speed", type=float, default=1.0, help="autopilot only: run this many times faster")
     AdvisorTask(ap.parse_args()).run()
 
