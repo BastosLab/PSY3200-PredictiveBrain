@@ -20,14 +20,31 @@ Full plain-language write-up: [Experiment_Summary.docx](Experiment_Summary.docx)
 - Ratings 1 to 4 (definitely no to definitely yes); 3 and 4 count as yes. Reaction time is recorded.
 - The message percentage comes in four levels (about 15%, 40%, 65%, 90%). Every no-object image has one fixed percentage that all participants see. After the message, that percentage is shown as a note under the image on the message-image trials in the "after" phase.
 
-## Hypotheses (written before data collection)
+## Hypotheses
 
-- **H1.** The message raises yes answers on the message image more than on control images.
-- **H2.** The rise is specific to the object named in the message (needs `?probe=2` in the address).
-- **H3.** The signal-detection criterion drops more for message images than for control images.
-- **H4.** A bigger percentage gives a bigger rise (dose-response).
+Unit of analysis: the participant (`participant_id`), one number per person per condition. Four tests, so alpha = .05 / 4 = .0125. All tests are two-sided. Each hypothesis predicts a direction, and a result only supports it if the effect is in the predicted direction and p < .0125. Rows from participant codes starting with TEST, AUTO_ or SIM, and from participants who chose to remove their data, are left out. Files in data/test/ and data/practice/ are not used.
 
-Four tests, so Bonferroni alpha = .05 / 4 = .0125. The unit of analysis is the participant.
+Yes = 1 when `response` is 3 or 4, otherwise 0. Percent yes is computed separately for the pre phase and the post phase (`trial_type` = pre or post), pooled over all trials in the phase (the same as averaging the 8 blocks, because every block has the same number of trials). Change = post minus pre, in percentage points.
+
+H1. The message raises yes answers on the message image more than on control images.
+- Measure: change in percent yes for `condition` = message and for `condition` = control.
+- Test: paired t-test of message change versus control change across participants (Wilcoxon signed-rank as a backup).
+- Supports: message change larger than control change, p < .0125. Contradicts: no difference, or controls rise as much.
+
+H2. The rise is specific to the object named in the message.
+- Measure: change in percent yes on message-image trials, split by `probe` = claimed versus unclaimed. This needs the link with ?probe=2.
+- Test: paired t-test of claimed versus unclaimed change.
+- Supports: claimed rise larger, p < .0125. Contradicts: both rise equally (a general habit of saying yes).
+
+H3. The signal-detection criterion drops more for message images than for control images.
+- Measure: hit rate from `condition` = signal. False-alarm rate from message trials and control trials separately. Correction: add 0.5 to each count and 1 to each total. Criterion c = -(z(hit) + z(false alarm)) / 2. Shift = post minus pre.
+- Test: paired t-test of the message shift versus the control shift.
+- Supports: criterion drops more for message, p < .0125. Contradicts: no difference.
+
+H4. A bigger percentage gives a bigger rise (dose-response).
+- Measure: for each participant, the slope of the message-image change in percent yes against `claimed_percent` across the 8 rounds (change per 10 points).
+- Test: one-sample t-test of the slopes against 0 (the primary test). The comparison with control-image slopes is reported as a secondary check and is not counted in the alpha correction.
+- Supports: slope above 0, p < .0125. Contradicts: a flat slope (the same rise at 15% and 90%).
 
 ## Files
 

@@ -1,7 +1,20 @@
-# seeing-what-others-see: app
+# How to run the experiment
 
-Put everything needed to run the app here, and say how to run it, e.g.
+Seeing Shapes in Noise is a web page. There is nothing to install.
 
-```
-python3 my_app.py
-```
+Live version: https://barockct.github.io/shapes-in-noise/?probe=2
+Open it in Chrome, Edge or Safari on a laptop. Sit about an arm's length from the screen and do not zoom the page. A full session is 8 rounds and takes about 10 to 12 minutes.
+
+Run it on your own computer: open index.html in Chrome (double-click it). In this copy no online collector is set, so at the end the page shows two download links (trials and questions CSV files).
+
+Options added to the end of the address:
+- ?probe=2 adds trials where the message image is asked about an object the message never named (needed for H2).
+- ?blocks=1 runs a single round, for testing.
+- ?auto=1&blocks=1 lets the computer answer for you, for testing only.
+- Combine with &, for example ?probe=2&blocks=1.
+
+Participant codes starting with TEST or AUTO_ are ignored by the analysis.
+
+Files: index.html (the experiment), stimuli/ (the black and white images and manifest.js), make_stimuli_web.py (builds the images from photos; the original photos are not included), collector.gs (Google Apps Script that receives finished sessions), analyze.py (runs the planned tests), sim_data.py (makes simulated data to test the analysis), requirements.txt.
+
+Test the analysis: py -3.12 -m pip install -r requirements.txt, then py -3.12 sim_data.py sim_data --n 24, then py -3.12 analyze.py sim_data --out analysis --include-test.
