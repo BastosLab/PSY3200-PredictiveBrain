@@ -15,5 +15,4 @@ were fitted to the embedded templates, so results look the same but are not byte
 
 ## Still missing (team to add)
 
-- The sources/licences of all originals. Several carry stock-site watermarks, so check licences before keeping them in a public repository.
 - The script that cut the 1.5 s speech clips, and the original sentence recordings (class stimuli, `sentNN.wav`) they came from.
