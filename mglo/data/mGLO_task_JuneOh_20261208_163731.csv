@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+JuneOh,1,6,Meow only,1,True,24,Y Y Y,True,same,918,True,False,2026-12-08 16:38:00
+JuneOh,1,6,Meow only,2,True,24,Y Y Y,True,same,1042,True,False,2026-12-08 16:38:04
+JuneOh,1,6,Meow only,3,True,24,Y Y Y,True,same,1615,True,False,2026-12-08 16:38:09
+JuneOh,1,6,Meow only,4,True,24,Y Y Y,True,same,881,True,False,2026-12-08 16:38:13
+JuneOh,1,6,Meow only,5,True,24,Y Y Y,True,same,735,True,False,2026-12-08 16:38:16
+JuneOh,1,6,Meow only,6,True,24,Y Y Y,True,same,1070,True,False,2026-12-08 16:38:21
+JuneOh,1,6,Meow only,7,True,24,Y Y Y,True,same,406,True,False,2026-12-08 16:38:24
+JuneOh,1,6,Meow only,8,True,24,Y Y Y,True,same,349,True,False,2026-12-08 16:38:27
+JuneOh,1,6,Meow only,9,True,24,Y Y Y,True,same,447,True,False,2026-12-08 16:38:31
+JuneOh,1,6,Meow only,10,True,24,Y Y Y,True,same,328,True,False,2026-12-08 16:38:34
+JuneOh,1,6,Meow only,11,True,24,Y Y Y,True,same,448,True,False,2026-12-08 16:38:38
+JuneOh,1,6,Meow only,12,True,24,Y Y Y,True,same,362,True,False,2026-12-08 16:38:41
+JuneOh,1,6,Meow only,13,True,24,Y Y Y,True,same,472,True,False,2026-12-08 16:38:45
+JuneOh,1,6,Meow only,14,True,24,Y Y Y,True,same,665,True,False,2026-12-08 16:38:49
+JuneOh,1,6,Meow only,15,True,24,Y Y Y,True,same,710,True,False,2026-12-08 16:38:52
+JuneOh,1,6,Meow only,16,True,24,Y Y Y,True,same,785,True,False,2026-12-08 16:38:56
+JuneOh,1,6,Meow only,17,True,24,Y Y Y,True,same,660,True,False,2026-12-08 16:39:00
+JuneOh,1,6,Meow only,18,True,24,Y Y Y,True,same,676,True,False,2026-12-08 16:39:04
+JuneOh,1,6,Meow only,19,True,24,Y Y Y,True,same,683,True,False,2026-12-08 16:39:07
+JuneOh,1,6,Meow only,20,True,24,Y Y Y,True,same,909,True,False,2026-12-08 16:39:11
+JuneOh,1,6,Meow only,21,False,26,Y Y O,False,same,449,False,False,2026-12-08 16:39:15
+JuneOh,1,6,Meow only,22,False,24,Y Y Y,True,same,1141,True,False,2026-12-08 16:39:19
+JuneOh,1,6,Meow only,23,False,24,Y Y Y,True,same,1522,True,False,2026-12-08 16:39:24
+JuneOh,1,6,Meow only,24,False,24,Y Y Y,True,same,1281,True,False,2026-12-08 16:39:28
+JuneOh,1,6,Meow only,25,False,24,Y Y Y,True,same,1151,True,False,2026-12-08 16:39:32
+JuneOh,1,6,Meow only,26,False,26,Y Y O,False,same,4028,False,False,2026-12-08 16:39:39
+JuneOh,1,6,Meow only,27,False,25,Y Y X,False,different,1118,True,False,2026-12-08 16:39:43
+JuneOh,1,6,Meow only,28,False,26,Y Y O,False,different,1356,True,False,2026-12-08 16:39:48
+JuneOh,1,6,Meow only,29,False,26,Y Y O,False,different,869,True,False,2026-12-08 16:39:52
+JuneOh,1,6,Meow only,30,False,24,Y Y Y,True,same,1301,True,False,2026-12-08 16:39:56
+JuneOh,1,6,Meow only,31,False,24,Y Y Y,True,same,37242,True,False,2026-12-08 16:40:36
+JuneOh,1,6,Meow only,32,False,24,Y Y Y,True,same,669,True,False,2026-12-08 16:40:40
+JuneOh,1,6,Meow only,33,False,25,Y Y X,False,different,860,True,False,2026-12-08 16:40:44
+JuneOh,1,6,Meow only,34,False,24,Y Y Y,True,same,19692,True,False,2026-12-08 16:41:07
+JuneOh,1,6,Meow only,35,False,24,Y Y Y,True,same,2559,True,False,2026-12-08 16:41:12
+JuneOh,1,6,Meow only,36,False,25,Y Y X,False,different,648,True,False,2026-12-08 16:41:16
+JuneOh,1,6,Meow only,37,False,24,Y Y Y,True,same,1768,True,False,2026-12-08 16:41:21
+JuneOh,1,6,Meow only,38,False,24,Y Y Y,True,same,728,True,False,2026-12-08 16:41:25
+JuneOh,1,6,Meow only,39,False,25,Y Y X,False,different,465,True,False,2026-12-08 16:41:28
+JuneOh,1,6,Meow only,40,False,24,Y Y Y,True,same,570,True,False,2026-12-08 16:41:32
+JuneOh,1,6,Meow only,41,False,25,Y Y X,False,different,381,True,False,2026-12-08 16:41:35
+JuneOh,1,6,Meow only,42,False,24,Y Y Y,True,same,722,True,False,2026-12-08 16:41:39
+JuneOh,1,6,Meow only,43,False,24,Y Y Y,True,same,886,True,False,2026-12-08 16:41:43
+JuneOh,1,6,Meow only,44,False,26,Y Y O,False,different,697,True,False,2026-12-08 16:41:47
+JuneOh,1,6,Meow only,45,False,24,Y Y Y,True,same,1862,True,False,2026-12-08 16:41:52
+JuneOh,1,6,Meow only,46,False,24,Y Y Y,True,same,748,True,False,2026-12-08 16:41:56
+JuneOh,1,6,Meow only,47,False,25,Y Y X,False,different,399,True,False,2026-12-08 16:41:59
+JuneOh,1,6,Meow only,48,False,26,Y Y O,False,different,811,True,False,2026-12-08 16:42:03
+JuneOh,1,6,Meow only,49,False,24,Y Y Y,True,same,884,True,False,2026-12-08 16:42:07
+JuneOh,1,6,Meow only,50,False,24,Y Y Y,True,same,1246,True,False,2026-12-08 16:42:11
+JuneOh,1,6,Meow only,51,False,25,Y Y X,False,different,417,True,False,2026-12-08 16:42:15
+JuneOh,1,6,Meow only,52,False,26,Y Y O,False,different,930,True,False,2026-12-08 16:42:19
+JuneOh,1,6,Meow only,53,False,25,Y Y X,False,different,665,True,False,2026-12-08 16:42:23
+JuneOh,1,6,Meow only,54,False,24,Y Y Y,True,same,931,True,False,2026-12-08 16:42:27
+JuneOh,1,6,Meow only,55,False,25,Y Y X,False,different,422,True,False,2026-12-08 16:42:30
+JuneOh,1,6,Meow only,56,False,24,Y Y Y,True,same,1289,True,False,2026-12-08 16:42:34
+JuneOh,1,6,Meow only,57,False,26,Y Y O,False,same,1131,False,False,2026-12-08 16:42:39
+JuneOh,1,6,Meow only,58,False,25,Y Y X,False,different,551,True,False,2026-12-08 16:42:42
+JuneOh,1,6,Meow only,59,False,24,Y Y Y,True,same,2651,True,False,2026-12-08 16:42:48
+JuneOh,1,6,Meow only,60,False,26,Y Y O,False,different,941,True,False,2026-12-08 16:42:52
+JuneOh,1,6,Meow only,61,False,24,Y Y Y,True,different,4398,False,False,2026-12-08 16:42:59
+JuneOh,1,6,Meow only,62,False,24,Y Y Y,True,same,1153,True,False,2026-12-08 16:43:04
+JuneOh,1,6,Meow only,63,False,26,Y Y O,False,different,602,True,False,2026-12-08 16:43:07
+JuneOh,1,6,Meow only,64,False,24,Y Y Y,True,same,1770,True,False,2026-12-08 16:43:12
+JuneOh,1,6,Meow only,65,False,24,Y Y Y,True,same,913,True,False,2026-12-08 16:43:16
+JuneOh,1,6,Meow only,66,False,24,Y Y Y,True,same,761,True,False,2026-12-08 16:43:20
+JuneOh,2,4,Cat picture only,1,True,18,B B B,True,same,1634,True,False,2026-12-08 16:43:54
+JuneOh,2,4,Cat picture only,2,True,18,B B B,True,same,3615,True,False,2026-12-08 16:44:01
+JuneOh,2,4,Cat picture only,3,True,18,B B B,True,same,1640,True,False,2026-12-08 16:44:06
+JuneOh,2,4,Cat picture only,4,True,18,B B B,True,same,2625,True,False,2026-12-08 16:44:11
+JuneOh,2,4,Cat picture only,5,True,18,B B B,True,same,2032,True,False,2026-12-08 16:44:16
+JuneOh,2,4,Cat picture only,6,True,18,B B B,True,same,1399,True,False,2026-12-08 16:44:21
+JuneOh,2,4,Cat picture only,7,True,18,B B B,True,same,2231,True,False,2026-12-08 16:44:26
+JuneOh,2,4,Cat picture only,8,True,18,B B B,True,same,1814,True,False,2026-12-08 16:44:31
+JuneOh,2,4,Cat picture only,9,True,18,B B B,True,different,2160,False,False,2026-12-08 16:44:36
+JuneOh,2,4,Cat picture only,10,True,18,B B B,True,same,2373,True,False,2026-12-08 16:44:42
+JuneOh,2,4,Cat picture only,11,True,18,B B B,True,same,1364,True,False,2026-12-08 16:44:46
+JuneOh,2,4,Cat picture only,12,True,18,B B B,True,same,1472,True,False,2026-12-08 16:44:51
+JuneOh,2,4,Cat picture only,13,True,18,B B B,True,same,1536,True,False,2026-12-08 16:44:55
+JuneOh,2,4,Cat picture only,14,True,18,B B B,True,same,1698,True,False,2026-12-08 16:45:00
+JuneOh,2,4,Cat picture only,15,True,18,B B B,True,same,1540,True,False,2026-12-08 16:45:05
+JuneOh,2,4,Cat picture only,16,True,18,B B B,True,same,1797,True,False,2026-12-08 16:45:09
+JuneOh,2,4,Cat picture only,17,True,18,B B B,True,same,1670,True,False,2026-12-08 16:45:14
+JuneOh,2,4,Cat picture only,18,True,18,B B B,True,same,1332,True,False,2026-12-08 16:45:19
+JuneOh,2,4,Cat picture only,19,True,18,B B B,True,same,1076,True,False,2026-12-08 16:45:23
+JuneOh,2,4,Cat picture only,20,True,18,B B B,True,same,1043,True,False,2026-12-08 16:45:27
+JuneOh,2,4,Cat picture only,21,False,18,B B B,True,same,515,True,False,2026-12-08 16:45:30
+JuneOh,2,4,Cat picture only,22,False,18,B B B,True,same,2200,True,False,2026-12-08 16:45:36
+JuneOh,2,4,Cat picture only,23,False,20,B B O,False,different,452,True,False,2026-12-08 16:45:39
+JuneOh,2,4,Cat picture only,24,False,18,B B B,True,same,1188,True,False,2026-12-08 16:45:43
+JuneOh,2,4,Cat picture only,25,False,20,B B O,False,different,1016,True,False,2026-12-08 16:45:48
+JuneOh,2,4,Cat picture only,26,False,18,B B B,True,same,1364,True,False,2026-12-08 16:45:52
+JuneOh,2,4,Cat picture only,27,False,20,B B O,False,different,870,True,False,2026-12-08 16:45:56
+JuneOh,2,4,Cat picture only,28,False,19,B B A,False,different,2173,True,False,2026-12-08 16:46:01
+JuneOh,2,4,Cat picture only,29,False,18,B B B,True,same,1106,True,False,2026-12-08 16:46:05
+JuneOh,2,4,Cat picture only,30,False,18,B B B,True,same,1123,True,False,2026-12-08 16:46:10
+JuneOh,2,4,Cat picture only,31,False,19,B B A,False,different,1665,True,False,2026-12-08 16:46:14
+JuneOh,2,4,Cat picture only,32,False,19,B B A,False,different,1060,True,False,2026-12-08 16:46:18
+JuneOh,2,4,Cat picture only,33,False,19,B B A,False,different,875,True,False,2026-12-08 16:46:22
+JuneOh,2,4,Cat picture only,34,False,18,B B B,True,same,2256,True,False,2026-12-08 16:46:28
+JuneOh,2,4,Cat picture only,35,False,18,B B B,True,same,1050,True,False,2026-12-08 16:46:32
+JuneOh,2,4,Cat picture only,36,False,19,B B A,False,different,972,True,False,2026-12-08 16:46:36
+JuneOh,2,4,Cat picture only,37,False,20,B B O,False,different,1126,True,False,2026-12-08 16:46:40
+JuneOh,2,4,Cat picture only,38,False,20,B B O,False,same,685,False,False,2026-12-08 16:46:44
+JuneOh,2,4,Cat picture only,39,False,18,B B B,True,same,1180,True,False,2026-12-08 16:46:48
+JuneOh,2,4,Cat picture only,40,False,19,B B A,False,different,1170,True,False,2026-12-08 16:46:52
+JuneOh,2,4,Cat picture only,41,False,20,B B O,False,same,1023,False,False,2026-12-08 16:46:56
+JuneOh,2,4,Cat picture only,42,False,18,B B B,True,same,1435,True,False,2026-12-08 16:47:01
+JuneOh,2,4,Cat picture only,43,False,18,B B B,True,same,1526,True,False,2026-12-08 16:47:05
+JuneOh,2,4,Cat picture only,44,False,20,B B O,False,different,1132,True,False,2026-12-08 16:47:10
+JuneOh,2,4,Cat picture only,45,False,18,B B B,True,same,2118,True,False,2026-12-08 16:47:15
+JuneOh,2,4,Cat picture only,46,False,18,B B B,True,same,979,True,False,2026-12-08 16:47:19
+JuneOh,2,4,Cat picture only,47,False,19,B B A,False,different,686,True,False,2026-12-08 16:47:23
+JuneOh,2,4,Cat picture only,48,False,19,B B A,False,different,954,True,False,2026-12-08 16:47:27
+JuneOh,2,4,Cat picture only,49,False,18,B B B,True,same,934,True,False,2026-12-08 16:47:31
+JuneOh,2,4,Cat picture only,50,False,18,B B B,True,same,2586,True,False,2026-12-08 16:47:36
+JuneOh,2,4,Cat picture only,51,False,18,B B B,True,same,1233,True,False,2026-12-08 16:47:41
+JuneOh,2,4,Cat picture only,52,False,18,B B B,True,same,1492,True,False,2026-12-08 16:47:45
+JuneOh,2,4,Cat picture only,53,False,18,B B B,True,same,1685,True,False,2026-12-08 16:47:50
+JuneOh,2,4,Cat picture only,54,False,20,B B O,False,different,1267,True,False,2026-12-08 16:47:54
+JuneOh,2,4,Cat picture only,55,False,18,B B B,True,same,1017,True,False,2026-12-08 16:47:58
+JuneOh,2,4,Cat picture only,56,False,18,B B B,True,same,1325,True,False,2026-12-08 16:48:03
+JuneOh,2,4,Cat picture only,57,False,18,B B B,True,same,1299,True,False,2026-12-08 16:48:07
+JuneOh,2,4,Cat picture only,58,False,19,B B A,False,different,653,True,False,2026-12-08 16:48:11
+JuneOh,2,4,Cat picture only,59,False,20,B B O,False,different,907,True,False,2026-12-08 16:48:15
+JuneOh,2,4,Cat picture only,60,False,20,B B O,False,different,1198,True,False,2026-12-08 16:48:19
+JuneOh,2,4,Cat picture only,61,False,18,B B B,True,same,1016,True,False,2026-12-08 16:48:23
+JuneOh,2,4,Cat picture only,62,False,19,B B A,False,different,1098,True,False,2026-12-08 16:48:27
+JuneOh,2,4,Cat picture only,63,False,18,B B B,True,same,1600,True,False,2026-12-08 16:48:32
+JuneOh,2,4,Cat picture only,64,False,18,B B B,True,same,1200,True,False,2026-12-08 16:48:36
+JuneOh,2,4,Cat picture only,65,False,18,B B B,True,different,2393,False,False,2026-12-08 16:48:42
+JuneOh,2,4,Cat picture only,66,False,18,B B B,True,same,999,True,False,2026-12-08 16:48:46
+JuneOh,3,2,Cat + meow,1,True,5,BY BY BY,True,same,1255,True,False,2026-12-08 16:49:19
+JuneOh,3,2,Cat + meow,2,True,5,BY BY BY,True,same,672,True,False,2026-12-08 16:49:22
+JuneOh,3,2,Cat + meow,3,True,5,BY BY BY,True,same,1252,True,False,2026-12-08 16:49:27
+JuneOh,3,2,Cat + meow,4,True,5,BY BY BY,True,same,688,True,False,2026-12-08 16:49:30
+JuneOh,3,2,Cat + meow,5,True,5,BY BY BY,True,same,998,True,False,2026-12-08 16:49:34
+JuneOh,3,2,Cat + meow,6,True,5,BY BY BY,True,same,770,True,False,2026-12-08 16:49:38
+JuneOh,3,2,Cat + meow,7,True,5,BY BY BY,True,same,1050,True,False,2026-12-08 16:49:42
+JuneOh,3,2,Cat + meow,8,True,5,BY BY BY,True,same,999,True,False,2026-12-08 16:49:46
+JuneOh,3,2,Cat + meow,9,True,5,BY BY BY,True,same,770,True,False,2026-12-08 16:49:50
+JuneOh,3,2,Cat + meow,10,True,5,BY BY BY,True,same,916,True,False,2026-12-08 16:49:54
+JuneOh,3,2,Cat + meow,11,True,5,BY BY BY,True,same,839,True,False,2026-12-08 16:49:58
+JuneOh,3,2,Cat + meow,12,True,5,BY BY BY,True,same,1005,True,False,2026-12-08 16:50:02
+JuneOh,3,2,Cat + meow,13,True,5,BY BY BY,True,same,1808,True,False,2026-12-08 16:50:07
+JuneOh,3,2,Cat + meow,14,True,5,BY BY BY,True,same,1493,True,False,2026-12-08 16:50:12
+JuneOh,3,2,Cat + meow,15,True,5,BY BY BY,True,same,633,True,False,2026-12-08 16:50:15
+JuneOh,3,2,Cat + meow,16,True,5,BY BY BY,True,same,1373,True,False,2026-12-08 16:50:20
+JuneOh,3,2,Cat + meow,17,True,5,BY BY BY,True,same,939,True,False,2026-12-08 16:50:24
+JuneOh,3,2,Cat + meow,18,True,5,BY BY BY,True,same,1393,True,False,2026-12-08 16:50:28
+JuneOh,3,2,Cat + meow,19,True,5,BY BY BY,True,same,1050,True,False,2026-12-08 16:50:32
+JuneOh,3,2,Cat + meow,20,True,5,BY BY BY,True,same,597,True,False,2026-12-08 16:50:36
+JuneOh,3,2,Cat + meow,21,False,5,BY BY BY,True,same,789,True,False,2026-12-08 16:50:40
+JuneOh,3,2,Cat + meow,22,False,8,BY BY AX,False,different,999,True,False,2026-12-08 16:50:44
+JuneOh,3,2,Cat + meow,23,False,5,BY BY BY,True,same,1013,True,False,2026-12-08 16:50:48
+JuneOh,3,2,Cat + meow,24,False,8,BY BY AX,False,different,581,True,False,2026-12-08 16:50:52
+JuneOh,3,2,Cat + meow,25,False,5,BY BY BY,True,same,1214,True,False,2026-12-08 16:50:56
+JuneOh,3,2,Cat + meow,26,False,7,BY BY AY,False,different,1718,True,False,2026-12-08 16:51:01
+JuneOh,3,2,Cat + meow,27,False,5,BY BY BY,True,same,1052,True,False,2026-12-08 16:51:05
+JuneOh,3,2,Cat + meow,28,False,5,BY BY BY,True,same,1197,True,False,2026-12-08 16:51:09
+JuneOh,3,2,Cat + meow,29,False,5,BY BY BY,True,same,1048,True,False,2026-12-08 16:51:13
+JuneOh,3,2,Cat + meow,30,False,5,BY BY BY,True,same,716,True,False,2026-12-08 16:51:17
+JuneOh,3,2,Cat + meow,31,False,5,BY BY BY,True,same,1052,True,False,2026-12-08 16:51:21
+JuneOh,3,2,Cat + meow,32,False,5,BY BY BY,True,same,1132,True,False,2026-12-08 16:51:25
+JuneOh,3,2,Cat + meow,33,False,5,BY BY BY,True,same,1306,True,False,2026-12-08 16:51:30
+JuneOh,3,2,Cat + meow,34,False,5,BY BY BY,True,same,1196,True,False,2026-12-08 16:51:34
+JuneOh,3,2,Cat + meow,35,False,5,BY BY BY,True,same,868,True,False,2026-12-08 16:51:38
+JuneOh,3,2,Cat + meow,36,False,5,BY BY BY,True,same,1170,True,False,2026-12-08 16:51:42
+JuneOh,3,2,Cat + meow,37,False,12,BY BY BO,False,different,1480,True,False,2026-12-08 16:51:47
+JuneOh,3,2,Cat + meow,38,False,5,BY BY BY,True,same,616,True,False,2026-12-08 16:51:50
+JuneOh,3,2,Cat + meow,39,False,5,BY BY BY,True,same,1147,True,False,2026-12-08 16:51:55
+JuneOh,3,2,Cat + meow,40,False,5,BY BY BY,True,same,920,True,False,2026-12-08 16:51:59
+JuneOh,3,2,Cat + meow,41,False,5,BY BY BY,True,same,1182,True,False,2026-12-08 16:52:03
+JuneOh,3,2,Cat + meow,42,False,5,BY BY BY,True,same,1037,True,False,2026-12-08 16:52:07
+JuneOh,3,2,Cat + meow,43,False,14,BY BY OO,False,different,673,True,False,2026-12-08 16:52:11
+JuneOh,3,2,Cat + meow,44,False,5,BY BY BY,True,same,5937,True,False,2026-12-08 16:52:20
+JuneOh,3,2,Cat + meow,45,False,7,BY BY AY,False,different,666,True,False,2026-12-08 16:52:23
+JuneOh,3,2,Cat + meow,46,False,5,BY BY BY,True,same,964,True,False,2026-12-08 16:52:27
+JuneOh,3,2,Cat + meow,47,False,5,BY BY BY,True,same,813,True,False,2026-12-08 16:52:31
+JuneOh,3,2,Cat + meow,48,False,6,BY BY BX,False,different,690,True,False,2026-12-08 16:52:35
+JuneOh,3,2,Cat + meow,49,False,5,BY BY BY,True,same,1731,True,False,2026-12-08 16:52:40
+JuneOh,3,2,Cat + meow,50,False,5,BY BY BY,True,same,732,True,False,2026-12-08 16:52:44
+JuneOh,3,2,Cat + meow,51,False,5,BY BY BY,True,same,555,True,False,2026-12-08 16:52:47
+JuneOh,3,2,Cat + meow,52,False,6,BY BY BX,False,same,2104,False,False,2026-12-08 16:52:53
+JuneOh,3,2,Cat + meow,53,False,5,BY BY BY,True,same,600,True,False,2026-12-08 16:52:56
+JuneOh,3,2,Cat + meow,54,False,14,BY BY OO,False,different,781,True,False,2026-12-08 16:53:00
+JuneOh,3,2,Cat + meow,55,False,5,BY BY BY,True,same,2434,True,False,2026-12-08 16:53:06
+JuneOh,3,2,Cat + meow,56,False,5,BY BY BY,True,same,2497,True,False,2026-12-08 16:53:11
+JuneOh,3,2,Cat + meow,57,False,5,BY BY BY,True,same,2272,True,False,2026-12-08 16:53:16
+JuneOh,3,2,Cat + meow,58,False,5,BY BY BY,True,same,1931,True,False,2026-12-08 16:53:21
+JuneOh,3,2,Cat + meow,59,False,5,BY BY BY,True,same,556,True,False,2026-12-08 16:53:25
+JuneOh,3,2,Cat + meow,60,False,5,BY BY BY,True,same,1019,True,False,2026-12-08 16:53:29
+JuneOh,3,2,Cat + meow,61,False,5,BY BY BY,True,same,1052,True,False,2026-12-08 16:53:33
+JuneOh,3,2,Cat + meow,62,False,5,BY BY BY,True,same,1415,True,False,2026-12-08 16:53:38
+JuneOh,3,2,Cat + meow,63,False,8,BY BY AX,False,different,759,True,False,2026-12-08 16:53:42
+JuneOh,3,2,Cat + meow,64,False,5,BY BY BY,True,same,1047,True,False,2026-12-08 16:53:46
+JuneOh,3,2,Cat + meow,65,False,12,BY BY BO,False,different,989,True,False,2026-12-08 16:53:50
+JuneOh,3,2,Cat + meow,66,False,5,BY BY BY,True,same,1252,True,False,2026-12-08 16:53:54
+JuneOh,3,2,Cat + meow,67,False,7,BY BY AY,False,different,963,True,False,2026-12-08 16:53:58
+JuneOh,3,2,Cat + meow,68,False,5,BY BY BY,True,same,684,True,False,2026-12-08 16:54:02
+JuneOh,3,2,Cat + meow,69,False,7,BY BY AY,False,different,1801,True,False,2026-12-08 16:54:07
+JuneOh,3,2,Cat + meow,70,False,5,BY BY BY,True,same,808,True,False,2026-12-08 16:54:11
+JuneOh,3,2,Cat + meow,71,False,13,BY BY OY,False,different,999,True,False,2026-12-08 16:54:15
+JuneOh,3,2,Cat + meow,72,False,13,BY BY OY,False,different,1295,True,False,2026-12-08 16:54:19
+JuneOh,3,2,Cat + meow,73,False,5,BY BY BY,True,same,1053,True,False,2026-12-08 16:54:23
+JuneOh,3,2,Cat + meow,74,False,6,BY BY BX,False,different,1082,True,False,2026-12-08 16:54:27
+JuneOh,3,2,Cat + meow,75,False,5,BY BY BY,True,same,1225,True,False,2026-12-08 16:54:32
+JuneOh,3,2,Cat + meow,76,False,5,BY BY BY,True,same,604,True,False,2026-12-08 16:54:35
+JuneOh,3,2,Cat + meow,77,False,5,BY BY BY,True,same,518,True,False,2026-12-08 16:54:39
+JuneOh,3,2,Cat + meow,78,False,5,BY BY BY,True,same,623,True,False,2026-12-08 16:54:42
+JuneOh,3,2,Cat + meow,79,False,5,BY BY BY,True,same,716,True,False,2026-12-08 16:54:46
+JuneOh,3,2,Cat + meow,80,False,14,BY BY OO,False,different,683,True,False,2026-12-08 16:54:50
+JuneOh,3,2,Cat + meow,81,False,5,BY BY BY,True,same,1330,True,False,2026-12-08 16:54:54
+JuneOh,3,2,Cat + meow,82,False,8,BY BY AX,False,different,510,True,False,2026-12-08 16:54:58
+JuneOh,3,2,Cat + meow,83,False,5,BY BY BY,True,same,613,True,False,2026-12-08 16:55:02
+JuneOh,3,2,Cat + meow,84,False,5,BY BY BY,True,same,591,True,False,2026-12-08 16:55:05
+JuneOh,3,2,Cat + meow,85,False,5,BY BY BY,True,same,672,True,False,2026-12-08 16:55:09
+JuneOh,3,2,Cat + meow,86,False,14,BY BY OO,False,different,493,True,False,2026-12-08 16:55:13
+JuneOh,3,2,Cat + meow,87,False,8,BY BY AX,False,different,705,True,False,2026-12-08 16:55:16
+JuneOh,3,2,Cat + meow,88,False,7,BY BY AY,False,different,1239,True,False,2026-12-08 16:55:21
+JuneOh,3,2,Cat + meow,89,False,5,BY BY BY,True,same,702,True,False,2026-12-08 16:55:24
+JuneOh,3,2,Cat + meow,90,False,7,BY BY AY,False,different,702,True,False,2026-12-08 16:55:28
+JuneOh,3,2,Cat + meow,91,False,5,BY BY BY,True,same,856,True,False,2026-12-08 16:55:32
+JuneOh,3,2,Cat + meow,92,False,5,BY BY BY,True,same,593,True,False,2026-12-08 16:55:36
+JuneOh,3,2,Cat + meow,93,False,5,BY BY BY,True,same,787,True,False,2026-12-08 16:55:40
+JuneOh,3,2,Cat + meow,94,False,7,BY BY AY,False,different,675,True,False,2026-12-08 16:55:43
+JuneOh,3,2,Cat + meow,95,False,12,BY BY BO,False,different,1064,True,False,2026-12-08 16:55:48
+JuneOh,3,2,Cat + meow,96,False,12,BY BY BO,False,different,837,True,False,2026-12-08 16:55:51
+JuneOh,3,2,Cat + meow,97,False,5,BY BY BY,True,same,1248,True,False,2026-12-08 16:55:56
+JuneOh,3,2,Cat + meow,98,False,13,BY BY OY,False,different,747,True,False,2026-12-08 16:56:00
+JuneOh,3,2,Cat + meow,99,False,5,BY BY BY,True,same,1046,True,False,2026-12-08 16:56:04
+JuneOh,3,2,Cat + meow,100,False,8,BY BY AX,False,different,573,True,False,2026-12-08 16:56:07
+JuneOh,3,2,Cat + meow,101,False,8,BY BY AX,False,different,519,True,False,2026-12-08 16:56:11
+JuneOh,3,2,Cat + meow,102,False,5,BY BY BY,True,same,755,True,False,2026-12-08 16:56:15
+JuneOh,3,2,Cat + meow,103,False,5,BY BY BY,True,same,674,True,False,2026-12-08 16:56:18
+JuneOh,3,2,Cat + meow,104,False,6,BY BY BX,False,different,490,True,False,2026-12-08 16:56:22
+JuneOh,3,2,Cat + meow,105,False,13,BY BY OY,False,same,2075,False,False,2026-12-08 16:56:27
+JuneOh,3,2,Cat + meow,106,False,5,BY BY BY,True,same,1347,True,False,2026-12-08 16:56:32
+JuneOh,3,2,Cat + meow,107,False,5,BY BY BY,True,same,933,True,False,2026-12-08 16:56:36
+JuneOh,3,2,Cat + meow,108,False,12,BY BY BO,False,different,885,True,False,2026-12-08 16:56:40
+JuneOh,3,2,Cat + meow,109,False,5,BY BY BY,True,same,540,True,False,2026-12-08 16:56:43
+JuneOh,3,2,Cat + meow,110,False,5,BY BY BY,True,same,8759,True,False,2026-12-08 16:56:55
+JuneOh,3,2,Cat + meow,111,False,8,BY BY AX,False,different,3139,True,False,2026-12-08 16:57:01
+JuneOh,3,2,Cat + meow,112,False,5,BY BY BY,True,same,1854,True,False,2026-12-08 16:57:06
+JuneOh,3,2,Cat + meow,113,False,5,BY BY BY,True,same,1062,True,False,2026-12-08 16:57:10
+JuneOh,3,2,Cat + meow,114,False,6,BY BY BX,False,different,1248,True,False,2026-12-08 16:57:15
+JuneOh,3,2,Cat + meow,115,False,5,BY BY BY,True,same,469,True,False,2026-12-08 16:57:18
+JuneOh,3,2,Cat + meow,116,False,5,BY BY BY,True,same,940,True,False,2026-12-08 16:57:22
+JuneOh,3,2,Cat + meow,117,False,13,BY BY OY,False,different,747,True,False,2026-12-08 16:57:26
+JuneOh,3,2,Cat + meow,118,False,5,BY BY BY,True,same,1081,True,False,2026-12-08 16:57:30
+JuneOh,3,2,Cat + meow,119,False,5,BY BY BY,True,same,953,True,False,2026-12-08 16:57:34
+JuneOh,3,2,Cat + meow,120,False,13,BY BY OY,False,different,630,True,False,2026-12-08 16:57:38
+JuneOh,3,2,Cat + meow,121,False,5,BY BY BY,True,same,430,True,False,2026-12-08 16:57:41
+JuneOh,3,2,Cat + meow,122,False,5,BY BY BY,True,same,996,True,False,2026-12-08 16:57:45
+JuneOh,3,2,Cat + meow,123,False,14,BY BY OO,False,different,625,True,False,2026-12-08 16:57:49
+JuneOh,3,2,Cat + meow,124,False,5,BY BY BY,True,same,496,True,False,2026-12-08 16:57:53
+JuneOh,3,2,Cat + meow,125,False,6,BY BY BX,False,different,480,True,False,2026-12-08 16:57:56
+JuneOh,3,2,Cat + meow,126,False,5,BY BY BY,True,same,2084,True,False,2026-12-08 16:58:01
+JuneOh,3,2,Cat + meow,127,False,5,BY BY BY,True,same,995,True,False,2026-12-08 16:58:05
+JuneOh,3,2,Cat + meow,128,False,5,BY BY BY,True,same,465,True,False,2026-12-08 16:58:09
+JuneOh,3,2,Cat + meow,129,False,14,BY BY OO,False,different,703,True,False,2026-12-08 16:58:13
+JuneOh,3,2,Cat + meow,130,False,5,BY BY BY,True,same,647,True,False,2026-12-08 16:58:16
+JuneOh,3,2,Cat + meow,131,False,5,BY BY BY,True,same,501,True,False,2026-12-08 16:58:20
+JuneOh,3,2,Cat + meow,132,False,5,BY BY BY,True,same,589,True,False,2026-12-08 16:58:24
+JuneOh,3,2,Cat + meow,133,False,6,BY BY BX,False,different,479,True,False,2026-12-08 16:58:27
+JuneOh,3,2,Cat + meow,134,False,5,BY BY BY,True,same,625,True,False,2026-12-08 16:58:31
+JuneOh,3,2,Cat + meow,135,False,5,BY BY BY,True,same,555,True,False,2026-12-08 16:58:34
+JuneOh,3,2,Cat + meow,136,False,6,BY BY BX,False,different,554,True,False,2026-12-08 16:58:38
+JuneOh,3,2,Cat + meow,137,False,12,BY BY BO,False,different,2245,True,False,2026-12-08 16:58:43
+JuneOh,3,2,Cat + meow,138,False,5,BY BY BY,True,same,1886,True,False,2026-12-08 16:58:48
+JuneOh,3,2,Cat + meow,139,False,14,BY BY OO,False,different,614,True,False,2026-12-08 16:58:52
+JuneOh,3,2,Cat + meow,140,False,5,BY BY BY,True,same,1057,True,False,2026-12-08 16:58:56
+JuneOh,3,2,Cat + meow,141,False,5,BY BY BY,True,same,989,True,False,2026-12-08 16:59:00
+JuneOh,3,2,Cat + meow,142,False,5,BY BY BY,True,same,1296,True,False,2026-12-08 16:59:05
+JuneOh,3,2,Cat + meow,143,False,12,BY BY BO,False,different,697,True,False,2026-12-08 16:59:08
+JuneOh,3,2,Cat + meow,144,False,5,BY BY BY,True,same,788,True,False,2026-12-08 16:59:12
+JuneOh,3,2,Cat + meow,145,False,5,BY BY BY,True,same,571,True,False,2026-12-08 16:59:16
+JuneOh,3,2,Cat + meow,146,False,5,BY BY BY,True,same,721,True,False,2026-12-08 16:59:20
+JuneOh,3,2,Cat + meow,147,False,5,BY BY BY,True,same,691,True,False,2026-12-08 16:59:23
+JuneOh,3,2,Cat + meow,148,False,5,BY BY BY,True,same,896,True,False,2026-12-08 16:59:27
+JuneOh,3,2,Cat + meow,149,False,7,BY BY AY,False,different,674,True,False,2026-12-08 16:59:31
+JuneOh,3,2,Cat + meow,150,False,5,BY BY BY,True,same,1031,True,False,2026-12-08 16:59:35
+JuneOh,3,2,Cat + meow,151,False,5,BY BY BY,True,same,1013,True,False,2026-12-08 16:59:39
+JuneOh,3,2,Cat + meow,152,False,8,BY BY AX,False,different,586,True,False,2026-12-08 16:59:43
+JuneOh,3,2,Cat + meow,153,False,5,BY BY BY,True,same,813,True,False,2026-12-08 16:59:47
+JuneOh,3,2,Cat + meow,154,False,5,BY BY BY,True,same,930,True,False,2026-12-08 16:59:51
+JuneOh,3,2,Cat + meow,155,False,5,BY BY BY,True,same,396,True,False,2026-12-08 16:59:54
+JuneOh,3,2,Cat + meow,156,False,5,BY BY BY,True,same,451,True,False,2026-12-08 16:59:58
+JuneOh,3,2,Cat + meow,157,False,14,BY BY OO,False,different,696,True,False,2026-12-08 17:00:01
+JuneOh,3,2,Cat + meow,158,False,5,BY BY BY,True,same,657,True,False,2026-12-08 17:00:05
+JuneOh,3,2,Cat + meow,159,False,8,BY BY AX,False,different,1161,True,False,2026-12-08 17:00:09
+JuneOh,3,2,Cat + meow,160,False,5,BY BY BY,True,same,806,True,False,2026-12-08 17:00:13
+JuneOh,3,2,Cat + meow,161,False,5,BY BY BY,True,same,612,True,False,2026-12-08 17:00:17
+JuneOh,3,2,Cat + meow,162,False,12,BY BY BO,False,different,647,True,False,2026-12-08 17:00:21
+JuneOh,3,2,Cat + meow,163,False,5,BY BY BY,True,same,1134,True,False,2026-12-08 17:00:25
+JuneOh,3,2,Cat + meow,164,False,6,BY BY BX,False,different,485,True,False,2026-12-08 17:00:28
+JuneOh,3,2,Cat + meow,165,False,5,BY BY BY,True,same,1235,True,False,2026-12-08 17:00:33
+JuneOh,3,2,Cat + meow,166,False,5,BY BY BY,True,same,980,True,False,2026-12-08 17:00:37
+JuneOh,3,2,Cat + meow,167,False,5,BY BY BY,True,same,966,True,False,2026-12-08 17:00:41
+JuneOh,3,2,Cat + meow,168,False,5,BY BY BY,True,same,980,True,False,2026-12-08 17:00:45
+JuneOh,3,2,Cat + meow,169,False,14,BY BY OO,False,different,932,True,False,2026-12-08 17:00:49
+JuneOh,3,2,Cat + meow,170,False,13,BY BY OY,False,same,5018,False,False,2026-12-08 17:00:57
+JuneOh,3,2,Cat + meow,171,False,5,BY BY BY,True,same,1013,True,False,2026-12-08 17:01:01
+JuneOh,3,2,Cat + meow,172,False,5,BY BY BY,True,same,921,True,False,2026-12-08 17:01:05
+JuneOh,3,2,Cat + meow,173,False,5,BY BY BY,True,same,833,True,False,2026-12-08 17:01:09
+JuneOh,3,2,Cat + meow,174,False,5,BY BY BY,True,same,798,True,False,2026-12-08 17:01:13
+JuneOh,3,2,Cat + meow,175,False,5,BY BY BY,True,same,2954,True,False,2026-12-08 17:01:19
+JuneOh,3,2,Cat + meow,176,False,5,BY BY BY,True,same,534,True,False,2026-12-08 17:01:22
+JuneOh,3,2,Cat + meow,177,False,5,BY BY BY,True,same,416,True,False,2026-12-08 17:01:26
+JuneOh,3,2,Cat + meow,178,False,13,BY BY OY,False,different,516,True,False,2026-12-08 17:01:29
+JuneOh,3,2,Cat + meow,179,False,5,BY BY BY,True,same,570,True,False,2026-12-08 17:01:33
+JuneOh,3,2,Cat + meow,180,False,5,BY BY BY,True,same,482,True,False,2026-12-08 17:01:37
+JuneOh,3,2,Cat + meow,181,False,5,BY BY BY,True,same,709,True,False,2026-12-08 17:01:40
+JuneOh,3,2,Cat + meow,182,False,13,BY BY OY,False,different,949,True,False,2026-12-08 17:01:44
+JuneOh,3,2,Cat + meow,183,False,5,BY BY BY,True,same,913,True,False,2026-12-08 17:01:48
+JuneOh,3,2,Cat + meow,184,False,12,BY BY BO,False,different,691,True,False,2026-12-08 17:01:52
+JuneOh,3,2,Cat + meow,185,False,5,BY BY BY,True,same,914,True,False,2026-12-08 17:01:56
+JuneOh,3,2,Cat + meow,186,False,5,BY BY BY,True,same,516,True,False,2026-12-08 17:02:00
+JuneOh,3,2,Cat + meow,187,False,5,BY BY BY,True,same,929,True,False,2026-12-08 17:02:04
+JuneOh,3,2,Cat + meow,188,False,5,BY BY BY,True,same,500,True,False,2026-12-08 17:02:07
+JuneOh,3,2,Cat + meow,189,False,5,BY BY BY,True,same,963,True,False,2026-12-08 17:02:11
+JuneOh,3,2,Cat + meow,190,False,5,BY BY BY,True,same,723,True,False,2026-12-08 17:02:15
+JuneOh,3,2,Cat + meow,191,False,5,BY BY BY,True,same,691,True,False,2026-12-08 17:02:19
+JuneOh,3,2,Cat + meow,192,False,5,BY BY BY,True,same,765,True,False,2026-12-08 17:02:23
+JuneOh,3,2,Cat + meow,193,False,5,BY BY BY,True,same,880,True,False,2026-12-08 17:02:27
+JuneOh,3,2,Cat + meow,194,False,7,BY BY AY,False,different,690,True,False,2026-12-08 17:02:30
+JuneOh,3,2,Cat + meow,195,False,14,BY BY OO,False,different,948,True,False,2026-12-08 17:02:34
+JuneOh,3,2,Cat + meow,196,False,5,BY BY BY,True,same,772,True,False,2026-12-08 17:02:38
+JuneOh,3,2,Cat + meow,197,False,13,BY BY OY,False,different,1065,True,False,2026-12-08 17:02:42
+JuneOh,3,2,Cat + meow,198,False,6,BY BY BX,False,different,1114,True,False,2026-12-08 17:02:47
+JuneOh,3,2,Cat + meow,199,False,12,BY BY BO,False,different,1319,True,False,2026-12-08 17:02:51
+JuneOh,3,2,Cat + meow,200,False,7,BY BY AY,False,different,745,True,False,2026-12-08 17:02:55
+JuneOh,4,3,Dog picture only,1,True,15,A A A,True,same,823,True,False,2026-12-08 17:03:27
+JuneOh,4,3,Dog picture only,2,True,15,A A A,True,same,1081,True,False,2026-12-08 17:03:31
+JuneOh,4,3,Dog picture only,3,True,15,A A A,True,same,863,True,False,2026-12-08 17:03:35
+JuneOh,4,3,Dog picture only,4,True,15,A A A,True,same,1927,True,False,2026-12-08 17:03:40
+JuneOh,4,3,Dog picture only,5,True,15,A A A,True,same,1502,True,False,2026-12-08 17:03:44
+JuneOh,4,3,Dog picture only,6,True,15,A A A,True,same,4597,True,False,2026-12-08 17:03:52
+JuneOh,4,3,Dog picture only,7,True,15,A A A,True,same,6057,True,False,2026-12-08 17:04:01
+JuneOh,4,3,Dog picture only,8,True,15,A A A,True,different,2142,False,False,2026-12-08 17:04:06
+JuneOh,4,3,Dog picture only,9,True,15,A A A,True,same,1284,True,False,2026-12-08 17:04:11
+JuneOh,4,3,Dog picture only,10,True,15,A A A,True,same,1073,True,False,2026-12-08 17:04:15
+JuneOh,4,3,Dog picture only,11,True,15,A A A,True,same,2087,True,False,2026-12-08 17:04:20
+JuneOh,4,3,Dog picture only,12,True,15,A A A,True,same,1963,True,False,2026-12-08 17:04:25
+JuneOh,4,3,Dog picture only,13,True,15,A A A,True,same,1074,True,False,2026-12-08 17:04:29
+JuneOh,4,3,Dog picture only,14,True,15,A A A,True,same,462,True,False,2026-12-08 17:04:33
+JuneOh,4,3,Dog picture only,15,True,15,A A A,True,same,2292,True,False,2026-12-08 17:04:38
+JuneOh,4,3,Dog picture only,16,True,15,A A A,True,same,1630,True,False,2026-12-08 17:04:43
+JuneOh,4,3,Dog picture only,17,True,15,A A A,True,same,1526,True,False,2026-12-08 17:04:47
+JuneOh,4,3,Dog picture only,18,True,15,A A A,True,same,1475,True,False,2026-12-08 17:04:52
+JuneOh,4,3,Dog picture only,19,True,15,A A A,True,same,1756,True,False,2026-12-08 17:04:57
+JuneOh,4,3,Dog picture only,20,True,15,A A A,True,same,1348,True,False,2026-12-08 17:05:01
+JuneOh,4,3,Dog picture only,21,False,16,A A B,False,different,782,True,False,2026-12-08 17:05:05
+JuneOh,4,3,Dog picture only,22,False,15,A A A,True,same,1513,True,False,2026-12-08 17:05:10
+JuneOh,4,3,Dog picture only,23,False,17,A A O,False,different,1134,True,False,2026-12-08 17:05:14
+JuneOh,4,3,Dog picture only,24,False,15,A A A,True,same,1630,True,False,2026-12-08 17:05:19
+JuneOh,4,3,Dog picture only,25,False,15,A A A,True,same,57331,True,True,2026-12-08 17:06:19
+JuneOh,4,3,Dog picture only,26,False,17,A A O,False,different,1087,True,False,2026-12-08 17:06:23
+JuneOh,4,3,Dog picture only,27,False,16,A A B,False,different,922,True,False,2026-12-08 17:06:27
+JuneOh,4,3,Dog picture only,28,False,15,A A A,True,same,1600,True,False,2026-12-08 17:06:32
+JuneOh,4,3,Dog picture only,29,False,17,A A O,False,different,558,True,False,2026-12-08 17:06:35
+JuneOh,4,3,Dog picture only,30,False,16,A A B,False,different,630,True,False,2026-12-08 17:06:39
+JuneOh,4,3,Dog picture only,31,False,15,A A A,True,same,855,True,False,2026-12-08 17:06:43
+JuneOh,4,3,Dog picture only,32,False,15,A A A,True,same,582,True,False,2026-12-08 17:06:47
+JuneOh,4,3,Dog picture only,33,False,17,A A O,False,different,543,True,False,2026-12-08 17:06:50
+JuneOh,4,3,Dog picture only,34,False,15,A A A,True,same,450,True,False,2026-12-08 17:06:54
+JuneOh,4,3,Dog picture only,35,False,16,A A B,False,different,584,True,False,2026-12-08 17:06:57
+JuneOh,4,3,Dog picture only,36,False,16,A A B,False,different,1168,True,False,2026-12-08 17:07:02
+JuneOh,4,3,Dog picture only,37,False,15,A A A,True,same,499,True,False,2026-12-08 17:07:05
+JuneOh,4,3,Dog picture only,38,False,17,A A O,False,different,846,True,False,2026-12-08 17:07:09
+JuneOh,4,3,Dog picture only,39,False,15,A A A,True,same,750,True,False,2026-12-08 17:07:13
+JuneOh,4,3,Dog picture only,40,False,16,A A B,False,different,613,True,False,2026-12-08 17:07:17
+JuneOh,4,3,Dog picture only,41,False,15,A A A,True,same,1266,True,False,2026-12-08 17:07:21
+JuneOh,4,3,Dog picture only,42,False,15,A A A,True,same,989,True,False,2026-12-08 17:07:25
+JuneOh,4,3,Dog picture only,43,False,15,A A A,True,same,969,True,False,2026-12-08 17:07:29
+JuneOh,4,3,Dog picture only,44,False,17,A A O,False,different,681,True,False,2026-12-08 17:07:33
+JuneOh,4,3,Dog picture only,45,False,15,A A A,True,same,1506,True,False,2026-12-08 17:07:37
+JuneOh,4,3,Dog picture only,46,False,17,A A O,False,same,1101,False,False,2026-12-08 17:07:42
+JuneOh,4,3,Dog picture only,47,False,15,A A A,True,same,1016,True,False,2026-12-08 17:07:46
+JuneOh,4,3,Dog picture only,48,False,15,A A A,True,same,979,True,False,2026-12-08 17:07:50
+JuneOh,4,3,Dog picture only,49,False,16,A A B,False,different,686,True,False,2026-12-08 17:07:53
+JuneOh,4,3,Dog picture only,50,False,17,A A O,False,different,1075,True,False,2026-12-08 17:07:58
+JuneOh,4,3,Dog picture only,51,False,15,A A A,True,same,1402,True,False,2026-12-08 17:08:02
+JuneOh,4,3,Dog picture only,52,False,15,A A A,True,same,898,True,False,2026-12-08 17:08:06
+JuneOh,4,3,Dog picture only,53,False,15,A A A,True,same,3175,True,False,2026-12-08 17:08:12
+JuneOh,4,3,Dog picture only,54,False,16,A A B,False,different,907,True,False,2026-12-08 17:08:16
+JuneOh,4,3,Dog picture only,55,False,15,A A A,True,same,890,True,False,2026-12-08 17:08:20
+JuneOh,4,3,Dog picture only,56,False,15,A A A,True,same,1097,True,False,2026-12-08 17:08:24
+JuneOh,4,3,Dog picture only,57,False,15,A A A,True,same,2298,True,False,2026-12-08 17:08:30
+JuneOh,4,3,Dog picture only,58,False,15,A A A,True,same,1289,True,False,2026-12-08 17:08:34
+JuneOh,4,3,Dog picture only,59,False,15,A A A,True,same,809,True,False,2026-12-08 17:08:38
+JuneOh,4,3,Dog picture only,60,False,17,A A O,False,same,1173,False,False,2026-12-08 17:08:42
+JuneOh,4,3,Dog picture only,61,False,16,A A B,False,different,572,True,False,2026-12-08 17:08:46
+JuneOh,4,3,Dog picture only,62,False,15,A A A,True,same,854,True,False,2026-12-08 17:08:50
+JuneOh,4,3,Dog picture only,63,False,17,A A O,False,different,980,True,False,2026-12-08 17:08:54
+JuneOh,4,3,Dog picture only,64,False,15,A A A,True,same,749,True,False,2026-12-08 17:08:58
+JuneOh,4,3,Dog picture only,65,False,15,A A A,True,same,780,True,False,2026-12-08 17:09:01
+JuneOh,4,3,Dog picture only,66,False,16,A A B,False,different,818,True,False,2026-12-08 17:09:05
+JuneOh,5,1,Dog + bark,1,True,1,AX AX AX,True,same,993,True,False,2026-12-08 17:09:36
+JuneOh,5,1,Dog + bark,2,True,1,AX AX AX,True,same,921,True,False,2026-12-08 17:09:40
+JuneOh,5,1,Dog + bark,3,True,1,AX AX AX,True,same,1022,True,False,2026-12-08 17:09:44
+JuneOh,5,1,Dog + bark,4,True,1,AX AX AX,True,same,908,True,False,2026-12-08 17:09:48
+JuneOh,5,1,Dog + bark,5,True,1,AX AX AX,True,same,1207,True,False,2026-12-08 17:09:52
+JuneOh,5,1,Dog + bark,6,True,1,AX AX AX,True,same,2168,True,False,2026-12-08 17:09:57
+JuneOh,5,1,Dog + bark,7,True,1,AX AX AX,True,same,989,True,False,2026-12-08 17:10:01
+JuneOh,5,1,Dog + bark,8,True,1,AX AX AX,True,same,498,True,False,2026-12-08 17:10:05
+JuneOh,5,1,Dog + bark,9,True,1,AX AX AX,True,same,1174,True,False,2026-12-08 17:10:09
+JuneOh,5,1,Dog + bark,10,True,1,AX AX AX,True,same,903,True,False,2026-12-08 17:10:13
+JuneOh,5,1,Dog + bark,11,True,1,AX AX AX,True,same,995,True,False,2026-12-08 17:10:17
+JuneOh,5,1,Dog + bark,12,True,1,AX AX AX,True,same,1196,True,False,2026-12-08 17:10:22
+JuneOh,5,1,Dog + bark,13,True,1,AX AX AX,True,same,997,True,False,2026-12-08 17:10:26
+JuneOh,5,1,Dog + bark,14,True,1,AX AX AX,True,same,812,True,False,2026-12-08 17:10:30
+JuneOh,5,1,Dog + bark,15,True,1,AX AX AX,True,same,481,True,False,2026-12-08 17:10:33
+JuneOh,5,1,Dog + bark,16,True,1,AX AX AX,True,same,690,True,False,2026-12-08 17:10:37
+JuneOh,5,1,Dog + bark,17,True,1,AX AX AX,True,same,1222,True,False,2026-12-08 17:10:41
+JuneOh,5,1,Dog + bark,18,True,1,AX AX AX,True,same,1030,True,False,2026-12-08 17:10:45
+JuneOh,5,1,Dog + bark,19,True,1,AX AX AX,True,same,942,True,False,2026-12-08 17:10:49
+JuneOh,5,1,Dog + bark,20,True,1,AX AX AX,True,same,944,True,False,2026-12-08 17:10:53
+JuneOh,5,1,Dog + bark,21,False,1,AX AX AX,True,same,973,True,False,2026-12-08 17:10:57
+JuneOh,5,1,Dog + bark,22,False,1,AX AX AX,True,same,1574,True,False,2026-12-08 17:11:02
+JuneOh,5,1,Dog + bark,23,False,1,AX AX AX,True,same,1064,True,False,2026-12-08 17:11:06
+JuneOh,5,1,Dog + bark,24,False,10,AX AX OX,False,different,1032,True,False,2026-12-08 17:11:10
+JuneOh,5,1,Dog + bark,25,False,1,AX AX AX,True,same,856,True,False,2026-12-08 17:11:14
+JuneOh,5,1,Dog + bark,26,False,4,AX AX BY,False,different,688,True,False,2026-12-08 17:11:18
+JuneOh,5,1,Dog + bark,27,False,10,AX AX OX,False,different,2364,True,False,2026-12-08 17:11:23
+JuneOh,5,1,Dog + bark,28,False,2,AX AX AY,False,different,795,True,False,2026-12-08 17:11:27
+JuneOh,5,1,Dog + bark,29,False,1,AX AX AX,True,same,1336,True,False,2026-12-08 17:11:32
+JuneOh,5,1,Dog + bark,30,False,1,AX AX AX,True,same,856,True,False,2026-12-08 17:11:35
+JuneOh,5,1,Dog + bark,31,False,2,AX AX AY,False,different,638,True,False,2026-12-08 17:11:39
+JuneOh,5,1,Dog + bark,32,False,1,AX AX AX,True,same,1249,True,False,2026-12-08 17:11:43
+JuneOh,5,1,Dog + bark,33,False,1,AX AX AX,True,same,2352,True,False,2026-12-08 17:11:49
+JuneOh,5,1,Dog + bark,34,False,10,AX AX OX,False,different,2129,True,False,2026-12-08 17:11:54
+JuneOh,5,1,Dog + bark,35,False,1,AX AX AX,True,same,2622,True,False,2026-12-08 17:12:00
+JuneOh,5,1,Dog + bark,36,False,4,AX AX BY,False,different,754,True,False,2026-12-08 17:12:04
+JuneOh,5,1,Dog + bark,37,False,11,AX AX OO,False,different,1247,True,False,2026-12-08 17:12:08
+JuneOh,5,1,Dog + bark,38,False,1,AX AX AX,True,same,1568,True,False,2026-12-08 17:12:13
+JuneOh,5,1,Dog + bark,39,False,1,AX AX AX,True,same,961,True,False,2026-12-08 17:12:17
+JuneOh,5,1,Dog + bark,40,False,1,AX AX AX,True,same,806,True,False,2026-12-08 17:12:20
+JuneOh,5,1,Dog + bark,41,False,1,AX AX AX,True,same,891,True,False,2026-12-08 17:12:24
+JuneOh,5,1,Dog + bark,42,False,4,AX AX BY,False,different,1725,True,False,2026-12-08 17:12:29
+JuneOh,5,1,Dog + bark,43,False,1,AX AX AX,True,different,2119,False,False,2026-12-08 17:12:34
+JuneOh,5,1,Dog + bark,44,False,1,AX AX AX,True,same,629,True,False,2026-12-08 17:12:38
+JuneOh,5,1,Dog + bark,45,False,1,AX AX AX,True,same,565,True,False,2026-12-08 17:12:42
+JuneOh,5,1,Dog + bark,46,False,1,AX AX AX,True,same,913,True,False,2026-12-08 17:12:46
+JuneOh,5,1,Dog + bark,47,False,1,AX AX AX,True,same,991,True,False,2026-12-08 17:12:50
+JuneOh,5,1,Dog + bark,48,False,11,AX AX OO,False,different,665,True,False,2026-12-08 17:12:53
+JuneOh,5,1,Dog + bark,49,False,1,AX AX AX,True,same,781,True,False,2026-12-08 17:12:57
+JuneOh,5,1,Dog + bark,50,False,1,AX AX AX,True,same,835,True,False,2026-12-08 17:13:01
+JuneOh,5,1,Dog + bark,51,False,1,AX AX AX,True,same,670,True,False,2026-12-08 17:13:05
+JuneOh,5,1,Dog + bark,52,False,1,AX AX AX,True,same,836,True,False,2026-12-08 17:13:09
+JuneOh,5,1,Dog + bark,53,False,1,AX AX AX,True,same,593,True,False,2026-12-08 17:13:13
+JuneOh,5,1,Dog + bark,54,False,10,AX AX OX,False,different,880,True,False,2026-12-08 17:13:16
+JuneOh,5,1,Dog + bark,55,False,1,AX AX AX,True,same,620,True,False,2026-12-08 17:13:20
+JuneOh,5,1,Dog + bark,56,False,1,AX AX AX,True,same,890,True,False,2026-12-08 17:13:24
+JuneOh,5,1,Dog + bark,57,False,1,AX AX AX,True,same,940,True,False,2026-12-08 17:13:28
+JuneOh,5,1,Dog + bark,58,False,1,AX AX AX,True,same,980,True,False,2026-12-08 17:13:32
+JuneOh,5,1,Dog + bark,59,False,9,AX AX AO,False,different,867,True,False,2026-12-08 17:13:36
+JuneOh,5,1,Dog + bark,60,False,1,AX AX AX,True,same,701,True,False,2026-12-08 17:13:40
+JuneOh,5,1,Dog + bark,61,False,1,AX AX AX,True,same,888,True,False,2026-12-08 17:13:44
+JuneOh,5,1,Dog + bark,62,False,1,AX AX AX,True,same,658,True,False,2026-12-08 17:13:48
+JuneOh,5,1,Dog + bark,63,False,3,AX AX BX,False,different,572,True,False,2026-12-08 17:13:51
+JuneOh,5,1,Dog + bark,64,False,1,AX AX AX,True,same,735,True,False,2026-12-08 17:13:55
+JuneOh,5,1,Dog + bark,65,False,9,AX AX AO,False,different,829,True,False,2026-12-08 17:13:59
+JuneOh,5,1,Dog + bark,66,False,1,AX AX AX,True,same,968,True,False,2026-12-08 17:14:03
+JuneOh,5,1,Dog + bark,67,False,1,AX AX AX,True,same,708,True,False,2026-12-08 17:14:07
+JuneOh,5,1,Dog + bark,68,False,1,AX AX AX,True,same,1183,True,False,2026-12-08 17:14:11
+JuneOh,5,1,Dog + bark,69,False,1,AX AX AX,True,same,897,True,False,2026-12-08 17:14:15
+JuneOh,5,1,Dog + bark,70,False,1,AX AX AX,True,same,1580,True,False,2026-12-08 17:14:20
+JuneOh,5,1,Dog + bark,71,False,1,AX AX AX,True,same,739,True,False,2026-12-08 17:14:23
+JuneOh,5,1,Dog + bark,72,False,1,AX AX AX,True,same,807,True,False,2026-12-08 17:14:27
+JuneOh,5,1,Dog + bark,73,False,3,AX AX BX,False,different,575,True,False,2026-12-08 17:14:31
+JuneOh,5,1,Dog + bark,74,False,11,AX AX OO,False,different,961,True,False,2026-12-08 17:14:35
+JuneOh,5,1,Dog + bark,75,False,11,AX AX OO,False,different,702,True,False,2026-12-08 17:14:39
+JuneOh,5,1,Dog + bark,76,False,1,AX AX AX,True,same,685,True,False,2026-12-08 17:14:42
+JuneOh,5,1,Dog + bark,77,False,10,AX AX OX,False,different,688,True,False,2026-12-08 17:14:46
+JuneOh,5,1,Dog + bark,78,False,1,AX AX AX,True,same,989,True,False,2026-12-08 17:14:50
+JuneOh,5,1,Dog + bark,79,False,1,AX AX AX,True,same,769,True,False,2026-12-08 17:14:54
+JuneOh,5,1,Dog + bark,80,False,1,AX AX AX,True,same,809,True,False,2026-12-08 17:14:58
+JuneOh,5,1,Dog + bark,81,False,1,AX AX AX,True,same,452,True,False,2026-12-08 17:15:01
+JuneOh,5,1,Dog + bark,82,False,1,AX AX AX,True,same,986,True,False,2026-12-08 17:15:06
+JuneOh,5,1,Dog + bark,83,False,1,AX AX AX,True,same,1503,True,False,2026-12-08 17:15:10
+JuneOh,5,1,Dog + bark,84,False,2,AX AX AY,False,different,716,True,False,2026-12-08 17:15:14
+JuneOh,5,1,Dog + bark,85,False,1,AX AX AX,True,same,1547,True,False,2026-12-08 17:15:18
+JuneOh,5,1,Dog + bark,86,False,1,AX AX AX,True,same,715,True,False,2026-12-08 17:15:22
+JuneOh,5,1,Dog + bark,87,False,1,AX AX AX,True,same,645,True,False,2026-12-08 17:15:26
+JuneOh,5,1,Dog + bark,88,False,3,AX AX BX,False,different,670,True,False,2026-12-08 17:15:30
+JuneOh,5,1,Dog + bark,89,False,1,AX AX AX,True,same,747,True,False,2026-12-08 17:15:34
+JuneOh,5,1,Dog + bark,90,False,1,AX AX AX,True,same,603,True,False,2026-12-08 17:15:37
+JuneOh,5,1,Dog + bark,91,False,1,AX AX AX,True,same,923,True,False,2026-12-08 17:15:41
+JuneOh,5,1,Dog + bark,92,False,1,AX AX AX,True,same,1021,True,False,2026-12-08 17:15:45
+JuneOh,5,1,Dog + bark,93,False,9,AX AX AO,False,same,1102,False,False,2026-12-08 17:15:49
+JuneOh,5,1,Dog + bark,94,False,4,AX AX BY,False,different,1454,True,False,2026-12-08 17:15:54
+JuneOh,5,1,Dog + bark,95,False,1,AX AX AX,True,same,929,True,False,2026-12-08 17:15:58
+JuneOh,5,1,Dog + bark,96,False,1,AX AX AX,True,same,771,True,False,2026-12-08 17:16:02
+JuneOh,5,1,Dog + bark,97,False,11,AX AX OO,False,different,654,True,False,2026-12-08 17:16:05
+JuneOh,5,1,Dog + bark,98,False,1,AX AX AX,True,same,957,True,False,2026-12-08 17:16:10
+JuneOh,5,1,Dog + bark,99,False,1,AX AX AX,True,same,699,True,False,2026-12-08 17:16:13
+JuneOh,5,1,Dog + bark,100,False,1,AX AX AX,True,same,565,True,False,2026-12-08 17:16:17
+JuneOh,5,1,Dog + bark,101,False,1,AX AX AX,True,same,764,True,False,2026-12-08 17:16:21
+JuneOh,5,1,Dog + bark,102,False,3,AX AX BX,False,different,619,True,False,2026-12-08 17:16:24
+JuneOh,5,1,Dog + bark,103,False,1,AX AX AX,True,same,695,True,False,2026-12-08 17:16:28
+JuneOh,5,1,Dog + bark,104,False,9,AX AX AO,False,different,611,True,False,2026-12-08 17:16:32
+JuneOh,5,1,Dog + bark,105,False,11,AX AX OO,False,different,814,True,False,2026-12-08 17:16:36
+JuneOh,5,1,Dog + bark,106,False,10,AX AX OX,False,different,1096,True,False,2026-12-08 17:16:40
+JuneOh,5,1,Dog + bark,107,False,1,AX AX AX,True,same,2299,True,False,2026-12-08 17:16:45
+JuneOh,5,1,Dog + bark,108,False,9,AX AX AO,False,different,1015,True,False,2026-12-08 17:16:49
+JuneOh,5,1,Dog + bark,109,False,1,AX AX AX,True,same,613,True,False,2026-12-08 17:16:53
+JuneOh,5,1,Dog + bark,110,False,4,AX AX BY,False,different,623,True,False,2026-12-08 17:16:57
+JuneOh,5,1,Dog + bark,111,False,1,AX AX AX,True,same,869,True,False,2026-12-08 17:17:01
+JuneOh,5,1,Dog + bark,112,False,10,AX AX OX,False,different,988,True,False,2026-12-08 17:17:05
+JuneOh,5,1,Dog + bark,113,False,1,AX AX AX,True,same,747,True,False,2026-12-08 17:17:09
+JuneOh,5,1,Dog + bark,114,False,1,AX AX AX,True,same,762,True,False,2026-12-08 17:17:12
+JuneOh,5,1,Dog + bark,115,False,1,AX AX AX,True,same,709,True,False,2026-12-08 17:17:16
+JuneOh,5,1,Dog + bark,116,False,1,AX AX AX,True,same,696,True,False,2026-12-08 17:17:20
+JuneOh,5,1,Dog + bark,117,False,2,AX AX AY,False,different,796,True,False,2026-12-08 17:17:24
+JuneOh,5,1,Dog + bark,118,False,1,AX AX AX,True,same,1448,True,False,2026-12-08 17:17:28
+JuneOh,5,1,Dog + bark,119,False,3,AX AX BX,False,different,1368,True,False,2026-12-08 17:17:33
+JuneOh,5,1,Dog + bark,120,False,1,AX AX AX,True,same,2045,True,False,2026-12-08 17:17:38
+JuneOh,5,1,Dog + bark,121,False,3,AX AX BX,False,different,903,True,False,2026-12-08 17:17:42
+JuneOh,5,1,Dog + bark,122,False,1,AX AX AX,True,same,1069,True,False,2026-12-08 17:17:46
+JuneOh,5,1,Dog + bark,123,False,1,AX AX AX,True,same,486,True,False,2026-12-08 17:17:50
+JuneOh,5,1,Dog + bark,124,False,1,AX AX AX,True,same,436,True,False,2026-12-08 17:17:53
+JuneOh,5,1,Dog + bark,125,False,1,AX AX AX,True,same,683,True,False,2026-12-08 17:17:57
+JuneOh,5,1,Dog + bark,126,False,1,AX AX AX,True,same,553,True,False,2026-12-08 17:18:00
+JuneOh,5,1,Dog + bark,127,False,9,AX AX AO,False,different,865,True,False,2026-12-08 17:18:04
+JuneOh,5,1,Dog + bark,128,False,1,AX AX AX,True,same,819,True,False,2026-12-08 17:18:08
+JuneOh,5,1,Dog + bark,129,False,1,AX AX AX,True,same,580,True,False,2026-12-08 17:18:12
+JuneOh,5,1,Dog + bark,130,False,1,AX AX AX,True,same,417,True,False,2026-12-08 17:18:15
+JuneOh,5,1,Dog + bark,131,False,9,AX AX AO,False,same,398,False,False,2026-12-08 17:18:19
+JuneOh,5,1,Dog + bark,132,False,4,AX AX BY,False,different,630,True,False,2026-12-08 17:18:22
+JuneOh,5,1,Dog + bark,133,False,4,AX AX BY,False,different,684,True,False,2026-12-08 17:18:26
+JuneOh,5,1,Dog + bark,134,False,4,AX AX BY,False,different,558,True,False,2026-12-08 17:18:30
+JuneOh,5,1,Dog + bark,135,False,1,AX AX AX,True,different,1973,False,False,2026-12-08 17:18:35
+JuneOh,5,1,Dog + bark,136,False,1,AX AX AX,True,same,1930,True,False,2026-12-08 17:18:40
+JuneOh,5,1,Dog + bark,137,False,1,AX AX AX,True,same,500,True,False,2026-12-08 17:18:43
+JuneOh,5,1,Dog + bark,138,False,1,AX AX AX,True,same,752,True,False,2026-12-08 17:18:47
+JuneOh,5,1,Dog + bark,139,False,1,AX AX AX,True,same,383,True,False,2026-12-08 17:18:51
+JuneOh,5,1,Dog + bark,140,False,9,AX AX AO,False,same,516,False,False,2026-12-08 17:18:54
+JuneOh,5,1,Dog + bark,141,False,1,AX AX AX,True,different,1670,False,False,2026-12-08 17:18:59
+JuneOh,5,1,Dog + bark,142,False,1,AX AX AX,True,same,585,True,False,2026-12-08 17:19:03
+JuneOh,5,1,Dog + bark,143,False,1,AX AX AX,True,same,282,True,False,2026-12-08 17:19:06
+JuneOh,5,1,Dog + bark,144,False,1,AX AX AX,True,same,577,True,False,2026-12-08 17:19:10
+JuneOh,5,1,Dog + bark,145,False,1,AX AX AX,True,same,483,True,False,2026-12-08 17:19:13
+JuneOh,5,1,Dog + bark,146,False,1,AX AX AX,True,same,496,True,False,2026-12-08 17:19:17
+JuneOh,5,1,Dog + bark,147,False,1,AX AX AX,True,same,940,True,False,2026-12-08 17:19:21
+JuneOh,5,1,Dog + bark,148,False,1,AX AX AX,True,same,599,True,False,2026-12-08 17:19:25
+JuneOh,5,1,Dog + bark,149,False,2,AX AX AY,False,different,611,True,False,2026-12-08 17:19:28
+JuneOh,5,1,Dog + bark,150,False,1,AX AX AX,True,different,4115,False,False,2026-12-08 17:19:35
+JuneOh,5,1,Dog + bark,151,False,1,AX AX AX,True,same,959,True,False,2026-12-08 17:19:39
+JuneOh,5,1,Dog + bark,152,False,10,AX AX OX,False,same,514,False,False,2026-12-08 17:19:43
+JuneOh,5,1,Dog + bark,153,False,4,AX AX BY,False,different,499,True,False,2026-12-08 17:19:47
+JuneOh,5,1,Dog + bark,154,False,1,AX AX AX,True,same,690,True,False,2026-12-08 17:19:50
+JuneOh,5,1,Dog + bark,155,False,1,AX AX AX,True,same,682,True,False,2026-12-08 17:19:54
+JuneOh,5,1,Dog + bark,156,False,1,AX AX AX,True,same,749,True,False,2026-12-08 17:19:58
+JuneOh,5,1,Dog + bark,157,False,4,AX AX BY,False,different,533,True,False,2026-12-08 17:20:01
+JuneOh,5,1,Dog + bark,158,False,1,AX AX AX,True,same,530,True,False,2026-12-08 17:20:05
+JuneOh,5,1,Dog + bark,159,False,1,AX AX AX,True,same,498,True,False,2026-12-08 17:20:09
+JuneOh,5,1,Dog + bark,160,False,9,AX AX AO,False,different,580,True,False,2026-12-08 17:20:12
+JuneOh,5,1,Dog + bark,161,False,3,AX AX BX,False,different,1752,True,False,2026-12-08 17:20:17
+JuneOh,5,1,Dog + bark,162,False,3,AX AX BX,False,different,1254,True,False,2026-12-08 17:20:21
+JuneOh,5,1,Dog + bark,163,False,1,AX AX AX,True,different,1066,False,False,2026-12-08 17:20:26
+JuneOh,5,1,Dog + bark,164,False,1,AX AX AX,True,same,588,True,False,2026-12-08 17:20:29
+JuneOh,5,1,Dog + bark,165,False,3,AX AX BX,False,different,539,True,False,2026-12-08 17:20:33
+JuneOh,5,1,Dog + bark,166,False,1,AX AX AX,True,same,1036,True,False,2026-12-08 17:20:37
+JuneOh,5,1,Dog + bark,167,False,11,AX AX OO,False,different,779,True,False,2026-12-08 17:20:41
+JuneOh,5,1,Dog + bark,168,False,11,AX AX OO,False,different,513,True,False,2026-12-08 17:20:44
+JuneOh,5,1,Dog + bark,169,False,11,AX AX OO,False,different,881,True,False,2026-12-08 17:20:48
+JuneOh,5,1,Dog + bark,170,False,1,AX AX AX,True,same,1447,True,False,2026-12-08 17:20:53
+JuneOh,5,1,Dog + bark,171,False,1,AX AX AX,True,same,529,True,False,2026-12-08 17:20:56
+JuneOh,5,1,Dog + bark,172,False,1,AX AX AX,True,same,622,True,False,2026-12-08 17:21:00
+JuneOh,5,1,Dog + bark,173,False,1,AX AX AX,True,same,420,True,False,2026-12-08 17:21:04
+JuneOh,5,1,Dog + bark,174,False,1,AX AX AX,True,same,620,True,False,2026-12-08 17:21:07
+JuneOh,5,1,Dog + bark,175,False,10,AX AX OX,False,same,514,False,False,2026-12-08 17:21:11
+JuneOh,5,1,Dog + bark,176,False,1,AX AX AX,True,same,912,True,False,2026-12-08 17:21:15
+JuneOh,5,1,Dog + bark,177,False,1,AX AX AX,True,same,1450,True,False,2026-12-08 17:21:19
+JuneOh,5,1,Dog + bark,178,False,1,AX AX AX,True,same,532,True,False,2026-12-08 17:21:23
+JuneOh,5,1,Dog + bark,179,False,1,AX AX AX,True,same,895,True,False,2026-12-08 17:21:27
+JuneOh,5,1,Dog + bark,180,False,1,AX AX AX,True,different,1774,False,False,2026-12-08 17:21:32
+JuneOh,5,1,Dog + bark,181,False,1,AX AX AX,True,same,699,True,False,2026-12-08 17:21:36
+JuneOh,5,1,Dog + bark,182,False,2,AX AX AY,False,different,1099,True,False,2026-12-08 17:21:40
+JuneOh,5,1,Dog + bark,183,False,11,AX AX OO,False,different,1833,True,False,2026-12-08 17:21:45
+JuneOh,5,1,Dog + bark,184,False,3,AX AX BX,False,different,987,True,False,2026-12-08 17:21:49
+JuneOh,5,1,Dog + bark,185,False,1,AX AX AX,True,different,784,False,False,2026-12-08 17:21:52
+JuneOh,5,1,Dog + bark,186,False,1,AX AX AX,True,same,714,True,False,2026-12-08 17:21:56
+JuneOh,5,1,Dog + bark,187,False,1,AX AX AX,True,same,613,True,False,2026-12-08 17:22:00
+JuneOh,5,1,Dog + bark,188,False,2,AX AX AY,False,same,496,False,False,2026-12-08 17:22:04
+JuneOh,5,1,Dog + bark,189,False,9,AX AX AO,False,different,1316,True,False,2026-12-08 17:22:08
+JuneOh,5,1,Dog + bark,190,False,10,AX AX OX,False,different,1032,True,False,2026-12-08 17:22:12
+JuneOh,5,1,Dog + bark,191,False,1,AX AX AX,True,different,692,False,False,2026-12-08 17:22:16
+JuneOh,5,1,Dog + bark,192,False,1,AX AX AX,True,same,483,True,False,2026-12-08 17:22:19
+JuneOh,5,1,Dog + bark,193,False,1,AX AX AX,True,same,553,True,False,2026-12-08 17:22:23
+JuneOh,5,1,Dog + bark,194,False,2,AX AX AY,False,different,521,True,False,2026-12-08 17:22:27
+JuneOh,5,1,Dog + bark,195,False,1,AX AX AX,True,same,1297,True,False,2026-12-08 17:22:31
+JuneOh,5,1,Dog + bark,196,False,1,AX AX AX,True,same,939,True,False,2026-12-08 17:22:35
+JuneOh,5,1,Dog + bark,197,False,2,AX AX AY,False,different,713,True,False,2026-12-08 17:22:39
+JuneOh,5,1,Dog + bark,198,False,1,AX AX AX,True,same,1428,True,False,2026-12-08 17:22:43
+JuneOh,5,1,Dog + bark,199,False,1,AX AX AX,True,different,2152,False,False,2026-12-08 17:22:48
+JuneOh,5,1,Dog + bark,200,False,2,AX AX AY,False,different,1347,True,False,2026-12-08 17:22:53
+JuneOh,6,5,Bark only,1,True,21,X X X,True,same,625,True,False,2026-12-08 17:23:22
+JuneOh,6,5,Bark only,2,True,21,X X X,True,same,553,True,False,2026-12-08 17:23:25
+JuneOh,6,5,Bark only,3,True,21,X X X,True,same,434,True,False,2026-12-08 17:23:29
+JuneOh,6,5,Bark only,4,True,21,X X X,True,same,455,True,False,2026-12-08 17:23:32
+JuneOh,6,5,Bark only,5,True,21,X X X,True,same,555,True,False,2026-12-08 17:23:36
+JuneOh,6,5,Bark only,6,True,21,X X X,True,same,527,True,False,2026-12-08 17:23:39
+JuneOh,6,5,Bark only,7,True,21,X X X,True,same,990,True,False,2026-12-08 17:23:43
+JuneOh,6,5,Bark only,8,True,21,X X X,True,same,873,True,False,2026-12-08 17:23:47
+JuneOh,6,5,Bark only,9,True,21,X X X,True,same,798,True,False,2026-12-08 17:23:51
+JuneOh,6,5,Bark only,10,True,21,X X X,True,same,901,True,False,2026-12-08 17:23:55
+JuneOh,6,5,Bark only,11,True,21,X X X,True,same,729,True,False,2026-12-08 17:23:59
+JuneOh,6,5,Bark only,12,True,21,X X X,True,same,662,True,False,2026-12-08 17:24:03
+JuneOh,6,5,Bark only,13,True,21,X X X,True,same,620,True,False,2026-12-08 17:24:06
+JuneOh,6,5,Bark only,14,True,21,X X X,True,same,1966,True,False,2026-12-08 17:24:12
+JuneOh,6,5,Bark only,15,True,21,X X X,True,same,930,True,False,2026-12-08 17:24:16
+JuneOh,6,5,Bark only,16,True,21,X X X,True,same,879,True,False,2026-12-08 17:24:19
+JuneOh,6,5,Bark only,17,True,21,X X X,True,same,705,True,False,2026-12-08 17:24:23
+JuneOh,6,5,Bark only,18,True,21,X X X,True,same,689,True,False,2026-12-08 17:24:27
+JuneOh,6,5,Bark only,19,True,21,X X X,True,same,1301,True,False,2026-12-08 17:24:31
+JuneOh,6,5,Bark only,20,True,21,X X X,True,same,1563,True,False,2026-12-08 17:24:36
+JuneOh,6,5,Bark only,21,False,23,X X O,False,different,886,True,False,2026-12-08 17:24:40
+JuneOh,6,5,Bark only,22,False,21,X X X,True,same,495,True,False,2026-12-08 17:24:43
+JuneOh,6,5,Bark only,23,False,22,X X Y,False,different,729,True,False,2026-12-08 17:24:47
+JuneOh,6,5,Bark only,24,False,23,X X O,False,different,511,True,False,2026-12-08 17:24:51
+JuneOh,6,5,Bark only,25,False,21,X X X,True,same,886,True,False,2026-12-08 17:24:55
+JuneOh,6,5,Bark only,26,False,23,X X O,False,different,623,True,False,2026-12-08 17:24:59
+JuneOh,6,5,Bark only,27,False,22,X X Y,False,different,573,True,False,2026-12-08 17:25:02
+JuneOh,6,5,Bark only,28,False,22,X X Y,False,different,1681,True,False,2026-12-08 17:25:07
+JuneOh,6,5,Bark only,29,False,21,X X X,True,different,1912,False,False,2026-12-08 17:25:12
+JuneOh,6,5,Bark only,30,False,22,X X Y,False,different,668,True,False,2026-12-08 17:25:16
+JuneOh,6,5,Bark only,31,False,21,X X X,True,same,484,True,False,2026-12-08 17:25:19
+JuneOh,6,5,Bark only,32,False,21,X X X,True,same,523,True,False,2026-12-08 17:25:23
+JuneOh,6,5,Bark only,33,False,22,X X Y,False,different,979,True,False,2026-12-08 17:25:27
+JuneOh,6,5,Bark only,34,False,21,X X X,True,same,797,True,False,2026-12-08 17:25:31
+JuneOh,6,5,Bark only,35,False,21,X X X,True,same,588,True,False,2026-12-08 17:25:34
+JuneOh,6,5,Bark only,36,False,23,X X O,False,different,775,True,False,2026-12-08 17:25:38
+JuneOh,6,5,Bark only,37,False,21,X X X,True,different,1696,False,False,2026-12-08 17:25:43
+JuneOh,6,5,Bark only,38,False,21,X X X,True,same,879,True,False,2026-12-08 17:25:47
+JuneOh,6,5,Bark only,39,False,21,X X X,True,same,395,True,False,2026-12-08 17:25:50
+JuneOh,6,5,Bark only,40,False,22,X X Y,False,different,572,True,False,2026-12-08 17:25:54
+JuneOh,6,5,Bark only,41,False,22,X X Y,False,same,351,False,False,2026-12-08 17:25:57
+JuneOh,6,5,Bark only,42,False,21,X X X,True,same,1002,True,False,2026-12-08 17:26:02
+JuneOh,6,5,Bark only,43,False,21,X X X,True,same,724,True,False,2026-12-08 17:26:05
+JuneOh,6,5,Bark only,44,False,21,X X X,True,same,340,True,False,2026-12-08 17:26:09
+JuneOh,6,5,Bark only,45,False,21,X X X,True,same,629,True,False,2026-12-08 17:26:12
+JuneOh,6,5,Bark only,46,False,21,X X X,True,same,395,True,False,2026-12-08 17:26:16
+JuneOh,6,5,Bark only,47,False,23,X X O,False,different,612,True,False,2026-12-08 17:26:20
+JuneOh,6,5,Bark only,48,False,21,X X X,True,same,1018,True,False,2026-12-08 17:26:24
+JuneOh,6,5,Bark only,49,False,21,X X X,True,same,678,True,False,2026-12-08 17:26:27
+JuneOh,6,5,Bark only,50,False,21,X X X,True,same,767,True,False,2026-12-08 17:26:31
+JuneOh,6,5,Bark only,51,False,21,X X X,True,same,681,True,False,2026-12-08 17:26:35
+JuneOh,6,5,Bark only,52,False,21,X X X,True,different,1719,False,False,2026-12-08 17:26:40
+JuneOh,6,5,Bark only,53,False,22,X X Y,False,same,634,False,False,2026-12-08 17:26:43
+JuneOh,6,5,Bark only,54,False,21,X X X,True,same,549,True,False,2026-12-08 17:26:47
+JuneOh,6,5,Bark only,55,False,21,X X X,True,different,898,False,False,2026-12-08 17:26:51
+JuneOh,6,5,Bark only,56,False,23,X X O,False,different,600,True,False,2026-12-08 17:26:55
+JuneOh,6,5,Bark only,57,False,22,X X Y,False,different,2894,True,False,2026-12-08 17:27:01
+JuneOh,6,5,Bark only,58,False,23,X X O,False,different,733,True,False,2026-12-08 17:27:04
+JuneOh,6,5,Bark only,59,False,21,X X X,True,same,1127,True,False,2026-12-08 17:27:09
+JuneOh,6,5,Bark only,60,False,22,X X Y,False,different,1724,True,False,2026-12-08 17:27:13
+JuneOh,6,5,Bark only,61,False,23,X X O,False,different,621,True,False,2026-12-08 17:27:17
+JuneOh,6,5,Bark only,62,False,23,X X O,False,different,1088,True,False,2026-12-08 17:27:21
+JuneOh,6,5,Bark only,63,False,21,X X X,True,different,939,False,False,2026-12-08 17:27:25
+JuneOh,6,5,Bark only,64,False,21,X X X,True,same,930,True,False,2026-12-08 17:27:29
+JuneOh,6,5,Bark only,65,False,21,X X X,True,same,632,True,False,2026-12-08 17:27:33
+JuneOh,6,5,Bark only,66,False,23,X X O,False,different,805,True,False,2026-12-08 17:27:37
