@@ -1,0 +1,2 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+Test1,2026-12-08,practice,volatile,practice,50,50,50.0,80.0,20,10,2026-12-08T16:23:29
