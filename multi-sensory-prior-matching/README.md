@@ -58,10 +58,29 @@ Face and ball photographs are stock images collected by the team, converted to g
 matched in brightness and contrast (embedded in `index.html`; originals and the scripts that rebuild them are in [`app/stimuli/`](app/stimuli/), see its README). Speech clips come from the class sentence recordings (`app/make_speech_clips.py`);
 the bouncing ball and tone are synthesized.
 
-## Hypothesis (to be finalised with the instructors)
+## Hypothesis
 
-**TODO (team):** write the precise hypothesis here before class: the predicted direction, the exact measure and
-columns, the statistical test, and what result would support or contradict it. Draft from the question above:
-on conflict and noise-only trials, `follows_sound` (`response == face` when `sound == speech`, `response == ball`
-when `sound == bounce`) is higher at high than at low noise; tested per participant with a paired test across
-noise levels, or a logistic mixed model `follows_sound ~ noise_level + (1|subject)`. Test files in `data/test/` are excluded.
+**Prediction.** When the image and the sound disagree, participants' answers follow the sound more often at **high noise than at low noise**.
+A sound that usually goes with a category (speech goes with a face, a bouncing ball goes with a ball) acts as a prior, and a prior
+weighs more when the image is less reliable. At low noise the image should win, so the pull of the sound should be small.
+
+**Measure (from the data file).**
+- Use only `congruence == "conflict"` trials (speech with a ball, bouncing ball with a face). Ignore practice trials and the files in `data/test/`.
+- `follows_sound = 1` if `response == "face"` when `sound == "speech"`, or `response == "ball"` when `sound == "bounce"`; otherwise 0.
+  On conflict trials this equals `1 - correct`.
+- For each `subject` and each `noise_level` (low, medium, high), compute the proportion of conflict trials with `follows_sound = 1`.
+  The full experiment gives 50 conflict trials per subject per noise level (10 per block, 5 blocks per level).
+
+**Test.**
+- Primary: a one-sided paired t-test across subjects on the proportions, `high > low` (alpha = .05). Report the mean difference with its 95% confidence interval and Cohen's dz.
+  If the differences are clearly non-normal, use a Wilcoxon signed-rank test instead.
+- Secondary: a logistic mixed model `follows_sound ~ noise_level + (1 | subject)` on all conflict trials, and a check whether the high-noise proportion is above 0.5 (one-sample t-test against 0.5).
+
+**What counts as support or contradiction.**
+- Support: the proportion is higher at high than at low noise (p < .05), and medium noise lies in between.
+- Contradiction: no difference (p >= .05 with a confidence interval around 0), or a higher proportion at low noise.
+- If the proportion is about equal at every noise level but above 0.5, the sound pulls answers as a fixed bias, not as a prior weighted by reliability.
+- If the proportion is about 0.5 everywhere, the sound has no effect.
+
+**Secondary hypothesis (noise-only trials, `congruence == "noise-only"`).** With no image, answers follow the sound: at high noise,
+`P(response == "face" | sound == speech)` is higher than `P(response == "face" | sound == bounce)` (paired t-test across subjects, one-sided).
