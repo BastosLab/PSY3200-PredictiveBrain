@@ -60,27 +60,29 @@ the bouncing ball and tone are synthesized.
 
 ## Hypothesis
 
-**Prediction.** When the image and the sound disagree, participants' answers follow the sound more often at **high noise than at low noise**.
-A sound that usually goes with a category (speech goes with a face, a bouncing ball goes with a ball) acts as a prior, and a prior
-weighs more when the image is less reliable. At low noise the image should win, so the pull of the sound should be small.
+- **H1:** at high noise, reports are pulled toward the category the sound predicts (speech toward "face", bouncing ball toward "ball").
+- **H2:** this pull shrinks at low noise, where the image is reliable enough to overcome the expectation (sound x noise interaction).
+- **Alternative:** the pull is the same at every noise level (a fixed bias), or any sound has the same effect whatever its category.
 
 **Measure (from the data file).**
 - Use only `congruence == "conflict"` trials (speech with a ball, bouncing ball with a face). Ignore practice trials and the files in `data/test/`.
 - `follows_sound = 1` if `response == "face"` when `sound == "speech"`, or `response == "ball"` when `sound == "bounce"`; otherwise 0.
   On conflict trials this equals `1 - correct`.
-- For each `subject` and each `noise_level` (low, medium, high), compute the proportion of conflict trials with `follows_sound = 1`.
+- For each `subject` and each `noise_level` (low, medium, high), the proportion of conflict trials with `follows_sound = 1`.
   The full experiment gives 50 conflict trials per subject per noise level (10 per block, 5 blocks per level).
 
-**Test.**
-- Primary: a one-sided paired t-test across subjects on the proportions, `high > low` (alpha = .05). Report the mean difference with its 95% confidence interval and Cohen's dz.
-  If the differences are clearly non-normal, use a Wilcoxon signed-rank test instead.
-- Secondary: a logistic mixed model `follows_sound ~ noise_level + (1 | subject)` on all conflict trials, and a check whether the high-noise proportion is above 0.5 (one-sample t-test against 0.5).
+**Tests.**
+- H1: at `noise_level == "high"`, a one-sample t-test across subjects of the proportion against 0.5 (one-sided, alpha = .05).
+- H2: a one-sided paired t-test across subjects, proportion at high noise > proportion at low noise (alpha = .05). Report the mean difference with its
+  95% confidence interval and Cohen's dz (Wilcoxon signed-rank if the differences are clearly non-normal).
+  Also a logistic mixed model `follows_sound ~ noise_level + (1 | subject)` on all conflict trials.
+- Control sound: on `control` trials (a tone that predicts nothing) there is no predicted answer, so they show the baseline: the share of "face" answers there should be
+  about the same at every noise level.
 
-**What counts as support or contradiction.**
-- Support: the proportion is higher at high than at low noise (p < .05), and medium noise lies in between.
-- Contradiction: no difference (p >= .05 with a confidence interval around 0), or a higher proportion at low noise.
-- If the proportion is about equal at every noise level but above 0.5, the sound pulls answers as a fixed bias, not as a prior weighted by reliability.
-- If the proportion is about 0.5 everywhere, the sound has no effect.
+**Support or contradiction.**
+- Support: the proportion is above 0.5 at high noise (H1) and higher at high than at low noise, with medium noise in between (H2).
+- Contradiction of H2 / support for the alternative: the proportion is about equal at every noise level (a fixed bias if above 0.5), or higher at low noise.
+- Contradiction of H1: the proportion at high noise is about 0.5, so the sound does not pull answers.
 
-**Secondary hypothesis (noise-only trials, `congruence == "noise-only"`).** With no image, answers follow the sound: at high noise,
+**Secondary (noise-only trials, `congruence == "noise-only"`).** With no image, answers follow the sound: at high noise,
 `P(response == "face" | sound == speech)` is higher than `P(response == "face" | sound == bounce)` (paired t-test across subjects, one-sided).
