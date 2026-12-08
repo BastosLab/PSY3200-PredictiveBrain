@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>multi-sensory-prior-matching</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
@@ -516,7 +517,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       return;
     }
     data.push({
-      participant: ($('pid').value.trim().replace(/,/g, ' ')) || 'anon', session: $('len').value, block: b + 1, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
+      subject: ($('pid').value.trim().replace(/,/g, ' ')) || 'anon', date: sessionDate, session: $('len').value, block: b + 1, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
       congruence: congruence(tr.image, tr.sound), response: resp,
       correct: tr.image === 'none' ? (forced ? 'NA' : (resp === 'neither' ? 1 : 0)) : (resp === tr.image ? 1 : 0), rt_ms: rt
     });
@@ -525,7 +526,9 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
   async function runSession() {
     aborted = false; data = [];
     { const id = ($('pid').value.trim().replace(/[^A-Za-z0-9_-]+/g, '') || 'anon'), d = new Date(), z = n => String(n).padStart(2, '0');
-      fileName = `${id}_${$('len').value}_${d.getFullYear()}${z(d.getMonth() + 1)}${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}.csv`; }
+      const day = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`, clock = `${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`;
+      sessionDate = `${day} ${clock}`;
+      fileName = `PriorMatching_${id}_${day}_${clock.replace(/:/g, '-')}.csv`; }
     getAudio();
     for (const lv of LEVELS) { const v = parseFloat($('nz-' + lv).value); if (!isNaN(v) && v >= 0) NOISE[lv] = v; }
     const plan = PLAN[$('len').value], reps = plan.sets;
@@ -577,18 +580,22 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 
   /* ---------- results ---------- */
   const pct = (k, n) => n ? Math.round(100 * k / n) + '%' : '–';
-  const COLS = ['participant', 'session', 'block', 'noise_level', 'noise_sigma', 'resp_mode', 'trial', 'image', 'exemplar', 'sound', 'congruence', 'response', 'correct', 'rt_ms'];
+  const COLS = ['subject', 'date', 'session', 'block', 'noise_level', 'noise_sigma', 'resp_mode', 'trial', 'image', 'exemplar', 'sound', 'congruence', 'response', 'correct', 'rt_ms'];
   const buildCsv = () => [COLS.join(',')].concat(data.map(d => COLS.map(c => d[c]).join(','))).join('\n');
-  let fileName = 'data.csv', savedOnce = false;
+  let fileName = 'data.csv', sessionDate = '', savedOnce = false;
   /* Saves to data/ through serve.py (POST /save). Without the server, the final save downloads the file instead. */
   async function saveCsv(final) {
     if (!data.length) return;
     const csv = buildCsv();
     try {
-      const r = await fetch('save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ filename: fileName, csv }) });
+      const r = await fetch('save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ filename: fileName, csv, final: !!final }) });
       if (!r.ok) throw new Error('save failed');
       savedOnce = true;
-      if (final) $('copy-msg').textContent = 'Saved to the data folder as ' + fileName + '.';
+      if (final) {
+        const j = await r.json();
+        $('copy-msg').textContent = j.uploaded ? 'Saved as ' + fileName + ' and uploaded to GitHub (' + j.uploaded + ').'
+          : 'Saved as ' + fileName + ' in the data folder, but NOT uploaded to GitHub (' + j.error + '). Upload it later: stop the server (Ctrl+C), run python3 serve.py --upload.';
+      }
     } catch (e) {
       if (final) {
         try {
@@ -625,7 +632,6 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       bar.innerHTML = `<span>${label} noise</span><div class="track"><div class="fill" style="width:${w}%"></div></div><span class="v">${pct(fc, conf.length)}</span>`;
       bars.appendChild(bar);
     }
-    const cols = ['participant', 'session', 'block', 'noise_level', 'noise_sigma', 'resp_mode', 'trial', 'image', 'exemplar', 'sound', 'congruence', 'response', 'correct', 'rt_ms'];
     $('csv').value = buildCsv();
     $('copy-msg').textContent = '';
     show('results');
