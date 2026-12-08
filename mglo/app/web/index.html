@@ -311,7 +311,7 @@ function runTrial(condition, info) {
 // ---------- data ----------
 let audio, pictures = {}, sounds = {}, running = false, rows = [], fileName = "", savedPath = null, serverOk = true;
 const COLUMNS = ["participant", "block_order", "block", "block_name", "trial", "habituation", "condition", "sequence",
-                 "standard", "response", "rt_ms_from_stim3", "correct", "focus_lost"];
+                 "standard", "response", "rt_ms_from_stim3", "correct", "focus_lost", "date"];
 const toCsv = () => [COLUMNS.join(",")].concat(rows.map(r => COLUMNS.map(c => r[c] === null ? "" : r[c]).join(","))).join("\n") + "\n";
 function download(name, csv) {
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
@@ -319,6 +319,8 @@ function download(name, csv) {
 }
 const stamp = () => { const d = new Date(), p = x => String(x).padStart(2, "0");
   return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`; };
+const dateTime = () => { const d = new Date(), p = x => String(x).padStart(2, "0");   // local date and time, for the date column
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`; };
 
 let saving = Promise.resolve();
 function save() {   // after every trial: send the whole CSV to mGLO_task.py (relative address, so it also works behind a cloud proxy)
@@ -350,7 +352,7 @@ async function runSession(participant, blocks, scale) {
       rows.push({ participant, block_order: ib + 1, block, block_name: name, trial: it + 1, habituation: habituation ? "True" : "False",
                   condition, sequence: CONDITIONS[condition], standard: isStandard(condition) ? "True" : "False",
                   response: res.answer, rt_ms_from_stim3: Math.round(res.rt),
-                  correct: correct ? "True" : "False", focus_lost: res.focusLost ? "True" : "False" });
+                  correct: correct ? "True" : "False", focus_lost: res.focusLost ? "True" : "False", date: dateTime() });
       save();                                                // nothing is lost if the page closes
       draw({ dot: correct ? "rgb(0, 170, 0)" : "rgb(210, 0, 0)", chosen: res.answer, info });
       await wait(S.feedbackMs);

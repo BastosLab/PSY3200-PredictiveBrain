@@ -12,4 +12,4 @@ cat_meow_silas.ogg  "Meow.ogg", the cat Silas, by Dan Crosby. License: CC BY-SA 
                     https://commons.wikimedia.org/wiki/File:Meow.ogg
 
 The task itself uses copies of these files embedded in ../stimuli.js. If you replace a file here,
-stimuli.js has to be regenerated.
+regenerate stimuli.js with ../../make_stimuli_js.py (run "python3 make_stimuli_js.py" from mglo/app/).

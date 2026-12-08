@@ -12,6 +12,8 @@ them to GitHub at the end.
 
 - `mGLO_task.py` starts a small local web server, opens the browser and saves the CSV after every trial.
 - `web/index.html` is the task itself. `web/stimuli.js` holds the pictures and sounds, and `web/stimuli/` the
-  original files and their licenses.
+  original files and their licenses (`web/stimuli/CREDITS.txt`).
+- `make_stimuli_js.py` builds `web/stimuli.js` from the files in `web/stimuli/`. Run `python3 make_stimuli_js.py`
+  after replacing a file there (`--check` only checks that `web/stimuli.js` is up to date).
 
 See [`../README.md`](../README.md) for the task design, the options and the data columns.

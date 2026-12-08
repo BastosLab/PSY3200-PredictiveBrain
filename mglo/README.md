@@ -115,6 +115,7 @@ Each file has one row per trial:
 | rt_ms_from_stim3 | reaction time in ms from the third item's onset (for a missing item: from when it would have appeared) |
 | correct | True or False |
 | focus_lost | True if the participant switched to another window or tab during the trial |
+| date | local date and time the trial ended, `YYYY-MM-DD HH:MM:SS` |
 
 ## For an AI assistant (Claude Code) running this for a student
 
