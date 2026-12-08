@@ -1,0 +1,2 @@
+# Keep data files byte-for-byte as uploaded (no line-ending conversion on Windows)
+data/** -text

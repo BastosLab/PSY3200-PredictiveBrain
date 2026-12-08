@@ -94,13 +94,16 @@ def upload(path):
     local_sha = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()  # GitHub's SHA for this content
     for attempt in range(6):
         try:
-            sha = gh("api", f"repos/{REPO}/contents/{dest}?ref={BRANCH}", "--jq", ".sha").strip()
+            remote = json.loads(gh("api", f"repos/{REPO}/contents/{dest}?ref={BRANCH}"))
+            sha = remote["sha"]
         except UploadError as e:
             if "HTTP 404" not in str(e):
                 raise
-            sha = None
+            sha, remote = None, None
         if sha == local_sha:
             break
+        if remote and same_text(base64.b64decode(remote.get("content", "")), data):
+            break  # same file; only the line endings differ (git on Windows converts them)
         body = {"message": f"{PROJECT} data: {path.name}",
                 "content": base64.b64encode(data).decode(), "branch": BRANCH}
         if sha:
@@ -117,6 +120,10 @@ def upload(path):
         time.sleep((1 + random.random()) * (attempt + 1))  # someone uploaded at the same moment: retry
     mark_uploaded(rel)
     return dest
+
+
+def same_text(a, b):
+    return a.replace(b"\r\n", b"\n") == b.replace(b"\r\n", b"\n")
 
 
 def uploaded_set():
@@ -140,7 +147,7 @@ def upload_all():
     failed = 0
     for f in files:
         try:
-            print(f"Uploaded {f.name} -> {upload(f)}")
+            print(f"On GitHub: {f.name} -> {upload(f)}")
         except UploadError as e:
             failed += 1
             print(f"NOT uploaded {f.name}: {e}")
