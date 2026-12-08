@@ -18,6 +18,38 @@ mismatch more surprising than a missing sound?
 
 It is a human version of the monkey **mGLO** task (multisensory global-local oddball).
 
+## Hypotheses
+
+**Dependent measures.** Deviant detection is measured on deviant trials as accuracy (the proportion of J
+responses, `correct`) and as response time from the onset of the third item (`rt_ms_from_stim3`, correct trials
+only). Habituation trials are excluded from all analyses. Each measure is averaged per participant and condition,
+and conditions are compared within subjects with paired t-tests (two-tailed, α = .05).
+
+**H1: Prediction errors summate across modalities.** If visual and auditory predictions are generated and
+violated independently, a deviant that violates both modalities should produce a larger prediction error than a
+deviant that violates only one. In the audiovisual blocks (1 and 2), bimodal substitutions (block 1: cat+meow;
+block 2: dog+bark) are therefore predicted to be detected with higher accuracy and shorter response times than
+unimodal substitutions (block 1: dog+meow and cat+bark; block 2: cat+bark and dog+meow, averaged).
+
+**H2: Substitutions are more salient than omissions.** A substitution delivers sensory input that contradicts the
+prediction, whereas an omission violates the prediction with no input at all. Substitutions are therefore
+predicted to be detected with higher accuracy and shorter response times than omissions of the same modality:
+
+- in the unimodal blocks (3–6), the swapped stimulus vs *nothing*;
+- in the audiovisual blocks, a swapped sound vs a missing sound (block 1: dog+meow vs dog only; block 2:
+  cat+bark vs cat only) and a swapped picture vs a missing picture (block 1: cat+bark vs bark only; block 2:
+  dog+meow vs meow only).
+
+A null result, with omissions detected as readily as substitutions, would indicate a strong top-down prediction
+that does not depend on contradicting sensory input.
+
+**H3: Visual input generates an auditory prediction.** If the brain binds the picture and the sound into a single
+multisensory expectation, the visual stimulus should itself predict the sound. An omitted sound accompanied by
+the expected picture (block 1: dog only; block 2: cat only) is therefore predicted to be detected with higher
+accuracy and shorter response times than an omitted sound in the auditory-only blocks (block 5 or 6: *nothing*).
+In both comparisons the deviant differs from its standard only by the absent sound, so the physical change is
+held constant and any difference reflects the predictive context.
+
 ## What a participant does
 
 Each trial shows a dog or cat **picture** and/or plays a **bark** or **meow**, three times in a row. Each item is
