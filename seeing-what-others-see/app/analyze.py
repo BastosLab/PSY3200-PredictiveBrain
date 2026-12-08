@@ -307,6 +307,10 @@ def main():
     os.makedirs(a.out, exist_ok=True)
 
     d, q = load(a.folder, a.include_test)
+    if d.empty:
+        sys.exit("No real participants found in " + a.folder + ". Rows whose participant code starts with TEST, AUTO_ or SIM, "
+                 "and people who chose to remove their data, are left out on purpose. Add exported real sessions "
+                 "(all_trials.csv and all_questions.csv) and run again, or add --include-test to look at test rows.")
     P = participant_table(d)
     P.to_csv(os.path.join(a.out, "participant_summary.csv"), index=False)
     L = []
