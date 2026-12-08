@@ -80,7 +80,7 @@ const CONFIG = {
 const AUTO = Q.get("auto") === "1";                  // test mode: the computer answers (files are named AUTO_...)
 if (AUTO && Q.get("endpoint")) CONFIG.endpoint = Q.get("endpoint");   // only in test mode
 if (AUTO) { CONFIG.fixationMs = 1; CONFIG.itiMs = 1; CONFIG.revealMs = 20; CONFIG.gapMs = 1; }
-const KEY_LABELS = {1: "definitely no", 2: "probably no", 3: "probably yes", 4: "definitely yes"};
+const KEY_LABELS = {1: "Confident No", 2: "Maybe No", 3: "Maybe Yes", 4: "Confident Yes"};
 const FIELDS = ["participant_id","modality","seed","version","n_blocks","block","trial_number","session_trial","trial_type",
   "condition","image_id","claimed_object","claimed_percent","probe","asked_object","response","yes","reaction_time_ms",
   "click_x","click_y","stat_shown","timestamp"];
@@ -190,6 +190,27 @@ async function idScreen() {
   S.rnd = mulberry32(S.seed);
 }
 
+const KEYBOARD_DEVICE = !(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+const HAND_SVG = '<svg viewBox="0 0 440 236" width="100%" style="max-width:440px;display:block;margin:6px auto 14px" role="img" aria-label="Left hand resting on keys 1 to 4: little finger on 1, ring finger on 2, middle finger on 3, index finger on 4">'
+  + '<rect x="22" y="2" width="396" height="44" rx="22" fill="#3a3a3a" stroke="#777"/>'
+  + [[60, 62], [160, 76], [260, 82], [360, 70]].map(f => '<rect x="' + (f[0] - 17) + '" y="30" width="34" height="' + (f[1] + 44) + '" rx="17" fill="#4a4a4a" stroke="#888"/>').join("")
+  + [60, 160, 260, 360].map((x, i) => '<rect x="' + (x - 36) + '" y="118" width="72" height="52" rx="8" fill="#1f1f1f" stroke="#aaa" stroke-width="2"/>'
+      + '<text x="' + x + '" y="154" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">' + (i + 1) + '</text>'
+      + '<text x="' + x + '" y="190" text-anchor="middle" font-size="14" fill="#cfd8e3">' + ["little finger", "ring finger", "middle finger", "index finger"][i] + '</text>'
+      + '<text x="' + x + '" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#8fc4ff">' + ["Confident No", "Maybe No", "Maybe Yes", "Confident Yes"][i] + '</text>').join("")
+  + '<text x="220" y="230" text-anchor="middle" font-size="12" fill="#999">Left hand, seen from above, on the number keys at the top of the keyboard</text></svg>';
+const HAND_HTML = KEYBOARD_DEVICE
+  ? '<p><b>Hand position.</b> Please keep your <b>left hand</b> resting on the number keys <b>1 to 4</b> in the top row of the keyboard (not the number pad) for the whole experiment: little finger on 1, ring finger on 2, middle finger on 3, index finger on 4. Keep your hand there so you can answer without looking down at the keyboard.</p>' + HAND_SVG
+  : '<p class="muted">On a phone or tablet, tap the answer buttons under the image.</p>';
+function clickOrSpace(sel) {
+  return new Promise(res => {
+    const done = () => { document.removeEventListener("keydown", onKey); res(); };
+    function onKey(e) { if (e.code === "Space") { e.preventDefault(); done(); } }
+    document.addEventListener("keydown", onKey);
+    $(sel).addEventListener("click", done, {once: true});
+  });
+}
+
 async function instructionScreen() {
   screen(html`
     <h2>Instructions</h2>
@@ -197,11 +218,11 @@ async function instructionScreen() {
     <p>Some patterns have an object you can find, and some may not. Answer honestly, based on what you see.</p>
     <p>Answer with the number keys <b>1 to 4</b> (or click a button):</p>
     <table class="mini"><tr><th>1</th><th>2</th><th>3</th><th>4</th></tr>
-    <tr><td>definitely no</td><td>probably no</td><td>probably yes</td><td>definitely yes</td></tr></table>
+    <tr><td>Confident No</td><td>Maybe No</td><td>Maybe Yes</td><td>Confident Yes</td></tr></table>${HAND_HTML}
     <p>Between sets of patterns you will see a short message on screen for a few seconds. Read it, then the next set starts by itself. In that next set, a short note under an image may repeat what earlier participants said about it.</p>
     <p>Work at your own speed, but go with your first impression. There are ${CONFIG.nBlocks} rounds. Please sit about an arm's length from the screen and do not zoom the page.</p>
-    <button class="main" id="go">Start</button>`);
-  await waitClick("#go");
+    <button class="main" id="go">Start experiment</button>${KEYBOARD_DEVICE ? '<p class="muted">or press the Space bar</p>' : ""}`);
+  await clickOrSpace("#go");
 }
 
 function preload(urls, onProgress) {

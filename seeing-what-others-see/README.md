@@ -17,7 +17,7 @@ Full plain-language write-up: [Experiment_Summary.docx](Experiment_Summary.docx)
 - 8 rounds. Each of 4 objects (cat, bicycle, umbrella, bird) is asked about in 2 rounds.
 - Each round: 12 "before" trials, a 3-second message screen, then the same 12 trials again ("after"). 25 rows per round, 200 per session, about 10 minutes.
 - The 12 trials per phase: 4 on the message image, 4 on control no-object images (no message), 4 on real-object photos turned black and white.
-- Ratings 1 to 4 (definitely no to definitely yes); 3 and 4 count as yes. Reaction time is recorded.
+- Ratings 1 to 4 (Confident No to Confident Yes); 3 and 4 count as yes. Reaction time is recorded.
 - The message percentage comes in four levels (about 15%, 40%, 65%, 90%). Every no-object image has one fixed percentage that all participants see. After the message, that percentage is shown as a note under the image on the message-image trials in the "after" phase.
 
 ## Hypotheses
