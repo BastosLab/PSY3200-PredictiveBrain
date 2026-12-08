@@ -5,14 +5,14 @@ window.STIMULI = {
   "width": 960,
   "height": 320,
   "sources": {
-    "ba": "Ba.mov",
-    "ga": "Ga.mov",
-    "la": "La.mov",
-    "pa": "Qi.mov",
-    "ni": "Ni.mov",
-    "nu": "Nu.mov",
-    "qi": "IMG_6346.mov",
-    "qu": "Qu.mov"
+    "ba": "ba.mov",
+    "ga": "ga.mov",
+    "la": "la.mov",
+    "pa": "pa.mov",
+    "ni": "ni.mov",
+    "nu": "nu.mov",
+    "qi": "qi.mov",
+    "qu": "qu.mov"
   },
   "raw_onsets_s": {
     "ba": 1.075,

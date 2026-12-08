@@ -14,10 +14,16 @@ Per syllable pair (block) we make 4 trial types:
   AV match    x2 (A1V1, A2V2)
   AV mismatch x2 (A1V2 = "McGurk" direction from the table, A2V1 = reverse)
 
-Usage:
-  py tools/build_stimuli.py --ffmpeg PATH_TO_FFMPEG [--src C:/Users/.../Downloads]
+The original recordings are in tools/raw_recordings/ (one .mov per syllable,
+recorded on an iPhone, named after the syllable spoken).
 
-Writes stimuli/*.mp4, stimuli/stimuli.json and stimuli/onset_check.png.
+Usage (from the app/ folder; needs numpy, scipy, matplotlib and ffmpeg):
+  py tools/build_stimuli.py                     # ffmpeg found on PATH or via imageio-ffmpeg
+  py tools/build_stimuli.py --ffmpeg PATH_TO_FFMPEG
+  (no ffmpeg?  py -m pip install imageio-ffmpeg)
+
+Writes stimuli/*.mp4, stimuli/stimuli.json, stimuli/stimuli.js and
+stimuli/onset_check.png.
 """
 import argparse
 import json
@@ -32,18 +38,8 @@ DUR = 1.60       # total clip length in seconds
 W, H = 960, 320  # output frame size
 FPS = 30
 
-# syllable -> raw file in --src.  NOTE: the file named "Qi.mov" shows the speaker
-# saying "pa" (lip closure); IMG_6346.mov shows "qi" (spread lips).
-SOURCES = {
-    "ba": "Ba.mov",
-    "ga": "Ga.mov",
-    "la": "La.mov",
-    "pa": "Qi.mov",
-    "ni": "Ni.mov",
-    "nu": "Nu.mov",
-    "qi": "IMG_6346.mov",
-    "qu": "Qu.mov",
-}
+# syllable -> raw file in --src (tools/raw_recordings/)
+SOURCES = {s: f"{s}.mov" for s in ["ba", "ga", "la", "pa", "ni", "nu", "qi", "qu"]}
 
 # Blocks: (pair id, language, syllable 1, syllable 2). Pairing 3 in the design
 # table is audio = syllable 1 with video = syllable 2.
@@ -141,13 +137,26 @@ def encode(ff, out, video_src=None, v_start=0.0, wav=None):
     subprocess.run(cmd, check=True)
 
 
+def find_ffmpeg():
+    import shutil
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        raise SystemExit("ffmpeg not found. Install it (py -m pip install imageio-ffmpeg) "
+                         "or pass --ffmpeg PATH_TO_FFMPEG.")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ffmpeg", required=True)
-    ap.add_argument("--src", default=str(Path.home() / "Downloads"))
+    ap.add_argument("--ffmpeg", default=None, help="path to ffmpeg (default: PATH, then imageio-ffmpeg)")
+    ap.add_argument("--src", default=str(Path(__file__).resolve().parent / "raw_recordings"))
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "stimuli"))
     args = ap.parse_args()
-    ff, src, out = args.ffmpeg, Path(args.src), Path(args.out)
+    ff, src, out = args.ffmpeg or find_ffmpeg(), Path(args.src), Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     tmp = out / "_wav"
     tmp.mkdir(exist_ok=True)

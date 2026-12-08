@@ -1,0 +1,6 @@
+# Data files are uploaded straight to GitHub by run_experiment.py;
+# ignoring them here keeps git pull from clashing with those uploads.
+data/**/*.csv
+data/**/*.part
+data/.uploaded
+__pycache__/

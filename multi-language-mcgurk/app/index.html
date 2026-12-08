@@ -128,6 +128,7 @@
 <div class="screen" id="s-end">
   <h1 id="endTitle">Finished — thank you!</h1>
   <p id="endMsg">Your responses have been saved as a CSV file in your Downloads folder.</p>
+  <p id="uploadMsg" style="font-weight:600"></p>
   <button class="secondary" id="againBtn">Download the data again</button>
 </div>
 
@@ -229,7 +230,7 @@ function buildSession(info){
 }
 
 /* ------------------------------------------------------------------ data */
-const COLS = ["participant_id","native_language","mandarin_ability","session_start","block_order",
+const COLS = ["subject","date","native_language","mandarin_ability","session_start","block_order",
   "block","block_pair","block_language","trial_in_block","trial_overall","condition","subtype",
   "audio_syllable","video_syllable","stimulus_file","left_option","right_option",
   "response","response_side","rt_ms","response_matches_audio","response_matches_video",
@@ -258,7 +259,7 @@ async function postSave(sess, complete, final){
     body: JSON.stringify({ name, csv: csv(sess.rows), final: !!final,
                            remove: complete ? fileName(sess, false) : null }) });
   if(!r.ok) throw new Error(await r.text());
-  return name;
+  return Object.assign({ name }, await r.json());
 }
 function download(sess){
   const name = fileName(sess, sess.finished);
@@ -351,7 +352,7 @@ async function runTrial(block, t, ti, overall){
   if(session.finished) return false;
   const resp = side === "left" ? block.left : block.right;
   session.rows.push({
-    participant_id: session.id, native_language: session.native_language,
+    subject: session.id, date: session.session_start.slice(0, 10), native_language: session.native_language,
     mandarin_ability: session.mandarin, session_start: session.session_start,
     block_order: session.block_order, block: block.index, block_pair: block.pair,
     block_language: block.language, trial_in_block: ti, trial_overall: overall,
@@ -401,19 +402,34 @@ async function finish(complete){
   keyWaiter = null;
   $("progress").textContent = "";
   if(!complete){ $("endTitle").textContent = "Study stopped"; }
-  let where = "";
+  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  $("endMsg").textContent = "Saving and uploading the data… please wait.";
+  $("uploadMsg").textContent = "";
+  $("againBtn").style.display = "none";
+  show("s-end");
+  let res = null;
   if(SERVER){
-    try { lastName = await serverSave(session, complete, true); where = "the project's data folder"; }
+    try { res = await serverSave(session, complete, true); lastName = res.name; }
     catch(e){ console.error(e); }
   }
-  if(!where){
+  if(res){
+    $("endMsg").textContent = `Your responses (${session.rows.length} trials) were saved in the project's data folder as ${lastName}.`;
+    if(res.uploaded){
+      $("uploadMsg").textContent = "Uploaded to GitHub ✓  You can close this window.";
+      $("uploadMsg").style.color = "#7fd17f";
+    } else {
+      $("uploadMsg").textContent = `Not uploaded to GitHub: ${res.error}. The file is safe on this computer. ` +
+        "To upload it later, run:  py run_experiment.py --upload  (macOS: python3 run_experiment.py --upload)";
+      $("uploadMsg").style.color = "#f0a35e";
+    }
+  } else {
     session.finished = complete; lastName = download(session); session.finished = true;
-    where = "your Downloads folder";
+    $("endMsg").textContent = `Your responses (${session.rows.length} trials) were saved to your Downloads folder as ${lastName}.`;
+    $("uploadMsg").textContent = "Not uploaded to GitHub: start the experiment with run_experiment.py to save into data/ and upload automatically.";
+    $("uploadMsg").style.color = "#f0a35e";
+    $("againBtn").style.display = "";
   }
   localStorage.removeItem(STORE);
-  $("endMsg").textContent = `Your responses (${session.rows.length} trials) were saved to ${where} as ${lastName}.`;
-  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
-  show("s-end");
 }
 
 /* ------------------------------------------------------------------ screens */
