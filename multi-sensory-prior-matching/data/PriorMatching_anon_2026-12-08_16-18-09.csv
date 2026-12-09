@@ -1,7 +1,0 @@
-subject,date,session,block,noise_level,noise_sigma,resp_mode,trial,image,exemplar,sound,congruence,response,correct,rt_ms
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,1,none,NA,speech,noise-only,ball,NA,1955
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,2,ball,2,bounce,congruent,ball,1,1140
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,3,face,13,bounce,conflict,face,1,1377
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,4,none,NA,bounce,noise-only,face,NA,2405
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,5,face,2,speech,congruent,face,1,1073
-anon,2026-12-08 16:18:09,full,1,medium,0.25,face_ball,6,ball,11,bounce,congruent,ball,1,626
