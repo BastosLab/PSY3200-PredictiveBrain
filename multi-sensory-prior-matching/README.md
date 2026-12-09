@@ -51,7 +51,7 @@ The app opens in your browser and saves one CSV per session into `data/` (named 
 and, when the session ends, uploads it to `multi-sensory-prior-matching/data/` on branch `final-multi-sensory-prior-matching`
 with the GitHub CLI (`gh`; sign in first with `gh auth login`, check with `python3 serve.py --check`).
 If the upload fails the file stays in `data/`; send it later with `python3 serve.py --upload`. Details are in [`app/README.md`](app/README.md).
-Use participant codes (P01, P02, ...), never real names.
+The app requires the participant's name before it starts (it goes in the file name and the `subject` column). Test runs go in `data/test/`.
 
 ## Data columns
 

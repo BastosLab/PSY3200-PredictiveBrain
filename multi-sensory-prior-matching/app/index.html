@@ -99,7 +99,8 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
         <span><kbd>&larr;</kbd> Face</span><span><kbd>&rarr;</kbd> Ball</span><span>Blocks start by themselves after a short rest (or press <kbd>Space</kbd> to start sooner)</span>
       </div>
       <div class="row">
-        <label class="field" for="pid">Participant code (e.g. P01; no real names)<input id="pid" type="text" maxlength="40" placeholder="e.g. P01"></label>
+        <label class="field" for="pid">Participant name (required)<input id="pid" type="text" maxlength="40" placeholder="e.g. Jade Noh" autocomplete="off" required></label>
+        <span class="note" id="pid-msg" style="color:#b3261e" hidden>Please enter your name (letters or numbers) before you begin.</span>
       </div>
       <details id="researcher"><summary>Researcher settings (participants can skip this)</summary>
       <div style="display:flex;flex-direction:column;gap:14px;margin-top:12px">
@@ -550,15 +551,17 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
       return;
     }
     data.push({
-      subject: ($('pid').value.trim().replace(/,/g, ' ')) || 'anon', date: sessionDate, session: $('len').value, block: b + 1, block_label: spec.label, block_mix: spec.mix, block_type: spec.type, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
+      subject: $('pid').value.trim().replace(/,/g, ' '), date: sessionDate, session: $('len').value, block: b + 1, block_label: spec.label, block_mix: spec.mix, block_type: spec.type, noise_level: level, noise_sigma: NOISE[level], resp_mode: forced ? 'face_ball' : 'face_neither_ball', trial: i + 1, image: tr.image, exemplar: tr.image === 'none' ? 'NA' : variant + 1, sound: tr.sound,
       congruence: congruence(tr.image, tr.sound), response: resp,
       correct: tr.image === 'none' ? (forced ? 'NA' : (resp === 'neither' ? 1 : 0)) : (resp === tr.image ? 1 : 0), rt_ms: rt
     });
   }
 
   async function runSession() {
+    if (!$('pid').value.trim().replace(/[^A-Za-z0-9_-]+/g, '')) { $('pid-msg').hidden = false; $('pid').focus(); return; }
+    $('pid-msg').hidden = true;
     aborted = false; data = [];
-    { const id = ($('pid').value.trim().replace(/[^A-Za-z0-9_-]+/g, '') || 'anon'), d = new Date(), z = n => String(n).padStart(2, '0');
+    { const id = $('pid').value.trim().replace(/[^A-Za-z0-9_-]+/g, ''), d = new Date(), z = n => String(n).padStart(2, '0');
       const day = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`, clock = `${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`;
       sessionDate = `${day} ${clock}`;
       fileName = `PriorMatching_${id}_${day}_${clock.replace(/:/g, '-')}.csv`; }

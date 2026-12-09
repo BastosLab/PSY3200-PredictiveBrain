@@ -21,7 +21,7 @@ Opening `index.html` directly also works, but then the data are downloaded as a 
 and you must move it into `data/` yourself.
 
 Settings for the researcher are under **Researcher settings** on the start screen, or in the link:
-`?session=pilot` (3 blocks), `?session=full` (15 blocks), `&order=up`, `&practice=0`, `&catch=0`, `&pid=P01`.
+`?session=pilot` (3 blocks), `?session=full` (15 blocks), `&order=up`, `&practice=0`, `&catch=0`, `&pid=JadeNoh`.
 
 ## Files
 
