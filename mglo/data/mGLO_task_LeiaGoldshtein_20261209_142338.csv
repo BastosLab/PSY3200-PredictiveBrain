@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+LeiaGoldshtein,1,5,Bark only,1,True,21,X X X,True,same,672,True,False,2026-12-09 14:23:56
+LeiaGoldshtein,1,5,Bark only,2,True,21,X X X,True,same,1490,True,False,2026-12-09 14:24:01
+LeiaGoldshtein,1,5,Bark only,3,True,21,X X X,True,same,550,True,False,2026-12-09 14:24:04
+LeiaGoldshtein,1,5,Bark only,4,True,21,X X X,True,same,410,True,False,2026-12-09 14:24:08
+LeiaGoldshtein,1,5,Bark only,5,True,21,X X X,True,same,1076,True,False,2026-12-09 14:24:12
+LeiaGoldshtein,1,5,Bark only,6,True,21,X X X,True,same,1503,True,False,2026-12-09 14:24:17
+LeiaGoldshtein,1,5,Bark only,7,True,21,X X X,True,same,426,True,False,2026-12-09 14:24:20
+LeiaGoldshtein,1,5,Bark only,8,True,21,X X X,True,same,694,True,False,2026-12-09 14:24:24
+LeiaGoldshtein,1,5,Bark only,9,True,21,X X X,True,same,376,True,False,2026-12-09 14:24:27
+LeiaGoldshtein,1,5,Bark only,10,True,21,X X X,True,same,483,True,False,2026-12-09 14:24:31
+LeiaGoldshtein,1,5,Bark only,11,True,21,X X X,True,same,419,True,False,2026-12-09 14:24:34
+LeiaGoldshtein,1,5,Bark only,12,True,21,X X X,True,same,443,True,False,2026-12-09 14:24:38
+LeiaGoldshtein,1,5,Bark only,13,True,21,X X X,True,same,516,True,False,2026-12-09 14:24:41
+LeiaGoldshtein,1,5,Bark only,14,True,21,X X X,True,same,343,True,False,2026-12-09 14:24:45
+LeiaGoldshtein,1,5,Bark only,15,True,21,X X X,True,same,369,True,False,2026-12-09 14:24:48
+LeiaGoldshtein,1,5,Bark only,16,True,21,X X X,True,same,314,True,False,2026-12-09 14:24:52
+LeiaGoldshtein,1,5,Bark only,17,True,21,X X X,True,same,409,True,False,2026-12-09 14:24:55
+LeiaGoldshtein,1,5,Bark only,18,True,21,X X X,True,same,408,True,False,2026-12-09 14:24:59
+LeiaGoldshtein,1,5,Bark only,19,True,21,X X X,True,same,1253,True,False,2026-12-09 14:25:03
+LeiaGoldshtein,1,5,Bark only,20,True,21,X X X,True,same,992,True,False,2026-12-09 14:25:07
+LeiaGoldshtein,1,5,Bark only,21,False,23,X X O,False,different,1919,True,False,2026-12-09 14:25:12
+LeiaGoldshtein,1,5,Bark only,22,False,21,X X X,True,same,804,True,False,2026-12-09 14:25:16
+LeiaGoldshtein,1,5,Bark only,23,False,21,X X X,True,same,743,True,False,2026-12-09 14:25:20
+LeiaGoldshtein,1,5,Bark only,24,False,22,X X Y,False,different,776,True,False,2026-12-09 14:25:23
+LeiaGoldshtein,1,5,Bark only,25,False,22,X X Y,False,different,864,True,False,2026-12-09 14:25:27
+LeiaGoldshtein,1,5,Bark only,26,False,21,X X X,True,same,526,True,False,2026-12-09 14:25:31
+LeiaGoldshtein,1,5,Bark only,27,False,21,X X X,True,same,542,True,False,2026-12-09 14:25:35
+LeiaGoldshtein,1,5,Bark only,28,False,22,X X Y,False,different,498,True,False,2026-12-09 14:25:38
+LeiaGoldshtein,1,5,Bark only,29,False,22,X X Y,False,different,642,True,False,2026-12-09 14:25:42
+LeiaGoldshtein,1,5,Bark only,30,False,21,X X X,True,same,627,True,False,2026-12-09 14:25:46
+LeiaGoldshtein,1,5,Bark only,31,False,23,X X O,False,different,783,True,False,2026-12-09 14:25:49
+LeiaGoldshtein,1,5,Bark only,32,False,23,X X O,False,different,500,True,False,2026-12-09 14:25:53
+LeiaGoldshtein,1,5,Bark only,33,False,23,X X O,False,different,469,True,False,2026-12-09 14:25:56
+LeiaGoldshtein,1,5,Bark only,34,False,21,X X X,True,same,743,True,False,2026-12-09 14:26:00
+LeiaGoldshtein,1,5,Bark only,35,False,21,X X X,True,same,693,True,False,2026-12-09 14:26:04
+LeiaGoldshtein,1,5,Bark only,36,False,21,X X X,True,same,679,True,False,2026-12-09 14:26:08
+LeiaGoldshtein,1,5,Bark only,37,False,21,X X X,True,same,593,True,False,2026-12-09 14:26:11
+LeiaGoldshtein,1,5,Bark only,38,False,21,X X X,True,same,593,True,False,2026-12-09 14:26:15
+LeiaGoldshtein,1,5,Bark only,39,False,22,X X Y,False,different,514,True,False,2026-12-09 14:26:19
+LeiaGoldshtein,1,5,Bark only,40,False,21,X X X,True,same,625,True,False,2026-12-09 14:26:22
+LeiaGoldshtein,1,5,Bark only,41,False,23,X X O,False,different,626,True,False,2026-12-09 14:26:26
+LeiaGoldshtein,1,5,Bark only,42,False,23,X X O,False,different,360,True,False,2026-12-09 14:26:29
+LeiaGoldshtein,1,5,Bark only,43,False,22,X X Y,False,different,411,True,False,2026-12-09 14:26:33
+LeiaGoldshtein,1,5,Bark only,44,False,21,X X X,True,same,1024,True,False,2026-12-09 14:26:37
+LeiaGoldshtein,1,5,Bark only,45,False,23,X X O,False,same,380,False,False,2026-12-09 14:26:41
+LeiaGoldshtein,1,5,Bark only,46,False,21,X X X,True,same,692,True,False,2026-12-09 14:26:44
+LeiaGoldshtein,1,5,Bark only,47,False,22,X X Y,False,different,777,True,False,2026-12-09 14:26:48
+LeiaGoldshtein,1,5,Bark only,48,False,21,X X X,True,same,976,True,False,2026-12-09 14:26:52
+LeiaGoldshtein,1,5,Bark only,49,False,21,X X X,True,same,626,True,False,2026-12-09 14:26:56
+LeiaGoldshtein,1,5,Bark only,50,False,22,X X Y,False,different,563,True,False,2026-12-09 14:26:59
+LeiaGoldshtein,1,5,Bark only,51,False,21,X X X,True,same,952,True,False,2026-12-09 14:27:03
+LeiaGoldshtein,1,5,Bark only,52,False,22,X X Y,False,different,495,True,False,2026-12-09 14:27:07
+LeiaGoldshtein,1,5,Bark only,53,False,21,X X X,True,same,1101,True,False,2026-12-09 14:27:11
+LeiaGoldshtein,1,5,Bark only,54,False,21,X X X,True,same,613,True,False,2026-12-09 14:27:15
+LeiaGoldshtein,1,5,Bark only,55,False,21,X X X,True,same,526,True,False,2026-12-09 14:27:18
+LeiaGoldshtein,1,5,Bark only,56,False,21,X X X,True,same,481,True,False,2026-12-09 14:27:22
+LeiaGoldshtein,1,5,Bark only,57,False,21,X X X,True,same,501,True,False,2026-12-09 14:27:26
+LeiaGoldshtein,1,5,Bark only,58,False,23,X X O,False,different,459,True,False,2026-12-09 14:27:29
+LeiaGoldshtein,1,5,Bark only,59,False,21,X X X,True,same,543,True,False,2026-12-09 14:27:33
+LeiaGoldshtein,1,5,Bark only,60,False,21,X X X,True,same,531,True,False,2026-12-09 14:27:36
+LeiaGoldshtein,1,5,Bark only,61,False,23,X X O,False,different,452,True,False,2026-12-09 14:27:40
+LeiaGoldshtein,1,5,Bark only,62,False,21,X X X,True,same,518,True,False,2026-12-09 14:27:43
+LeiaGoldshtein,1,5,Bark only,63,False,23,X X O,False,different,359,True,False,2026-12-09 14:27:47
+LeiaGoldshtein,1,5,Bark only,64,False,21,X X X,True,same,843,True,False,2026-12-09 14:27:51
+LeiaGoldshtein,1,5,Bark only,65,False,21,X X X,True,same,843,True,False,2026-12-09 14:27:55
+LeiaGoldshtein,1,5,Bark only,66,False,22,X X Y,False,different,659,True,False,2026-12-09 14:27:58
+LeiaGoldshtein,2,1,Dog + bark,1,True,1,AX AX AX,True,same,967,True,False,2026-12-09 14:28:12
+LeiaGoldshtein,2,1,Dog + bark,2,True,1,AX AX AX,True,same,930,True,False,2026-12-09 14:28:16
+LeiaGoldshtein,2,1,Dog + bark,3,True,1,AX AX AX,True,same,710,True,False,2026-12-09 14:28:20
+LeiaGoldshtein,2,1,Dog + bark,4,True,1,AX AX AX,True,same,682,True,False,2026-12-09 14:28:23
+LeiaGoldshtein,2,1,Dog + bark,5,True,1,AX AX AX,True,same,714,True,False,2026-12-09 14:28:27
+LeiaGoldshtein,2,1,Dog + bark,6,True,1,AX AX AX,True,same,712,True,False,2026-12-09 14:28:31
+LeiaGoldshtein,2,1,Dog + bark,7,True,1,AX AX AX,True,same,563,True,False,2026-12-09 14:28:34
+LeiaGoldshtein,2,1,Dog + bark,8,True,1,AX AX AX,True,same,351,True,False,2026-12-09 14:28:38
+LeiaGoldshtein,2,1,Dog + bark,9,True,1,AX AX AX,True,same,533,True,False,2026-12-09 14:28:41
+LeiaGoldshtein,2,1,Dog + bark,10,True,1,AX AX AX,True,same,593,True,False,2026-12-09 14:28:45
+LeiaGoldshtein,2,1,Dog + bark,11,True,1,AX AX AX,True,same,662,True,False,2026-12-09 14:28:49
+LeiaGoldshtein,2,1,Dog + bark,12,True,1,AX AX AX,True,same,684,True,False,2026-12-09 14:28:53
+LeiaGoldshtein,2,1,Dog + bark,13,True,1,AX AX AX,True,same,618,True,False,2026-12-09 14:28:56
+LeiaGoldshtein,2,1,Dog + bark,14,True,1,AX AX AX,True,same,702,True,False,2026-12-09 14:29:00
+LeiaGoldshtein,2,1,Dog + bark,15,True,1,AX AX AX,True,same,235,True,False,2026-12-09 14:29:03
+LeiaGoldshtein,2,1,Dog + bark,16,True,1,AX AX AX,True,same,529,True,False,2026-12-09 14:29:07
+LeiaGoldshtein,2,1,Dog + bark,17,True,1,AX AX AX,True,same,617,True,False,2026-12-09 14:29:11
+LeiaGoldshtein,2,1,Dog + bark,18,True,1,AX AX AX,True,same,632,True,False,2026-12-09 14:29:14
+LeiaGoldshtein,2,1,Dog + bark,19,True,1,AX AX AX,True,same,526,True,False,2026-12-09 14:29:18
+LeiaGoldshtein,2,1,Dog + bark,20,True,1,AX AX AX,True,same,792,True,False,2026-12-09 14:29:22
+LeiaGoldshtein,2,1,Dog + bark,21,False,3,AX AX BX,False,different,794,True,False,2026-12-09 14:29:26
+LeiaGoldshtein,2,1,Dog + bark,22,False,1,AX AX AX,True,same,861,True,False,2026-12-09 14:29:30
+LeiaGoldshtein,2,1,Dog + bark,23,False,11,AX AX OO,False,different,635,True,False,2026-12-09 14:29:33
+LeiaGoldshtein,2,1,Dog + bark,24,False,1,AX AX AX,True,same,777,True,False,2026-12-09 14:29:37
+LeiaGoldshtein,2,1,Dog + bark,25,False,1,AX AX AX,True,same,730,True,False,2026-12-09 14:29:41
+LeiaGoldshtein,2,1,Dog + bark,26,False,1,AX AX AX,True,same,726,True,False,2026-12-09 14:29:45
+LeiaGoldshtein,2,1,Dog + bark,27,False,2,AX AX AY,False,different,710,True,False,2026-12-09 14:29:49
+LeiaGoldshtein,2,1,Dog + bark,28,False,10,AX AX OX,False,different,809,True,False,2026-12-09 14:29:52
+LeiaGoldshtein,2,1,Dog + bark,29,False,4,AX AX BY,False,different,843,True,False,2026-12-09 14:29:56
+LeiaGoldshtein,2,1,Dog + bark,30,False,1,AX AX AX,True,same,810,True,False,2026-12-09 14:30:00
+LeiaGoldshtein,2,1,Dog + bark,31,False,11,AX AX OO,False,different,660,True,False,2026-12-09 14:30:04
+LeiaGoldshtein,2,1,Dog + bark,32,False,1,AX AX AX,True,same,850,True,False,2026-12-09 14:30:08
+LeiaGoldshtein,2,1,Dog + bark,33,False,10,AX AX OX,False,different,1042,True,False,2026-12-09 14:30:12
+LeiaGoldshtein,2,1,Dog + bark,34,False,1,AX AX AX,True,same,727,True,False,2026-12-09 14:30:16
+LeiaGoldshtein,2,1,Dog + bark,35,False,1,AX AX AX,True,same,1203,True,False,2026-12-09 14:30:20
+LeiaGoldshtein,2,1,Dog + bark,36,False,1,AX AX AX,True,same,659,True,False,2026-12-09 14:30:24
+LeiaGoldshtein,2,1,Dog + bark,37,False,9,AX AX AO,False,different,1009,True,False,2026-12-09 14:30:28
+LeiaGoldshtein,2,1,Dog + bark,38,False,1,AX AX AX,True,same,1016,True,False,2026-12-09 14:30:32
+LeiaGoldshtein,2,1,Dog + bark,39,False,3,AX AX BX,False,different,895,True,False,2026-12-09 14:30:36
+LeiaGoldshtein,2,1,Dog + bark,40,False,2,AX AX AY,False,different,695,True,False,2026-12-09 14:30:40
+LeiaGoldshtein,2,1,Dog + bark,41,False,1,AX AX AX,True,same,1392,True,False,2026-12-09 14:30:44
+LeiaGoldshtein,2,1,Dog + bark,42,False,1,AX AX AX,True,same,1042,True,False,2026-12-09 14:30:48
+LeiaGoldshtein,2,1,Dog + bark,43,False,1,AX AX AX,True,same,810,True,False,2026-12-09 14:30:52
+LeiaGoldshtein,2,1,Dog + bark,44,False,9,AX AX AO,False,different,861,True,False,2026-12-09 14:30:56
+LeiaGoldshtein,2,1,Dog + bark,45,False,1,AX AX AX,True,same,883,True,False,2026-12-09 14:31:00
+LeiaGoldshtein,2,1,Dog + bark,46,False,3,AX AX BX,False,different,797,True,False,2026-12-09 14:31:04
+LeiaGoldshtein,2,1,Dog + bark,47,False,1,AX AX AX,True,same,983,True,False,2026-12-09 14:31:08
+LeiaGoldshtein,2,1,Dog + bark,48,False,10,AX AX OX,False,different,569,True,False,2026-12-09 14:31:11
+LeiaGoldshtein,2,1,Dog + bark,49,False,1,AX AX AX,True,same,1327,True,False,2026-12-09 14:31:16
+LeiaGoldshtein,2,1,Dog + bark,50,False,1,AX AX AX,True,same,750,True,False,2026-12-09 14:31:20
+LeiaGoldshtein,2,1,Dog + bark,51,False,3,AX AX BX,False,different,744,True,False,2026-12-09 14:31:23
+LeiaGoldshtein,2,1,Dog + bark,52,False,1,AX AX AX,True,same,794,True,False,2026-12-09 14:31:27
+LeiaGoldshtein,2,1,Dog + bark,53,False,1,AX AX AX,True,same,646,True,False,2026-12-09 14:31:31
+LeiaGoldshtein,2,1,Dog + bark,54,False,1,AX AX AX,True,same,626,True,False,2026-12-09 14:31:35
+LeiaGoldshtein,2,1,Dog + bark,55,False,4,AX AX BY,False,different,708,True,False,2026-12-09 14:31:39
+LeiaGoldshtein,2,1,Dog + bark,56,False,1,AX AX AX,True,same,745,True,False,2026-12-09 14:31:42
+LeiaGoldshtein,2,1,Dog + bark,57,False,1,AX AX AX,True,same,699,True,False,2026-12-09 14:31:46
+LeiaGoldshtein,2,1,Dog + bark,58,False,1,AX AX AX,True,same,658,True,False,2026-12-09 14:31:50
+LeiaGoldshtein,2,1,Dog + bark,59,False,1,AX AX AX,True,same,614,True,False,2026-12-09 14:31:54
+LeiaGoldshtein,2,1,Dog + bark,60,False,1,AX AX AX,True,same,714,True,False,2026-12-09 14:31:57
+LeiaGoldshtein,2,1,Dog + bark,61,False,1,AX AX AX,True,same,610,True,False,2026-12-09 14:32:01
+LeiaGoldshtein,2,1,Dog + bark,62,False,1,AX AX AX,True,same,659,True,False,2026-12-09 14:32:05
+LeiaGoldshtein,2,1,Dog + bark,63,False,1,AX AX AX,True,same,775,True,False,2026-12-09 14:32:09
+LeiaGoldshtein,2,1,Dog + bark,64,False,11,AX AX OO,False,different,509,True,False,2026-12-09 14:32:12
+LeiaGoldshtein,2,1,Dog + bark,65,False,11,AX AX OO,False,different,534,True,False,2026-12-09 14:32:16
+LeiaGoldshtein,2,1,Dog + bark,66,False,1,AX AX AX,True,same,1169,True,False,2026-12-09 14:32:20
+LeiaGoldshtein,2,1,Dog + bark,67,False,1,AX AX AX,True,same,775,True,False,2026-12-09 14:32:24
+LeiaGoldshtein,2,1,Dog + bark,68,False,1,AX AX AX,True,same,775,True,False,2026-12-09 14:32:28
+LeiaGoldshtein,2,1,Dog + bark,69,False,1,AX AX AX,True,same,577,True,False,2026-12-09 14:32:31
+LeiaGoldshtein,2,1,Dog + bark,70,False,1,AX AX AX,True,same,693,True,False,2026-12-09 14:32:35
+LeiaGoldshtein,2,1,Dog + bark,71,False,1,AX AX AX,True,same,776,True,False,2026-12-09 14:32:39
+LeiaGoldshtein,2,1,Dog + bark,72,False,1,AX AX AX,True,same,694,True,False,2026-12-09 14:32:43
+LeiaGoldshtein,2,1,Dog + bark,73,False,1,AX AX AX,True,same,842,True,False,2026-12-09 14:32:46
+LeiaGoldshtein,2,1,Dog + bark,74,False,1,AX AX AX,True,same,1030,True,False,2026-12-09 14:32:51
+LeiaGoldshtein,2,1,Dog + bark,75,False,1,AX AX AX,True,same,692,True,False,2026-12-09 14:32:54
+LeiaGoldshtein,2,1,Dog + bark,76,False,1,AX AX AX,True,same,976,True,False,2026-12-09 14:32:58
+LeiaGoldshtein,2,1,Dog + bark,77,False,1,AX AX AX,True,same,1124,True,False,2026-12-09 14:33:03
+LeiaGoldshtein,2,1,Dog + bark,78,False,1,AX AX AX,True,same,731,True,False,2026-12-09 14:33:06
+LeiaGoldshtein,2,1,Dog + bark,79,False,2,AX AX AY,False,different,963,True,False,2026-12-09 14:33:10
+LeiaGoldshtein,2,1,Dog + bark,80,False,4,AX AX BY,False,different,664,True,False,2026-12-09 14:33:14
+LeiaGoldshtein,2,1,Dog + bark,81,False,2,AX AX AY,False,different,959,True,False,2026-12-09 14:33:18
+LeiaGoldshtein,2,1,Dog + bark,82,False,1,AX AX AX,True,same,809,True,False,2026-12-09 14:33:22
+LeiaGoldshtein,2,1,Dog + bark,83,False,1,AX AX AX,True,same,759,True,False,2026-12-09 14:33:26
+LeiaGoldshtein,2,1,Dog + bark,84,False,1,AX AX AX,True,same,776,True,False,2026-12-09 14:33:30
+LeiaGoldshtein,2,1,Dog + bark,85,False,2,AX AX AY,False,different,632,True,False,2026-12-09 14:33:33
+LeiaGoldshtein,2,1,Dog + bark,86,False,1,AX AX AX,True,same,725,True,False,2026-12-09 14:33:37
+LeiaGoldshtein,2,1,Dog + bark,87,False,1,AX AX AX,True,same,698,True,False,2026-12-09 14:33:41
+LeiaGoldshtein,2,1,Dog + bark,88,False,1,AX AX AX,True,same,894,True,False,2026-12-09 14:33:45
+LeiaGoldshtein,2,1,Dog + bark,89,False,1,AX AX AX,True,same,776,True,False,2026-12-09 14:33:49
+LeiaGoldshtein,2,1,Dog + bark,90,False,1,AX AX AX,True,same,752,True,False,2026-12-09 14:33:53
+LeiaGoldshtein,2,1,Dog + bark,91,False,1,AX AX AX,True,same,725,True,False,2026-12-09 14:33:56
+LeiaGoldshtein,2,1,Dog + bark,92,False,1,AX AX AX,True,same,646,True,False,2026-12-09 14:34:00
+LeiaGoldshtein,2,1,Dog + bark,93,False,4,AX AX BY,False,different,519,True,False,2026-12-09 14:34:04
+LeiaGoldshtein,2,1,Dog + bark,94,False,1,AX AX AX,True,same,696,True,False,2026-12-09 14:34:07
+LeiaGoldshtein,2,1,Dog + bark,95,False,10,AX AX OX,False,different,626,True,False,2026-12-09 14:34:11
+LeiaGoldshtein,2,1,Dog + bark,96,False,1,AX AX AX,True,same,748,True,False,2026-12-09 14:34:15
+LeiaGoldshtein,2,1,Dog + bark,97,False,1,AX AX AX,True,same,1309,True,False,2026-12-09 14:34:19
+LeiaGoldshtein,2,1,Dog + bark,98,False,1,AX AX AX,True,same,1451,True,False,2026-12-09 14:34:24
+LeiaGoldshtein,2,1,Dog + bark,99,False,4,AX AX BY,False,different,444,True,False,2026-12-09 14:34:27
+LeiaGoldshtein,2,1,Dog + bark,100,False,1,AX AX AX,True,same,563,True,False,2026-12-09 14:34:31
+LeiaGoldshtein,2,1,Dog + bark,101,False,1,AX AX AX,True,same,610,True,False,2026-12-09 14:34:35
+LeiaGoldshtein,2,1,Dog + bark,102,False,11,AX AX OO,False,different,393,True,False,2026-12-09 14:34:38
+LeiaGoldshtein,2,1,Dog + bark,103,False,1,AX AX AX,True,same,778,True,False,2026-12-09 14:34:42
+LeiaGoldshtein,2,1,Dog + bark,104,False,1,AX AX AX,True,same,1049,True,False,2026-12-09 14:34:46
+LeiaGoldshtein,2,1,Dog + bark,105,False,1,AX AX AX,True,same,668,True,False,2026-12-09 14:34:50
+LeiaGoldshtein,2,1,Dog + bark,106,False,3,AX AX BX,False,different,651,True,False,2026-12-09 14:34:53
+LeiaGoldshtein,2,1,Dog + bark,107,False,1,AX AX AX,True,same,842,True,False,2026-12-09 14:34:57
+LeiaGoldshtein,2,1,Dog + bark,108,False,1,AX AX AX,True,same,958,True,False,2026-12-09 14:35:01
+LeiaGoldshtein,2,1,Dog + bark,109,False,1,AX AX AX,True,same,469,True,False,2026-12-09 14:35:05
+LeiaGoldshtein,2,1,Dog + bark,110,False,1,AX AX AX,True,same,429,True,False,2026-12-09 14:35:08
+LeiaGoldshtein,2,1,Dog + bark,111,False,1,AX AX AX,True,same,342,True,False,2026-12-09 14:35:12
+LeiaGoldshtein,2,1,Dog + bark,112,False,4,AX AX BY,False,different,408,True,False,2026-12-09 14:35:15
+LeiaGoldshtein,2,1,Dog + bark,113,False,1,AX AX AX,True,same,459,True,False,2026-12-09 14:35:19
+LeiaGoldshtein,2,1,Dog + bark,114,False,4,AX AX BY,False,different,347,True,False,2026-12-09 14:35:22
+LeiaGoldshtein,2,1,Dog + bark,115,False,1,AX AX AX,True,same,562,True,False,2026-12-09 14:35:26
+LeiaGoldshtein,2,1,Dog + bark,116,False,10,AX AX OX,False,different,410,True,False,2026-12-09 14:35:29
+LeiaGoldshtein,2,1,Dog + bark,117,False,11,AX AX OO,False,different,367,True,False,2026-12-09 14:35:33
+LeiaGoldshtein,2,1,Dog + bark,118,False,1,AX AX AX,True,same,409,True,False,2026-12-09 14:35:36
+LeiaGoldshtein,2,1,Dog + bark,119,False,10,AX AX OX,False,different,427,True,False,2026-12-09 14:35:40
+LeiaGoldshtein,2,1,Dog + bark,120,False,10,AX AX OX,False,different,408,True,False,2026-12-09 14:35:43
+LeiaGoldshtein,2,1,Dog + bark,121,False,9,AX AX AO,False,different,993,True,False,2026-12-09 14:35:47
+LeiaGoldshtein,2,1,Dog + bark,122,False,1,AX AX AX,True,same,1292,True,False,2026-12-09 14:35:52
+LeiaGoldshtein,2,1,Dog + bark,123,False,1,AX AX AX,True,same,793,True,False,2026-12-09 14:35:56
+LeiaGoldshtein,2,1,Dog + bark,124,False,1,AX AX AX,True,same,684,True,False,2026-12-09 14:35:59
+LeiaGoldshtein,2,1,Dog + bark,125,False,4,AX AX BY,False,different,517,True,False,2026-12-09 14:36:03
+LeiaGoldshtein,2,1,Dog + bark,126,False,1,AX AX AX,True,same,781,True,False,2026-12-09 14:36:07
+LeiaGoldshtein,2,1,Dog + bark,127,False,1,AX AX AX,True,same,681,True,False,2026-12-09 14:36:10
+LeiaGoldshtein,2,1,Dog + bark,128,False,2,AX AX AY,False,same,626,False,False,2026-12-09 14:36:14
+LeiaGoldshtein,2,1,Dog + bark,129,False,1,AX AX AX,True,same,802,True,False,2026-12-09 14:36:18
+LeiaGoldshtein,2,1,Dog + bark,130,False,1,AX AX AX,True,same,568,True,False,2026-12-09 14:36:22
+LeiaGoldshtein,2,1,Dog + bark,131,False,1,AX AX AX,True,same,685,True,False,2026-12-09 14:36:25
+LeiaGoldshtein,2,1,Dog + bark,132,False,10,AX AX OX,False,different,609,True,False,2026-12-09 14:36:29
+LeiaGoldshtein,2,1,Dog + bark,133,False,1,AX AX AX,True,same,769,True,False,2026-12-09 14:36:33
+LeiaGoldshtein,2,1,Dog + bark,134,False,1,AX AX AX,True,same,783,True,False,2026-12-09 14:36:37
+LeiaGoldshtein,2,1,Dog + bark,135,False,1,AX AX AX,True,same,475,True,False,2026-12-09 14:36:40
+LeiaGoldshtein,2,1,Dog + bark,136,False,1,AX AX AX,True,same,700,True,False,2026-12-09 14:36:44
+LeiaGoldshtein,2,1,Dog + bark,137,False,3,AX AX BX,False,different,609,True,False,2026-12-09 14:36:48
+LeiaGoldshtein,2,1,Dog + bark,138,False,3,AX AX BX,False,different,652,True,False,2026-12-09 14:36:51
+LeiaGoldshtein,2,1,Dog + bark,139,False,1,AX AX AX,True,same,725,True,False,2026-12-09 14:36:55
+LeiaGoldshtein,2,1,Dog + bark,140,False,9,AX AX AO,False,different,807,True,False,2026-12-09 14:36:59
+LeiaGoldshtein,2,1,Dog + bark,141,False,11,AX AX OO,False,different,444,True,False,2026-12-09 14:37:03
+LeiaGoldshtein,2,1,Dog + bark,142,False,1,AX AX AX,True,same,1024,True,False,2026-12-09 14:37:07
+LeiaGoldshtein,2,1,Dog + bark,143,False,9,AX AX AO,False,different,469,True,False,2026-12-09 14:37:10
+LeiaGoldshtein,2,1,Dog + bark,144,False,1,AX AX AX,True,same,575,True,False,2026-12-09 14:37:14
+LeiaGoldshtein,2,1,Dog + bark,145,False,2,AX AX AY,False,different,896,True,False,2026-12-09 14:37:18
+LeiaGoldshtein,2,1,Dog + bark,146,False,1,AX AX AX,True,different,935,False,False,2026-12-09 14:37:22
+LeiaGoldshtein,2,1,Dog + bark,147,False,1,AX AX AX,True,same,675,True,False,2026-12-09 14:37:26
+LeiaGoldshtein,2,1,Dog + bark,148,False,11,AX AX OO,False,different,435,True,False,2026-12-09 14:37:29
+LeiaGoldshtein,2,1,Dog + bark,149,False,1,AX AX AX,True,same,460,True,False,2026-12-09 14:37:33
+LeiaGoldshtein,2,1,Dog + bark,150,False,1,AX AX AX,True,same,485,True,False,2026-12-09 14:37:36
+LeiaGoldshtein,2,1,Dog + bark,151,False,11,AX AX OO,False,different,409,True,False,2026-12-09 14:37:40
+LeiaGoldshtein,2,1,Dog + bark,152,False,1,AX AX AX,True,same,493,True,False,2026-12-09 14:37:43
+LeiaGoldshtein,2,1,Dog + bark,153,False,2,AX AX AY,False,different,632,True,False,2026-12-09 14:37:47
+LeiaGoldshtein,2,1,Dog + bark,154,False,1,AX AX AX,True,same,476,True,False,2026-12-09 14:37:50
+LeiaGoldshtein,2,1,Dog + bark,155,False,1,AX AX AX,True,same,475,True,False,2026-12-09 14:37:54
+LeiaGoldshtein,2,1,Dog + bark,156,False,1,AX AX AX,True,same,441,True,False,2026-12-09 14:37:57
+LeiaGoldshtein,2,1,Dog + bark,157,False,1,AX AX AX,True,same,764,True,False,2026-12-09 14:38:01
+LeiaGoldshtein,2,1,Dog + bark,158,False,1,AX AX AX,True,same,575,True,False,2026-12-09 14:38:05
+LeiaGoldshtein,2,1,Dog + bark,159,False,1,AX AX AX,True,same,617,True,False,2026-12-09 14:38:09
+LeiaGoldshtein,2,1,Dog + bark,160,False,1,AX AX AX,True,same,800,True,False,2026-12-09 14:38:12
+LeiaGoldshtein,2,1,Dog + bark,161,False,9,AX AX AO,False,same,736,False,False,2026-12-09 14:38:16
+LeiaGoldshtein,2,1,Dog + bark,162,False,3,AX AX BX,False,different,863,True,False,2026-12-09 14:38:20
+LeiaGoldshtein,2,1,Dog + bark,163,False,2,AX AX AY,False,different,576,True,False,2026-12-09 14:38:24
+LeiaGoldshtein,2,1,Dog + bark,164,False,1,AX AX AX,True,same,776,True,False,2026-12-09 14:38:28
+LeiaGoldshtein,2,1,Dog + bark,165,False,1,AX AX AX,True,same,595,True,False,2026-12-09 14:38:31
+LeiaGoldshtein,2,1,Dog + bark,166,False,1,AX AX AX,True,same,608,True,False,2026-12-09 14:38:35
+LeiaGoldshtein,2,1,Dog + bark,167,False,1,AX AX AX,True,same,500,True,False,2026-12-09 14:38:39
+LeiaGoldshtein,2,1,Dog + bark,168,False,1,AX AX AX,True,same,533,True,False,2026-12-09 14:38:42
+LeiaGoldshtein,2,1,Dog + bark,169,False,1,AX AX AX,True,same,442,True,False,2026-12-09 14:38:46
+LeiaGoldshtein,2,1,Dog + bark,170,False,1,AX AX AX,True,same,558,True,False,2026-12-09 14:38:49
+LeiaGoldshtein,2,1,Dog + bark,171,False,2,AX AX AY,False,different,434,True,False,2026-12-09 14:38:53
+LeiaGoldshtein,2,1,Dog + bark,172,False,1,AX AX AX,True,same,1528,True,False,2026-12-09 14:38:57
+LeiaGoldshtein,2,1,Dog + bark,173,False,1,AX AX AX,True,same,609,True,False,2026-12-09 14:39:01
+LeiaGoldshtein,2,1,Dog + bark,174,False,1,AX AX AX,True,same,491,True,False,2026-12-09 14:39:05
+LeiaGoldshtein,2,1,Dog + bark,175,False,1,AX AX AX,True,same,474,True,False,2026-12-09 14:39:08
+LeiaGoldshtein,2,1,Dog + bark,176,False,1,AX AX AX,True,same,475,True,False,2026-12-09 14:39:12
+LeiaGoldshtein,2,1,Dog + bark,177,False,3,AX AX BX,False,same,251,False,False,2026-12-09 14:39:15
+LeiaGoldshtein,2,1,Dog + bark,178,False,1,AX AX AX,True,same,452,True,False,2026-12-09 14:39:19
+LeiaGoldshtein,2,1,Dog + bark,179,False,4,AX AX BY,False,different,784,True,False,2026-12-09 14:39:22
+LeiaGoldshtein,2,1,Dog + bark,180,False,1,AX AX AX,True,same,576,True,False,2026-12-09 14:39:26
+LeiaGoldshtein,2,1,Dog + bark,181,False,9,AX AX AO,False,different,643,True,False,2026-12-09 14:39:30
+LeiaGoldshtein,2,1,Dog + bark,182,False,1,AX AX AX,True,same,629,True,False,2026-12-09 14:39:33
+LeiaGoldshtein,2,1,Dog + bark,183,False,1,AX AX AX,True,same,650,True,False,2026-12-09 14:39:37
+LeiaGoldshtein,2,1,Dog + bark,184,False,10,AX AX OX,False,different,626,True,False,2026-12-09 14:39:41
+LeiaGoldshtein,2,1,Dog + bark,185,False,9,AX AX AO,False,different,443,True,False,2026-12-09 14:39:44
+LeiaGoldshtein,2,1,Dog + bark,186,False,1,AX AX AX,True,different,1031,False,False,2026-12-09 14:39:49
+LeiaGoldshtein,2,1,Dog + bark,187,False,9,AX AX AO,False,different,749,True,False,2026-12-09 14:39:52
+LeiaGoldshtein,2,1,Dog + bark,188,False,1,AX AX AX,True,same,546,True,False,2026-12-09 14:39:56
+LeiaGoldshtein,2,1,Dog + bark,189,False,9,AX AX AO,False,different,562,True,False,2026-12-09 14:40:00
+LeiaGoldshtein,2,1,Dog + bark,190,False,1,AX AX AX,True,same,601,True,False,2026-12-09 14:40:03
+LeiaGoldshtein,2,1,Dog + bark,191,False,1,AX AX AX,True,same,342,True,False,2026-12-09 14:40:07
+LeiaGoldshtein,2,1,Dog + bark,192,False,10,AX AX OX,False,different,475,True,False,2026-12-09 14:40:10
+LeiaGoldshtein,2,1,Dog + bark,193,False,3,AX AX BX,False,different,1436,True,False,2026-12-09 14:40:15
+LeiaGoldshtein,2,1,Dog + bark,194,False,11,AX AX OO,False,different,408,True,False,2026-12-09 14:40:18
+LeiaGoldshtein,2,1,Dog + bark,195,False,1,AX AX AX,True,same,531,True,False,2026-12-09 14:40:22
+LeiaGoldshtein,2,1,Dog + bark,196,False,1,AX AX AX,True,same,567,True,False,2026-12-09 14:40:25
+LeiaGoldshtein,2,1,Dog + bark,197,False,1,AX AX AX,True,same,499,True,False,2026-12-09 14:40:29
+LeiaGoldshtein,2,1,Dog + bark,198,False,1,AX AX AX,True,same,425,True,False,2026-12-09 14:40:32
+LeiaGoldshtein,2,1,Dog + bark,199,False,4,AX AX BY,False,different,344,True,False,2026-12-09 14:40:36
+LeiaGoldshtein,2,1,Dog + bark,200,False,1,AX AX AX,True,same,415,True,False,2026-12-09 14:40:39
+LeiaGoldshtein,3,6,Meow only,1,True,24,Y Y Y,True,same,628,True,False,2026-12-09 14:41:16
+LeiaGoldshtein,3,6,Meow only,2,True,24,Y Y Y,True,same,506,True,False,2026-12-09 14:41:19
+LeiaGoldshtein,3,6,Meow only,3,True,24,Y Y Y,True,same,725,True,False,2026-12-09 14:41:23
+LeiaGoldshtein,3,6,Meow only,4,True,24,Y Y Y,True,same,434,True,False,2026-12-09 14:41:27
+LeiaGoldshtein,3,6,Meow only,5,True,24,Y Y Y,True,same,525,True,False,2026-12-09 14:41:30
+LeiaGoldshtein,3,6,Meow only,6,True,24,Y Y Y,True,same,205,True,False,2026-12-09 14:41:33
+LeiaGoldshtein,3,6,Meow only,7,True,24,Y Y Y,True,same,319,True,False,2026-12-09 14:41:37
+LeiaGoldshtein,3,6,Meow only,8,True,24,Y Y Y,True,same,225,True,False,2026-12-09 14:41:40
+LeiaGoldshtein,3,6,Meow only,9,True,24,Y Y Y,True,same,241,True,False,2026-12-09 14:41:43
+LeiaGoldshtein,3,6,Meow only,10,True,24,Y Y Y,True,same,199,True,False,2026-12-09 14:41:47
+LeiaGoldshtein,3,6,Meow only,11,True,24,Y Y Y,True,same,314,True,False,2026-12-09 14:41:50
+LeiaGoldshtein,3,6,Meow only,12,True,24,Y Y Y,True,same,357,True,False,2026-12-09 14:41:53
+LeiaGoldshtein,3,6,Meow only,13,True,24,Y Y Y,True,same,284,True,False,2026-12-09 14:41:57
+LeiaGoldshtein,3,6,Meow only,14,True,24,Y Y Y,True,same,395,True,False,2026-12-09 14:42:00
+LeiaGoldshtein,3,6,Meow only,15,True,24,Y Y Y,True,same,484,True,False,2026-12-09 14:42:04
+LeiaGoldshtein,3,6,Meow only,16,True,24,Y Y Y,True,same,189,True,False,2026-12-09 14:42:07
+LeiaGoldshtein,3,6,Meow only,17,True,24,Y Y Y,True,same,359,True,False,2026-12-09 14:42:11
+LeiaGoldshtein,3,6,Meow only,18,True,24,Y Y Y,True,same,509,True,False,2026-12-09 14:42:14
+LeiaGoldshtein,3,6,Meow only,19,True,24,Y Y Y,True,same,419,True,False,2026-12-09 14:42:18
+LeiaGoldshtein,3,6,Meow only,20,True,24,Y Y Y,True,same,384,True,False,2026-12-09 14:42:21
+LeiaGoldshtein,3,6,Meow only,21,False,24,Y Y Y,True,same,816,True,False,2026-12-09 14:42:25
+LeiaGoldshtein,3,6,Meow only,22,False,24,Y Y Y,True,same,660,True,False,2026-12-09 14:42:29
+LeiaGoldshtein,3,6,Meow only,23,False,24,Y Y Y,True,same,508,True,False,2026-12-09 14:42:32
+LeiaGoldshtein,3,6,Meow only,24,False,24,Y Y Y,True,same,592,True,False,2026-12-09 14:42:36
+LeiaGoldshtein,3,6,Meow only,25,False,24,Y Y Y,True,same,623,True,False,2026-12-09 14:42:40
+LeiaGoldshtein,3,6,Meow only,26,False,24,Y Y Y,True,same,449,True,False,2026-12-09 14:42:43
+LeiaGoldshtein,3,6,Meow only,27,False,24,Y Y Y,True,same,657,True,False,2026-12-09 14:42:47
+LeiaGoldshtein,3,6,Meow only,28,False,24,Y Y Y,True,same,677,True,False,2026-12-09 14:42:51
+LeiaGoldshtein,3,6,Meow only,29,False,25,Y Y X,False,different,557,True,False,2026-12-09 14:42:54
+LeiaGoldshtein,3,6,Meow only,30,False,26,Y Y O,False,different,559,True,False,2026-12-09 14:42:58
+LeiaGoldshtein,3,6,Meow only,31,False,26,Y Y O,False,different,463,True,False,2026-12-09 14:43:01
+LeiaGoldshtein,3,6,Meow only,32,False,24,Y Y Y,True,same,667,True,False,2026-12-09 14:43:05
+LeiaGoldshtein,3,6,Meow only,33,False,25,Y Y X,False,different,480,True,False,2026-12-09 14:43:09
+LeiaGoldshtein,3,6,Meow only,34,False,24,Y Y Y,True,same,545,True,False,2026-12-09 14:43:12
+LeiaGoldshtein,3,6,Meow only,35,False,24,Y Y Y,True,same,543,True,False,2026-12-09 14:43:16
+LeiaGoldshtein,3,6,Meow only,36,False,25,Y Y X,False,different,376,True,False,2026-12-09 14:43:19
+LeiaGoldshtein,3,6,Meow only,37,False,24,Y Y Y,True,same,516,True,False,2026-12-09 14:43:23
+LeiaGoldshtein,3,6,Meow only,38,False,24,Y Y Y,True,same,452,True,False,2026-12-09 14:43:26
+LeiaGoldshtein,3,6,Meow only,39,False,26,Y Y O,False,different,435,True,False,2026-12-09 14:43:30
+LeiaGoldshtein,3,6,Meow only,40,False,25,Y Y X,False,different,490,True,False,2026-12-09 14:43:33
+LeiaGoldshtein,3,6,Meow only,41,False,26,Y Y O,False,different,434,True,False,2026-12-09 14:43:37
+LeiaGoldshtein,3,6,Meow only,42,False,26,Y Y O,False,different,446,True,False,2026-12-09 14:43:40
+LeiaGoldshtein,3,6,Meow only,43,False,26,Y Y O,False,different,341,True,False,2026-12-09 14:43:44
+LeiaGoldshtein,3,6,Meow only,44,False,26,Y Y O,False,different,362,True,False,2026-12-09 14:43:47
+LeiaGoldshtein,3,6,Meow only,45,False,25,Y Y X,False,different,149,True,False,2026-12-09 14:43:50
+LeiaGoldshtein,3,6,Meow only,46,False,24,Y Y Y,True,same,625,True,False,2026-12-09 14:43:54
+LeiaGoldshtein,3,6,Meow only,47,False,25,Y Y X,False,different,458,True,False,2026-12-09 14:43:58
+LeiaGoldshtein,3,6,Meow only,48,False,24,Y Y Y,True,same,544,True,False,2026-12-09 14:44:01
+LeiaGoldshtein,3,6,Meow only,49,False,25,Y Y X,False,different,457,True,False,2026-12-09 14:44:05
+LeiaGoldshtein,3,6,Meow only,50,False,25,Y Y X,False,different,550,True,False,2026-12-09 14:44:08
+LeiaGoldshtein,3,6,Meow only,51,False,24,Y Y Y,True,same,826,True,False,2026-12-09 14:44:12
+LeiaGoldshtein,3,6,Meow only,52,False,24,Y Y Y,True,same,507,True,False,2026-12-09 14:44:16
+LeiaGoldshtein,3,6,Meow only,53,False,24,Y Y Y,True,same,601,True,False,2026-12-09 14:44:20
+LeiaGoldshtein,3,6,Meow only,54,False,24,Y Y Y,True,same,594,True,False,2026-12-09 14:44:23
+LeiaGoldshtein,3,6,Meow only,55,False,24,Y Y Y,True,same,525,True,False,2026-12-09 14:44:27
+LeiaGoldshtein,3,6,Meow only,56,False,26,Y Y O,False,different,824,True,False,2026-12-09 14:44:31
+LeiaGoldshtein,3,6,Meow only,57,False,26,Y Y O,False,different,352,True,False,2026-12-09 14:44:34
+LeiaGoldshtein,3,6,Meow only,58,False,24,Y Y Y,True,same,649,True,False,2026-12-09 14:44:38
+LeiaGoldshtein,3,6,Meow only,59,False,24,Y Y Y,True,same,557,True,False,2026-12-09 14:44:41
+LeiaGoldshtein,3,6,Meow only,60,False,25,Y Y X,False,different,534,True,False,2026-12-09 14:44:45
+LeiaGoldshtein,3,6,Meow only,61,False,24,Y Y Y,True,same,449,True,False,2026-12-09 14:44:49
+LeiaGoldshtein,3,6,Meow only,62,False,25,Y Y X,False,different,374,True,False,2026-12-09 14:44:52
+LeiaGoldshtein,3,6,Meow only,63,False,24,Y Y Y,True,same,624,True,False,2026-12-09 14:44:56
+LeiaGoldshtein,3,6,Meow only,64,False,26,Y Y O,False,different,718,True,False,2026-12-09 14:45:00
+LeiaGoldshtein,3,6,Meow only,65,False,24,Y Y Y,True,same,641,True,False,2026-12-09 14:45:03
+LeiaGoldshtein,3,6,Meow only,66,False,24,Y Y Y,True,same,500,True,False,2026-12-09 14:45:07
+LeiaGoldshtein,4,3,Dog picture only,1,True,15,A A A,True,same,308,True,False,2026-12-09 14:45:16
+LeiaGoldshtein,4,3,Dog picture only,2,True,15,A A A,True,same,529,True,False,2026-12-09 14:45:20
+LeiaGoldshtein,4,3,Dog picture only,3,True,15,A A A,True,same,429,True,False,2026-12-09 14:45:24
+LeiaGoldshtein,4,3,Dog picture only,4,True,15,A A A,True,same,364,True,False,2026-12-09 14:45:27
+LeiaGoldshtein,4,3,Dog picture only,5,True,15,A A A,True,same,283,True,False,2026-12-09 14:45:30
+LeiaGoldshtein,4,3,Dog picture only,6,True,15,A A A,True,same,458,True,False,2026-12-09 14:45:34
+LeiaGoldshtein,4,3,Dog picture only,7,True,15,A A A,True,same,1519,True,False,2026-12-09 14:45:38
+LeiaGoldshtein,4,3,Dog picture only,8,True,15,A A A,True,same,1690,True,False,2026-12-09 14:45:43
+LeiaGoldshtein,4,3,Dog picture only,9,True,15,A A A,True,same,666,True,False,2026-12-09 14:45:47
+LeiaGoldshtein,4,3,Dog picture only,10,True,15,A A A,True,same,675,True,False,2026-12-09 14:45:51
+LeiaGoldshtein,4,3,Dog picture only,11,True,15,A A A,True,same,1628,True,False,2026-12-09 14:45:55
+LeiaGoldshtein,4,3,Dog picture only,12,True,15,A A A,True,same,218,True,False,2026-12-09 14:45:59
+LeiaGoldshtein,4,3,Dog picture only,13,True,15,A A A,True,same,2047,True,False,2026-12-09 14:46:04
+LeiaGoldshtein,4,3,Dog picture only,14,True,15,A A A,True,same,460,True,False,2026-12-09 14:46:07
+LeiaGoldshtein,4,3,Dog picture only,15,True,15,A A A,True,same,1658,True,False,2026-12-09 14:46:12
+LeiaGoldshtein,4,3,Dog picture only,16,True,15,A A A,True,same,931,True,False,2026-12-09 14:46:16
+LeiaGoldshtein,4,3,Dog picture only,17,True,15,A A A,True,same,361,True,False,2026-12-09 14:46:19
+LeiaGoldshtein,4,3,Dog picture only,18,True,15,A A A,True,same,485,True,False,2026-12-09 14:46:23
+LeiaGoldshtein,4,3,Dog picture only,19,True,15,A A A,True,same,487,True,False,2026-12-09 14:46:27
+LeiaGoldshtein,4,3,Dog picture only,20,True,15,A A A,True,same,274,True,False,2026-12-09 14:46:30
+LeiaGoldshtein,4,3,Dog picture only,21,False,15,A A A,True,same,558,True,False,2026-12-09 14:46:34
+LeiaGoldshtein,4,3,Dog picture only,22,False,15,A A A,True,same,608,True,False,2026-12-09 14:46:37
+LeiaGoldshtein,4,3,Dog picture only,23,False,15,A A A,True,same,1373,True,False,2026-12-09 14:46:42
+LeiaGoldshtein,4,3,Dog picture only,24,False,15,A A A,True,same,1007,True,False,2026-12-09 14:46:46
+LeiaGoldshtein,4,3,Dog picture only,25,False,16,A A B,False,different,760,True,False,2026-12-09 14:46:50
+LeiaGoldshtein,4,3,Dog picture only,26,False,16,A A B,False,different,866,True,False,2026-12-09 14:46:53
+LeiaGoldshtein,4,3,Dog picture only,27,False,15,A A A,True,same,580,True,False,2026-12-09 14:46:57
+LeiaGoldshtein,4,3,Dog picture only,28,False,15,A A A,True,same,1219,True,False,2026-12-09 14:47:01
+LeiaGoldshtein,4,3,Dog picture only,29,False,17,A A O,False,different,501,True,False,2026-12-09 14:47:05
+LeiaGoldshtein,4,3,Dog picture only,30,False,15,A A A,True,same,581,True,False,2026-12-09 14:47:09
+LeiaGoldshtein,4,3,Dog picture only,31,False,16,A A B,False,different,507,True,False,2026-12-09 14:47:12
+LeiaGoldshtein,4,3,Dog picture only,32,False,15,A A A,True,same,597,True,False,2026-12-09 14:47:16
+LeiaGoldshtein,4,3,Dog picture only,33,False,16,A A B,False,different,678,True,False,2026-12-09 14:47:20
+LeiaGoldshtein,4,3,Dog picture only,34,False,15,A A A,True,same,663,True,False,2026-12-09 14:47:23
+LeiaGoldshtein,4,3,Dog picture only,35,False,15,A A A,True,same,1125,True,False,2026-12-09 14:47:28
+LeiaGoldshtein,4,3,Dog picture only,36,False,15,A A A,True,same,442,True,False,2026-12-09 14:47:31
+LeiaGoldshtein,4,3,Dog picture only,37,False,15,A A A,True,same,449,True,False,2026-12-09 14:47:35
+LeiaGoldshtein,4,3,Dog picture only,38,False,16,A A B,False,different,844,True,False,2026-12-09 14:47:39
+LeiaGoldshtein,4,3,Dog picture only,39,False,16,A A B,False,different,674,True,False,2026-12-09 14:47:42
+LeiaGoldshtein,4,3,Dog picture only,40,False,15,A A A,True,different,391,False,False,2026-12-09 14:47:46
+LeiaGoldshtein,4,3,Dog picture only,41,False,15,A A A,True,same,1395,True,False,2026-12-09 14:47:50
+LeiaGoldshtein,4,3,Dog picture only,42,False,15,A A A,True,same,1457,True,False,2026-12-09 14:47:55
+LeiaGoldshtein,4,3,Dog picture only,43,False,16,A A B,False,different,685,True,False,2026-12-09 14:47:58
+LeiaGoldshtein,4,3,Dog picture only,44,False,16,A A B,False,different,607,True,False,2026-12-09 14:48:02
+LeiaGoldshtein,4,3,Dog picture only,45,False,15,A A A,True,same,743,True,False,2026-12-09 14:48:06
+LeiaGoldshtein,4,3,Dog picture only,46,False,15,A A A,True,same,626,True,False,2026-12-09 14:48:10
+LeiaGoldshtein,4,3,Dog picture only,47,False,17,A A O,False,same,796,False,False,2026-12-09 14:48:13
+LeiaGoldshtein,4,3,Dog picture only,48,False,17,A A O,False,different,446,True,False,2026-12-09 14:48:17
+LeiaGoldshtein,4,3,Dog picture only,49,False,17,A A O,False,different,411,True,False,2026-12-09 14:48:20
+LeiaGoldshtein,4,3,Dog picture only,50,False,15,A A A,True,same,524,True,False,2026-12-09 14:48:24
+LeiaGoldshtein,4,3,Dog picture only,51,False,15,A A A,True,same,576,True,False,2026-12-09 14:48:28
+LeiaGoldshtein,4,3,Dog picture only,52,False,15,A A A,True,same,1391,True,False,2026-12-09 14:48:32
+LeiaGoldshtein,4,3,Dog picture only,53,False,15,A A A,True,same,677,True,False,2026-12-09 14:48:36
+LeiaGoldshtein,4,3,Dog picture only,54,False,17,A A O,False,different,397,True,False,2026-12-09 14:48:39
+LeiaGoldshtein,4,3,Dog picture only,55,False,15,A A A,True,same,1258,True,False,2026-12-09 14:48:44
+LeiaGoldshtein,4,3,Dog picture only,56,False,17,A A O,False,different,445,True,False,2026-12-09 14:48:47
+LeiaGoldshtein,4,3,Dog picture only,57,False,16,A A B,False,different,831,True,False,2026-12-09 14:48:51
+LeiaGoldshtein,4,3,Dog picture only,58,False,15,A A A,True,same,990,True,False,2026-12-09 14:48:55
+LeiaGoldshtein,4,3,Dog picture only,59,False,15,A A A,True,same,598,True,False,2026-12-09 14:48:59
+LeiaGoldshtein,4,3,Dog picture only,60,False,17,A A O,False,different,465,True,False,2026-12-09 14:49:02
+LeiaGoldshtein,4,3,Dog picture only,61,False,17,A A O,False,different,990,True,False,2026-12-09 14:49:06
+LeiaGoldshtein,4,3,Dog picture only,62,False,16,A A B,False,different,574,True,False,2026-12-09 14:49:10
+LeiaGoldshtein,4,3,Dog picture only,63,False,17,A A O,False,different,558,True,False,2026-12-09 14:49:14
+LeiaGoldshtein,4,3,Dog picture only,64,False,17,A A O,False,different,407,True,False,2026-12-09 14:49:17
+LeiaGoldshtein,4,3,Dog picture only,65,False,15,A A A,True,same,593,True,False,2026-12-09 14:49:21
+LeiaGoldshtein,4,3,Dog picture only,66,False,15,A A A,True,same,912,True,False,2026-12-09 14:49:25
+LeiaGoldshtein,5,2,Cat + meow,1,True,5,BY BY BY,True,same,572,True,False,2026-12-09 14:49:35
+LeiaGoldshtein,5,2,Cat + meow,2,True,5,BY BY BY,True,same,481,True,False,2026-12-09 14:49:38
+LeiaGoldshtein,5,2,Cat + meow,3,True,5,BY BY BY,True,same,308,True,False,2026-12-09 14:49:42
+LeiaGoldshtein,5,2,Cat + meow,4,True,5,BY BY BY,True,same,356,True,False,2026-12-09 14:49:45
+LeiaGoldshtein,5,2,Cat + meow,5,True,5,BY BY BY,True,same,431,True,False,2026-12-09 14:49:49
+LeiaGoldshtein,5,2,Cat + meow,6,True,5,BY BY BY,True,same,15,True,False,2026-12-09 14:49:52
+LeiaGoldshtein,5,2,Cat + meow,7,True,5,BY BY BY,True,same,981,True,False,2026-12-09 14:49:56
+LeiaGoldshtein,5,2,Cat + meow,8,True,5,BY BY BY,True,same,515,True,False,2026-12-09 14:49:59
+LeiaGoldshtein,5,2,Cat + meow,9,True,5,BY BY BY,True,same,798,True,False,2026-12-09 14:50:03
+LeiaGoldshtein,5,2,Cat + meow,10,True,5,BY BY BY,True,same,1291,True,False,2026-12-09 14:50:08
+LeiaGoldshtein,5,2,Cat + meow,11,True,5,BY BY BY,True,same,893,True,False,2026-12-09 14:50:12
+LeiaGoldshtein,5,2,Cat + meow,12,True,5,BY BY BY,True,same,741,True,False,2026-12-09 14:50:15
+LeiaGoldshtein,5,2,Cat + meow,13,True,5,BY BY BY,True,same,497,True,False,2026-12-09 14:50:19
+LeiaGoldshtein,5,2,Cat + meow,14,True,5,BY BY BY,True,same,883,True,False,2026-12-09 14:50:23
+LeiaGoldshtein,5,2,Cat + meow,15,True,5,BY BY BY,True,same,673,True,False,2026-12-09 14:50:27
+LeiaGoldshtein,5,2,Cat + meow,16,True,5,BY BY BY,True,same,774,True,False,2026-12-09 14:50:30
+LeiaGoldshtein,5,2,Cat + meow,17,True,5,BY BY BY,True,same,1091,True,False,2026-12-09 14:50:35
+LeiaGoldshtein,5,2,Cat + meow,18,True,5,BY BY BY,True,same,758,True,False,2026-12-09 14:50:38
+LeiaGoldshtein,5,2,Cat + meow,19,True,5,BY BY BY,True,same,443,True,False,2026-12-09 14:50:42
+LeiaGoldshtein,5,2,Cat + meow,20,True,5,BY BY BY,True,same,641,True,False,2026-12-09 14:50:46
+LeiaGoldshtein,5,2,Cat + meow,21,False,5,BY BY BY,True,same,474,True,False,2026-12-09 14:50:49
+LeiaGoldshtein,5,2,Cat + meow,22,False,5,BY BY BY,True,same,731,True,False,2026-12-09 14:50:53
+LeiaGoldshtein,5,2,Cat + meow,23,False,5,BY BY BY,True,same,325,True,False,2026-12-09 14:50:56
+LeiaGoldshtein,5,2,Cat + meow,24,False,5,BY BY BY,True,same,290,True,False,2026-12-09 14:51:00
+LeiaGoldshtein,5,2,Cat + meow,25,False,5,BY BY BY,True,same,307,True,False,2026-12-09 14:51:03
+LeiaGoldshtein,5,2,Cat + meow,26,False,5,BY BY BY,True,same,516,True,False,2026-12-09 14:51:07
+LeiaGoldshtein,5,2,Cat + meow,27,False,5,BY BY BY,True,same,427,True,False,2026-12-09 14:51:10
+LeiaGoldshtein,5,2,Cat + meow,28,False,5,BY BY BY,True,same,577,True,False,2026-12-09 14:51:14
+LeiaGoldshtein,5,2,Cat + meow,29,False,5,BY BY BY,True,same,547,True,False,2026-12-09 14:51:17
+LeiaGoldshtein,5,2,Cat + meow,30,False,6,BY BY BX,False,different,534,True,False,2026-12-09 14:51:21
+LeiaGoldshtein,5,2,Cat + meow,31,False,5,BY BY BY,True,same,696,True,False,2026-12-09 14:51:25
+LeiaGoldshtein,5,2,Cat + meow,32,False,5,BY BY BY,True,same,567,True,False,2026-12-09 14:51:28
+LeiaGoldshtein,5,2,Cat + meow,33,False,14,BY BY OO,False,different,368,True,False,2026-12-09 14:51:32
+LeiaGoldshtein,5,2,Cat + meow,34,False,12,BY BY BO,False,different,573,True,False,2026-12-09 14:51:36
+LeiaGoldshtein,5,2,Cat + meow,35,False,5,BY BY BY,True,same,691,True,False,2026-12-09 14:51:39
+LeiaGoldshtein,5,2,Cat + meow,36,False,8,BY BY AX,False,different,397,True,False,2026-12-09 14:51:43
+LeiaGoldshtein,5,2,Cat + meow,37,False,6,BY BY BX,False,different,511,True,False,2026-12-09 14:51:46
+LeiaGoldshtein,5,2,Cat + meow,38,False,5,BY BY BY,True,same,723,True,False,2026-12-09 14:51:50
+LeiaGoldshtein,5,2,Cat + meow,39,False,5,BY BY BY,True,same,494,True,False,2026-12-09 14:51:54
+LeiaGoldshtein,5,2,Cat + meow,40,False,6,BY BY BX,False,different,413,True,False,2026-12-09 14:51:57
+LeiaGoldshtein,5,2,Cat + meow,41,False,5,BY BY BY,True,same,627,True,False,2026-12-09 14:52:01
+LeiaGoldshtein,5,2,Cat + meow,42,False,5,BY BY BY,True,same,682,True,False,2026-12-09 14:52:05
+LeiaGoldshtein,5,2,Cat + meow,43,False,5,BY BY BY,True,same,507,True,False,2026-12-09 14:52:08
+LeiaGoldshtein,5,2,Cat + meow,44,False,8,BY BY AX,False,different,425,True,False,2026-12-09 14:52:12
+LeiaGoldshtein,5,2,Cat + meow,45,False,6,BY BY BX,False,different,658,True,False,2026-12-09 14:52:15
+LeiaGoldshtein,5,2,Cat + meow,46,False,7,BY BY AY,False,different,496,True,False,2026-12-09 14:52:19
+LeiaGoldshtein,5,2,Cat + meow,47,False,14,BY BY OO,False,different,407,True,False,2026-12-09 14:52:22
+LeiaGoldshtein,5,2,Cat + meow,48,False,12,BY BY BO,False,different,591,True,False,2026-12-09 14:52:26
+LeiaGoldshtein,5,2,Cat + meow,49,False,5,BY BY BY,True,same,559,True,False,2026-12-09 14:52:30
+LeiaGoldshtein,5,2,Cat + meow,50,False,14,BY BY OO,False,different,362,True,False,2026-12-09 14:52:33
+LeiaGoldshtein,5,2,Cat + meow,51,False,13,BY BY OY,False,different,444,True,False,2026-12-09 14:52:37
+LeiaGoldshtein,5,2,Cat + meow,52,False,5,BY BY BY,True,same,671,True,False,2026-12-09 14:52:40
+LeiaGoldshtein,5,2,Cat + meow,53,False,5,BY BY BY,True,same,628,True,False,2026-12-09 14:52:44
+LeiaGoldshtein,5,2,Cat + meow,54,False,5,BY BY BY,True,same,533,True,False,2026-12-09 14:52:48
+LeiaGoldshtein,5,2,Cat + meow,55,False,13,BY BY OY,False,different,598,True,False,2026-12-09 14:52:51
+LeiaGoldshtein,5,2,Cat + meow,56,False,5,BY BY BY,True,same,525,True,False,2026-12-09 14:52:55
+LeiaGoldshtein,5,2,Cat + meow,57,False,5,BY BY BY,True,same,484,True,False,2026-12-09 14:52:58
+LeiaGoldshtein,5,2,Cat + meow,58,False,5,BY BY BY,True,same,468,True,False,2026-12-09 14:53:02
+LeiaGoldshtein,5,2,Cat + meow,59,False,5,BY BY BY,True,same,458,True,False,2026-12-09 14:53:06
+LeiaGoldshtein,5,2,Cat + meow,60,False,5,BY BY BY,True,same,390,True,False,2026-12-09 14:53:09
+LeiaGoldshtein,5,2,Cat + meow,61,False,5,BY BY BY,True,same,390,True,False,2026-12-09 14:53:12
+LeiaGoldshtein,5,2,Cat + meow,62,False,5,BY BY BY,True,same,374,True,False,2026-12-09 14:53:16
+LeiaGoldshtein,5,2,Cat + meow,63,False,5,BY BY BY,True,same,474,True,False,2026-12-09 14:53:19
+LeiaGoldshtein,5,2,Cat + meow,64,False,12,BY BY BO,False,same,388,False,False,2026-12-09 14:53:23
+LeiaGoldshtein,5,2,Cat + meow,65,False,5,BY BY BY,True,same,774,True,False,2026-12-09 14:53:27
+LeiaGoldshtein,5,2,Cat + meow,66,False,5,BY BY BY,True,same,474,True,False,2026-12-09 14:53:30
+LeiaGoldshtein,5,2,Cat + meow,67,False,5,BY BY BY,True,same,495,True,False,2026-12-09 14:53:34
+LeiaGoldshtein,5,2,Cat + meow,68,False,5,BY BY BY,True,same,459,True,False,2026-12-09 14:53:37
+LeiaGoldshtein,5,2,Cat + meow,69,False,7,BY BY AY,False,different,580,True,False,2026-12-09 14:53:41
+LeiaGoldshtein,5,2,Cat + meow,70,False,6,BY BY BX,False,different,477,True,False,2026-12-09 14:53:45
+LeiaGoldshtein,5,2,Cat + meow,71,False,12,BY BY BO,False,different,1608,True,False,2026-12-09 14:53:49
+LeiaGoldshtein,5,2,Cat + meow,72,False,8,BY BY AX,False,different,557,True,False,2026-12-09 14:53:53
+LeiaGoldshtein,5,2,Cat + meow,73,False,5,BY BY BY,True,same,624,True,False,2026-12-09 14:53:57
+LeiaGoldshtein,5,2,Cat + meow,74,False,5,BY BY BY,True,same,557,True,False,2026-12-09 14:54:00
+LeiaGoldshtein,5,2,Cat + meow,75,False,5,BY BY BY,True,same,579,True,False,2026-12-09 14:54:04
+LeiaGoldshtein,5,2,Cat + meow,76,False,5,BY BY BY,True,same,543,True,False,2026-12-09 14:54:07
+LeiaGoldshtein,5,2,Cat + meow,77,False,5,BY BY BY,True,same,531,True,False,2026-12-09 14:54:11
+LeiaGoldshtein,5,2,Cat + meow,78,False,14,BY BY OO,False,different,396,True,False,2026-12-09 14:54:14
+LeiaGoldshtein,5,2,Cat + meow,79,False,5,BY BY BY,True,same,518,True,False,2026-12-09 14:54:18
+LeiaGoldshtein,5,2,Cat + meow,80,False,12,BY BY BO,False,different,561,True,False,2026-12-09 14:54:22
+LeiaGoldshtein,5,2,Cat + meow,81,False,13,BY BY OY,False,different,731,True,False,2026-12-09 14:54:26
+LeiaGoldshtein,5,2,Cat + meow,82,False,5,BY BY BY,True,same,618,True,False,2026-12-09 14:54:29
+LeiaGoldshtein,5,2,Cat + meow,83,False,7,BY BY AY,False,different,696,True,False,2026-12-09 14:54:33
+LeiaGoldshtein,5,2,Cat + meow,84,False,5,BY BY BY,True,same,1080,True,False,2026-12-09 14:54:37
+LeiaGoldshtein,5,2,Cat + meow,85,False,5,BY BY BY,True,same,523,True,False,2026-12-09 14:54:41
+LeiaGoldshtein,5,2,Cat + meow,86,False,5,BY BY BY,True,same,496,True,False,2026-12-09 14:54:44
+LeiaGoldshtein,5,2,Cat + meow,87,False,8,BY BY AX,False,different,401,True,False,2026-12-09 14:54:48
+LeiaGoldshtein,5,2,Cat + meow,88,False,5,BY BY BY,True,same,726,True,False,2026-12-09 14:54:52
+LeiaGoldshtein,5,2,Cat + meow,89,False,5,BY BY BY,True,same,612,True,False,2026-12-09 14:54:55
+LeiaGoldshtein,5,2,Cat + meow,90,False,5,BY BY BY,True,same,566,True,False,2026-12-09 14:54:59
+LeiaGoldshtein,5,2,Cat + meow,91,False,8,BY BY AX,False,different,427,True,False,2026-12-09 14:55:02
+LeiaGoldshtein,5,2,Cat + meow,92,False,5,BY BY BY,True,same,573,True,False,2026-12-09 14:55:06
+LeiaGoldshtein,5,2,Cat + meow,93,False,14,BY BY OO,False,different,398,True,False,2026-12-09 14:55:09
+LeiaGoldshtein,5,2,Cat + meow,94,False,5,BY BY BY,True,same,575,True,False,2026-12-09 14:55:13
+LeiaGoldshtein,5,2,Cat + meow,95,False,14,BY BY OO,False,different,373,True,False,2026-12-09 14:55:17
+LeiaGoldshtein,5,2,Cat + meow,96,False,5,BY BY BY,True,same,573,True,False,2026-12-09 14:55:20
+LeiaGoldshtein,5,2,Cat + meow,97,False,5,BY BY BY,True,same,542,True,False,2026-12-09 14:55:24
+LeiaGoldshtein,5,2,Cat + meow,98,False,13,BY BY OY,False,different,496,True,False,2026-12-09 14:55:27
+LeiaGoldshtein,5,2,Cat + meow,99,False,5,BY BY BY,True,same,582,True,False,2026-12-09 14:55:31
+LeiaGoldshtein,5,2,Cat + meow,100,False,5,BY BY BY,True,same,548,True,False,2026-12-09 14:55:35
+LeiaGoldshtein,5,2,Cat + meow,101,False,5,BY BY BY,True,same,541,True,False,2026-12-09 14:55:38
+LeiaGoldshtein,5,2,Cat + meow,102,False,13,BY BY OY,False,different,428,True,False,2026-12-09 14:55:42
+LeiaGoldshtein,5,2,Cat + meow,103,False,5,BY BY BY,True,same,490,True,False,2026-12-09 14:55:45
+LeiaGoldshtein,5,2,Cat + meow,104,False,5,BY BY BY,True,same,625,True,False,2026-12-09 14:55:49
+LeiaGoldshtein,5,2,Cat + meow,105,False,5,BY BY BY,True,same,507,True,False,2026-12-09 14:55:53
+LeiaGoldshtein,5,2,Cat + meow,106,False,12,BY BY BO,False,different,441,True,False,2026-12-09 14:55:56
+LeiaGoldshtein,5,2,Cat + meow,107,False,5,BY BY BY,True,same,608,True,False,2026-12-09 14:56:00
+LeiaGoldshtein,5,2,Cat + meow,108,False,7,BY BY AY,False,different,528,True,False,2026-12-09 14:56:03
+LeiaGoldshtein,5,2,Cat + meow,109,False,13,BY BY OY,False,different,665,True,False,2026-12-09 14:56:07
+LeiaGoldshtein,5,2,Cat + meow,110,False,12,BY BY BO,False,different,484,True,False,2026-12-09 14:56:11
+LeiaGoldshtein,5,2,Cat + meow,111,False,5,BY BY BY,True,same,937,True,False,2026-12-09 14:56:15
+LeiaGoldshtein,5,2,Cat + meow,112,False,5,BY BY BY,True,same,632,True,False,2026-12-09 14:56:18
+LeiaGoldshtein,5,2,Cat + meow,113,False,5,BY BY BY,True,same,412,True,False,2026-12-09 14:56:22
+LeiaGoldshtein,5,2,Cat + meow,114,False,5,BY BY BY,True,same,413,True,False,2026-12-09 14:56:25
+LeiaGoldshtein,5,2,Cat + meow,115,False,13,BY BY OY,False,different,357,True,False,2026-12-09 14:56:29
+LeiaGoldshtein,5,2,Cat + meow,116,False,7,BY BY AY,False,same,500,False,False,2026-12-09 14:56:32
+LeiaGoldshtein,5,2,Cat + meow,117,False,5,BY BY BY,True,same,574,True,False,2026-12-09 14:56:36
+LeiaGoldshtein,5,2,Cat + meow,118,False,5,BY BY BY,True,same,652,True,False,2026-12-09 14:56:40
+LeiaGoldshtein,5,2,Cat + meow,119,False,13,BY BY OY,False,different,423,True,False,2026-12-09 14:56:43
+LeiaGoldshtein,5,2,Cat + meow,120,False,5,BY BY BY,True,same,599,True,False,2026-12-09 14:56:47
+LeiaGoldshtein,5,2,Cat + meow,121,False,5,BY BY BY,True,same,572,True,False,2026-12-09 14:56:50
+LeiaGoldshtein,5,2,Cat + meow,122,False,5,BY BY BY,True,same,491,True,False,2026-12-09 14:56:54
+LeiaGoldshtein,5,2,Cat + meow,123,False,5,BY BY BY,True,same,525,True,False,2026-12-09 14:56:58
+LeiaGoldshtein,5,2,Cat + meow,124,False,5,BY BY BY,True,same,423,True,False,2026-12-09 14:57:01
+LeiaGoldshtein,5,2,Cat + meow,125,False,5,BY BY BY,True,same,341,True,False,2026-12-09 14:57:04
+LeiaGoldshtein,5,2,Cat + meow,126,False,12,BY BY BO,False,same,432,False,False,2026-12-09 14:57:08
+LeiaGoldshtein,5,2,Cat + meow,127,False,8,BY BY AX,False,different,547,True,False,2026-12-09 14:57:12
+LeiaGoldshtein,5,2,Cat + meow,128,False,5,BY BY BY,True,same,543,True,False,2026-12-09 14:57:15
+LeiaGoldshtein,5,2,Cat + meow,129,False,5,BY BY BY,True,same,607,True,False,2026-12-09 14:57:19
+LeiaGoldshtein,5,2,Cat + meow,130,False,5,BY BY BY,True,same,482,True,False,2026-12-09 14:57:22
+LeiaGoldshtein,5,2,Cat + meow,131,False,5,BY BY BY,True,same,475,True,False,2026-12-09 14:57:26
+LeiaGoldshtein,5,2,Cat + meow,132,False,5,BY BY BY,True,same,511,True,False,2026-12-09 14:57:30
+LeiaGoldshtein,5,2,Cat + meow,133,False,5,BY BY BY,True,same,456,True,False,2026-12-09 14:57:33
+LeiaGoldshtein,5,2,Cat + meow,134,False,5,BY BY BY,True,same,442,True,False,2026-12-09 14:57:37
+LeiaGoldshtein,5,2,Cat + meow,135,False,6,BY BY BX,False,different,407,True,False,2026-12-09 14:57:40
+LeiaGoldshtein,5,2,Cat + meow,136,False,5,BY BY BY,True,same,523,True,False,2026-12-09 14:57:44
+LeiaGoldshtein,5,2,Cat + meow,137,False,5,BY BY BY,True,same,1390,True,False,2026-12-09 14:57:48
+LeiaGoldshtein,5,2,Cat + meow,138,False,5,BY BY BY,True,same,522,True,False,2026-12-09 14:57:52
+LeiaGoldshtein,5,2,Cat + meow,139,False,5,BY BY BY,True,same,361,True,False,2026-12-09 14:57:55
+LeiaGoldshtein,5,2,Cat + meow,140,False,5,BY BY BY,True,same,411,True,False,2026-12-09 14:57:59
+LeiaGoldshtein,5,2,Cat + meow,141,False,5,BY BY BY,True,same,781,True,False,2026-12-09 14:58:02
+LeiaGoldshtein,5,2,Cat + meow,142,False,5,BY BY BY,True,same,579,True,False,2026-12-09 14:58:06
+LeiaGoldshtein,5,2,Cat + meow,143,False,8,BY BY AX,False,different,1215,True,False,2026-12-09 14:58:10
+LeiaGoldshtein,5,2,Cat + meow,144,False,5,BY BY BY,True,same,826,True,False,2026-12-09 14:58:14
+LeiaGoldshtein,5,2,Cat + meow,145,False,5,BY BY BY,True,same,1596,True,False,2026-12-09 14:58:19
+LeiaGoldshtein,5,2,Cat + meow,146,False,5,BY BY BY,True,same,540,True,False,2026-12-09 14:58:23
+LeiaGoldshtein,5,2,Cat + meow,147,False,7,BY BY AY,False,different,962,True,False,2026-12-09 14:58:27
+LeiaGoldshtein,5,2,Cat + meow,148,False,7,BY BY AY,False,different,907,True,False,2026-12-09 14:58:31
+LeiaGoldshtein,5,2,Cat + meow,149,False,5,BY BY BY,True,same,574,True,False,2026-12-09 14:58:34
+LeiaGoldshtein,5,2,Cat + meow,150,False,12,BY BY BO,False,different,782,True,False,2026-12-09 14:58:38
+LeiaGoldshtein,5,2,Cat + meow,151,False,5,BY BY BY,True,same,614,True,False,2026-12-09 14:58:42
+LeiaGoldshtein,5,2,Cat + meow,152,False,5,BY BY BY,True,same,674,True,False,2026-12-09 14:58:46
+LeiaGoldshtein,5,2,Cat + meow,153,False,5,BY BY BY,True,same,597,True,False,2026-12-09 14:58:49
+LeiaGoldshtein,5,2,Cat + meow,154,False,14,BY BY OO,False,different,1126,True,False,2026-12-09 14:58:53
+LeiaGoldshtein,5,2,Cat + meow,155,False,5,BY BY BY,True,same,673,True,False,2026-12-09 14:58:57
+LeiaGoldshtein,5,2,Cat + meow,156,False,14,BY BY OO,False,different,398,True,False,2026-12-09 14:59:01
+LeiaGoldshtein,5,2,Cat + meow,157,False,6,BY BY BX,False,different,701,True,False,2026-12-09 14:59:04
+LeiaGoldshtein,5,2,Cat + meow,158,False,5,BY BY BY,True,same,641,True,False,2026-12-09 14:59:08
+LeiaGoldshtein,5,2,Cat + meow,159,False,6,BY BY BX,False,different,401,True,False,2026-12-09 14:59:12
+LeiaGoldshtein,5,2,Cat + meow,160,False,6,BY BY BX,False,same,627,False,False,2026-12-09 14:59:15
+LeiaGoldshtein,5,2,Cat + meow,161,False,6,BY BY BX,False,different,344,True,False,2026-12-09 14:59:19
+LeiaGoldshtein,5,2,Cat + meow,162,False,14,BY BY OO,False,different,428,True,False,2026-12-09 14:59:22
+LeiaGoldshtein,5,2,Cat + meow,163,False,8,BY BY AX,False,different,464,True,False,2026-12-09 14:59:26
+LeiaGoldshtein,5,2,Cat + meow,164,False,5,BY BY BY,True,same,758,True,False,2026-12-09 14:59:29
+LeiaGoldshtein,5,2,Cat + meow,165,False,5,BY BY BY,True,same,516,True,False,2026-12-09 14:59:33
+LeiaGoldshtein,5,2,Cat + meow,166,False,5,BY BY BY,True,same,443,True,False,2026-12-09 14:59:37
+LeiaGoldshtein,5,2,Cat + meow,167,False,5,BY BY BY,True,same,486,True,False,2026-12-09 14:59:40
+LeiaGoldshtein,5,2,Cat + meow,168,False,13,BY BY OY,False,different,758,True,False,2026-12-09 14:59:44
+LeiaGoldshtein,5,2,Cat + meow,169,False,5,BY BY BY,True,same,725,True,False,2026-12-09 14:59:48
+LeiaGoldshtein,5,2,Cat + meow,170,False,5,BY BY BY,True,same,659,True,False,2026-12-09 14:59:51
+LeiaGoldshtein,5,2,Cat + meow,171,False,7,BY BY AY,False,different,714,True,False,2026-12-09 14:59:55
+LeiaGoldshtein,5,2,Cat + meow,172,False,5,BY BY BY,True,same,531,True,False,2026-12-09 14:59:59
+LeiaGoldshtein,5,2,Cat + meow,173,False,5,BY BY BY,True,same,466,True,False,2026-12-09 15:00:02
+LeiaGoldshtein,5,2,Cat + meow,174,False,5,BY BY BY,True,same,393,True,False,2026-12-09 15:00:06
+LeiaGoldshtein,5,2,Cat + meow,175,False,5,BY BY BY,True,same,379,True,False,2026-12-09 15:00:09
+LeiaGoldshtein,5,2,Cat + meow,176,False,8,BY BY AX,False,different,374,True,False,2026-12-09 15:00:13
+LeiaGoldshtein,5,2,Cat + meow,177,False,5,BY BY BY,True,same,693,True,False,2026-12-09 15:00:17
+LeiaGoldshtein,5,2,Cat + meow,178,False,5,BY BY BY,True,same,441,True,False,2026-12-09 15:00:20
+LeiaGoldshtein,5,2,Cat + meow,179,False,5,BY BY BY,True,same,598,True,False,2026-12-09 15:00:24
+LeiaGoldshtein,5,2,Cat + meow,180,False,5,BY BY BY,True,same,362,True,False,2026-12-09 15:00:27
+LeiaGoldshtein,5,2,Cat + meow,181,False,13,BY BY OY,False,different,449,True,False,2026-12-09 15:00:31
+LeiaGoldshtein,5,2,Cat + meow,182,False,5,BY BY BY,True,same,712,True,False,2026-12-09 15:00:34
+LeiaGoldshtein,5,2,Cat + meow,183,False,5,BY BY BY,True,same,484,True,False,2026-12-09 15:00:38
+LeiaGoldshtein,5,2,Cat + meow,184,False,5,BY BY BY,True,same,452,True,False,2026-12-09 15:00:41
+LeiaGoldshtein,5,2,Cat + meow,185,False,5,BY BY BY,True,same,349,True,False,2026-12-09 15:00:45
+LeiaGoldshtein,5,2,Cat + meow,186,False,5,BY BY BY,True,same,423,True,False,2026-12-09 15:00:48
+LeiaGoldshtein,5,2,Cat + meow,187,False,8,BY BY AX,False,different,408,True,False,2026-12-09 15:00:52
+LeiaGoldshtein,5,2,Cat + meow,188,False,14,BY BY OO,False,different,543,True,False,2026-12-09 15:00:55
+LeiaGoldshtein,5,2,Cat + meow,189,False,5,BY BY BY,True,same,773,True,False,2026-12-09 15:00:59
+LeiaGoldshtein,5,2,Cat + meow,190,False,7,BY BY AY,False,different,673,True,False,2026-12-09 15:01:03
+LeiaGoldshtein,5,2,Cat + meow,191,False,5,BY BY BY,True,same,1175,True,False,2026-12-09 15:01:07
+LeiaGoldshtein,5,2,Cat + meow,192,False,5,BY BY BY,True,same,572,True,False,2026-12-09 15:01:11
+LeiaGoldshtein,5,2,Cat + meow,193,False,5,BY BY BY,True,same,373,True,False,2026-12-09 15:01:14
+LeiaGoldshtein,5,2,Cat + meow,194,False,5,BY BY BY,True,same,372,True,False,2026-12-09 15:01:18
+LeiaGoldshtein,5,2,Cat + meow,195,False,5,BY BY BY,True,same,401,True,False,2026-12-09 15:01:21
+LeiaGoldshtein,5,2,Cat + meow,196,False,12,BY BY BO,False,same,491,False,False,2026-12-09 15:01:25
+LeiaGoldshtein,5,2,Cat + meow,197,False,7,BY BY AY,False,different,526,True,False,2026-12-09 15:01:28
+LeiaGoldshtein,5,2,Cat + meow,198,False,5,BY BY BY,True,same,649,True,False,2026-12-09 15:01:32
+LeiaGoldshtein,5,2,Cat + meow,199,False,5,BY BY BY,True,same,627,True,False,2026-12-09 15:01:36
+LeiaGoldshtein,5,2,Cat + meow,200,False,5,BY BY BY,True,same,457,True,False,2026-12-09 15:01:39
+LeiaGoldshtein,6,4,Cat picture only,1,True,18,B B B,True,same,266,True,False,2026-12-09 15:02:02
+LeiaGoldshtein,6,4,Cat picture only,2,True,18,B B B,True,same,342,True,False,2026-12-09 15:02:05
+LeiaGoldshtein,6,4,Cat picture only,3,True,18,B B B,True,same,639,True,False,2026-12-09 15:02:09
+LeiaGoldshtein,6,4,Cat picture only,4,True,18,B B B,True,same,1341,True,False,2026-12-09 15:02:13
+LeiaGoldshtein,6,4,Cat picture only,5,True,18,B B B,True,same,1056,True,False,2026-12-09 15:02:17
+LeiaGoldshtein,6,4,Cat picture only,6,True,18,B B B,True,same,1292,True,False,2026-12-09 15:02:22
+LeiaGoldshtein,6,4,Cat picture only,7,True,18,B B B,True,same,673,True,False,2026-12-09 15:02:25
+LeiaGoldshtein,6,4,Cat picture only,8,True,18,B B B,True,same,2107,True,False,2026-12-09 15:02:31
+LeiaGoldshtein,6,4,Cat picture only,9,True,18,B B B,True,same,393,True,False,2026-12-09 15:02:34
+LeiaGoldshtein,6,4,Cat picture only,10,True,18,B B B,True,same,607,True,False,2026-12-09 15:02:38
+LeiaGoldshtein,6,4,Cat picture only,11,True,18,B B B,True,same,1610,True,False,2026-12-09 15:02:42
+LeiaGoldshtein,6,4,Cat picture only,12,True,18,B B B,True,same,1689,True,False,2026-12-09 15:02:47
+LeiaGoldshtein,6,4,Cat picture only,13,True,18,B B B,True,same,1591,True,False,2026-12-09 15:02:52
+LeiaGoldshtein,6,4,Cat picture only,14,True,18,B B B,True,same,414,True,False,2026-12-09 15:02:55
+LeiaGoldshtein,6,4,Cat picture only,15,True,18,B B B,True,same,195,True,False,2026-12-09 15:02:59
+LeiaGoldshtein,6,4,Cat picture only,16,True,18,B B B,True,same,815,True,False,2026-12-09 15:03:02
+LeiaGoldshtein,6,4,Cat picture only,17,True,18,B B B,True,same,1431,True,False,2026-12-09 15:03:07
+LeiaGoldshtein,6,4,Cat picture only,18,True,18,B B B,True,same,529,True,False,2026-12-09 15:03:10
+LeiaGoldshtein,6,4,Cat picture only,19,True,18,B B B,True,same,1475,True,False,2026-12-09 15:03:15
+LeiaGoldshtein,6,4,Cat picture only,20,True,18,B B B,True,same,589,True,False,2026-12-09 15:03:19
+LeiaGoldshtein,6,4,Cat picture only,21,False,18,B B B,True,same,456,True,False,2026-12-09 15:03:22
+LeiaGoldshtein,6,4,Cat picture only,22,False,18,B B B,True,same,456,True,False,2026-12-09 15:03:26
+LeiaGoldshtein,6,4,Cat picture only,23,False,18,B B B,True,same,1140,True,False,2026-12-09 15:03:30
+LeiaGoldshtein,6,4,Cat picture only,24,False,20,B B O,False,different,457,True,False,2026-12-09 15:03:33
+LeiaGoldshtein,6,4,Cat picture only,25,False,19,B B A,False,different,858,True,False,2026-12-09 15:03:37
+LeiaGoldshtein,6,4,Cat picture only,26,False,19,B B A,False,different,501,True,False,2026-12-09 15:03:41
+LeiaGoldshtein,6,4,Cat picture only,27,False,18,B B B,True,same,1014,True,False,2026-12-09 15:03:45
+LeiaGoldshtein,6,4,Cat picture only,28,False,18,B B B,True,same,656,True,False,2026-12-09 15:03:49
+LeiaGoldshtein,6,4,Cat picture only,29,False,18,B B B,True,same,609,True,False,2026-12-09 15:03:52
+LeiaGoldshtein,6,4,Cat picture only,30,False,20,B B O,False,different,425,True,False,2026-12-09 15:03:56
+LeiaGoldshtein,6,4,Cat picture only,31,False,18,B B B,True,same,756,True,False,2026-12-09 15:04:00
+LeiaGoldshtein,6,4,Cat picture only,32,False,18,B B B,True,same,639,True,False,2026-12-09 15:04:03
+LeiaGoldshtein,6,4,Cat picture only,33,False,18,B B B,True,same,1346,True,False,2026-12-09 15:04:08
+LeiaGoldshtein,6,4,Cat picture only,34,False,18,B B B,True,same,741,True,False,2026-12-09 15:04:12
+LeiaGoldshtein,6,4,Cat picture only,35,False,19,B B A,False,different,1239,True,False,2026-12-09 15:04:16
+LeiaGoldshtein,6,4,Cat picture only,36,False,20,B B O,False,different,1172,True,False,2026-12-09 15:04:20
+LeiaGoldshtein,6,4,Cat picture only,37,False,20,B B O,False,different,493,True,False,2026-12-09 15:04:24
+LeiaGoldshtein,6,4,Cat picture only,38,False,19,B B A,False,different,706,True,False,2026-12-09 15:04:28
+LeiaGoldshtein,6,4,Cat picture only,39,False,19,B B A,False,different,708,True,False,2026-12-09 15:04:31
+LeiaGoldshtein,6,4,Cat picture only,40,False,18,B B B,True,same,1178,True,False,2026-12-09 15:04:36
+LeiaGoldshtein,6,4,Cat picture only,41,False,18,B B B,True,same,605,True,False,2026-12-09 15:04:39
+LeiaGoldshtein,6,4,Cat picture only,42,False,20,B B O,False,different,389,True,False,2026-12-09 15:04:43
+LeiaGoldshtein,6,4,Cat picture only,43,False,19,B B A,False,different,534,True,False,2026-12-09 15:04:46
+LeiaGoldshtein,6,4,Cat picture only,44,False,20,B B O,False,different,425,True,False,2026-12-09 15:04:50
+LeiaGoldshtein,6,4,Cat picture only,45,False,18,B B B,True,same,690,True,False,2026-12-09 15:04:54
+LeiaGoldshtein,6,4,Cat picture only,46,False,18,B B B,True,same,590,True,False,2026-12-09 15:04:57
+LeiaGoldshtein,6,4,Cat picture only,47,False,18,B B B,True,same,580,True,False,2026-12-09 15:05:01
+LeiaGoldshtein,6,4,Cat picture only,48,False,20,B B O,False,different,313,True,False,2026-12-09 15:05:04
+LeiaGoldshtein,6,4,Cat picture only,49,False,19,B B A,False,different,656,True,False,2026-12-09 15:05:08
+LeiaGoldshtein,6,4,Cat picture only,50,False,18,B B B,True,same,674,True,False,2026-12-09 15:05:12
+LeiaGoldshtein,6,4,Cat picture only,51,False,18,B B B,True,same,439,True,False,2026-12-09 15:05:15
+LeiaGoldshtein,6,4,Cat picture only,52,False,19,B B A,False,different,441,True,False,2026-12-09 15:05:19
+LeiaGoldshtein,6,4,Cat picture only,53,False,19,B B A,False,different,611,True,False,2026-12-09 15:05:22
+LeiaGoldshtein,6,4,Cat picture only,54,False,18,B B B,True,same,723,True,False,2026-12-09 15:05:26
+LeiaGoldshtein,6,4,Cat picture only,55,False,18,B B B,True,same,432,True,False,2026-12-09 15:05:30
+LeiaGoldshtein,6,4,Cat picture only,56,False,18,B B B,True,same,964,True,False,2026-12-09 15:05:34
+LeiaGoldshtein,6,4,Cat picture only,57,False,20,B B O,False,different,1029,True,False,2026-12-09 15:05:38
+LeiaGoldshtein,6,4,Cat picture only,58,False,18,B B B,True,same,1148,True,False,2026-12-09 15:05:42
+LeiaGoldshtein,6,4,Cat picture only,59,False,20,B B O,False,different,439,True,False,2026-12-09 15:05:46
+LeiaGoldshtein,6,4,Cat picture only,60,False,18,B B B,True,same,1045,True,False,2026-12-09 15:05:50
+LeiaGoldshtein,6,4,Cat picture only,61,False,18,B B B,True,same,498,True,False,2026-12-09 15:05:53
+LeiaGoldshtein,6,4,Cat picture only,62,False,18,B B B,True,same,521,True,False,2026-12-09 15:05:57
+LeiaGoldshtein,6,4,Cat picture only,63,False,19,B B A,False,different,639,True,False,2026-12-09 15:06:01
+LeiaGoldshtein,6,4,Cat picture only,64,False,18,B B B,True,same,557,True,False,2026-12-09 15:06:04
+LeiaGoldshtein,6,4,Cat picture only,65,False,18,B B B,True,same,644,True,False,2026-12-09 15:06:08
+LeiaGoldshtein,6,4,Cat picture only,66,False,20,B B O,False,different,623,True,False,2026-12-09 15:06:12
