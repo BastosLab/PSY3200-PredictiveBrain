@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+LeiaGoldshtein,2026-12-08,practice,volatile,practice,50,50,50.0,20.0,20,10,2026-12-08T19:47:00
+LeiaGoldshtein,2026-12-08,1,stable,foe,29,50,20.0,90.0,55,10,2026-12-08T19:49:26
+LeiaGoldshtein,2026-12-08,2,stable,foe,19,50,20.0,80.0,55,10,2026-12-08T19:51:40
+LeiaGoldshtein,2026-12-08,3,volatile,foe,17,50,20.0,90.0,55,10,2026-12-08T19:53:51
+LeiaGoldshtein,2026-12-08,4,stable,friend,80,64,80.0,20.0,55,10,2026-12-08T19:56:05
+LeiaGoldshtein,2026-12-08,5,volatile,friend,79,30,80.0,30.0,55,10,2026-12-08T19:58:12
+LeiaGoldshtein,2026-12-08,6,stable,friend,70,69,80.0,70.0,55,10,2026-12-08T20:00:19
+LeiaGoldshtein,2026-12-08,7,volatile,friend,80,49,80.0,90.0,55,10,2026-12-08T20:02:32
+LeiaGoldshtein,2026-12-08,8,volatile,foe,10,50,20.0,90.0,55,10,2026-12-08T20:04:43
