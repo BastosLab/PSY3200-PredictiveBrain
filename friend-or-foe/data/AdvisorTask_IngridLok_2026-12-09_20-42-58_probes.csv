@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+IngridLok,2026-12-09,practice,volatile,practice,40,70,50.0,20.0,20,10,2026-12-09T20:44:42
+IngridLok,2026-12-09,1,stable,friend,80,30,80.0,80.0,55,10,2026-12-09T20:47:04
+IngridLok,2026-12-09,2,volatile,friend,40,35,80.0,0.0,55,10,2026-12-09T20:49:23
+IngridLok,2026-12-09,3,stable,friend,80,11,80.0,20.0,55,10,2026-12-09T20:59:34
+IngridLok,2026-12-09,4,volatile,friend,79,70,80.0,70.0,55,10,2026-12-09T21:06:57
+IngridLok,2026-12-09,5,volatile,foe,70,10,20.0,40.0,55,10,2026-12-09T21:09:24
+IngridLok,2026-12-09,6,stable,foe,59,30,20.0,80.0,55,10,2026-12-09T21:19:40
+IngridLok,2026-12-09,7,volatile,foe,41,33,20.0,20.0,55,10,2026-12-09T21:22:06
+IngridLok,2026-12-09,8,stable,foe,31,43,20.0,80.0,55,10,2026-12-09T21:24:28
