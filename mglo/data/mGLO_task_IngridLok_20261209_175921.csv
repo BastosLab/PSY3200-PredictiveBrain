@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+IngridLok,1,6,Meow only,1,True,24,Y Y Y,True,same,958,True,False,2026-12-09 17:59:45
+IngridLok,1,6,Meow only,2,True,24,Y Y Y,True,same,853,True,False,2026-12-09 17:59:49
+IngridLok,1,6,Meow only,3,True,24,Y Y Y,True,same,899,True,False,2026-12-09 17:59:53
+IngridLok,1,6,Meow only,4,True,24,Y Y Y,True,same,749,True,False,2026-12-09 17:59:56
+IngridLok,1,6,Meow only,5,True,24,Y Y Y,True,same,933,True,False,2026-12-09 18:00:00
+IngridLok,1,6,Meow only,6,True,24,Y Y Y,True,same,721,True,False,2026-12-09 18:00:04
+IngridLok,1,6,Meow only,7,True,24,Y Y Y,True,same,1017,True,False,2026-12-09 18:00:08
+IngridLok,1,6,Meow only,8,True,24,Y Y Y,True,same,978,True,False,2026-12-09 18:00:12
+IngridLok,1,6,Meow only,9,True,24,Y Y Y,True,same,798,True,False,2026-12-09 18:00:16
+IngridLok,1,6,Meow only,10,True,24,Y Y Y,True,same,1064,True,False,2026-12-09 18:00:20
+IngridLok,1,6,Meow only,11,True,24,Y Y Y,True,same,915,True,False,2026-12-09 18:00:24
+IngridLok,1,6,Meow only,12,True,24,Y Y Y,True,same,709,True,False,2026-12-09 18:00:28
+IngridLok,1,6,Meow only,13,True,24,Y Y Y,True,same,763,True,False,2026-12-09 18:00:32
+IngridLok,1,6,Meow only,14,True,24,Y Y Y,True,same,955,True,False,2026-12-09 18:00:36
+IngridLok,1,6,Meow only,15,True,24,Y Y Y,True,same,864,True,False,2026-12-09 18:00:40
+IngridLok,1,6,Meow only,16,True,24,Y Y Y,True,same,1007,True,False,2026-12-09 18:00:44
+IngridLok,1,6,Meow only,17,True,24,Y Y Y,True,same,908,True,False,2026-12-09 18:00:48
+IngridLok,1,6,Meow only,18,True,24,Y Y Y,True,same,822,True,False,2026-12-09 18:00:52
+IngridLok,1,6,Meow only,19,True,24,Y Y Y,True,same,721,True,False,2026-12-09 18:00:55
+IngridLok,1,6,Meow only,20,True,24,Y Y Y,True,same,1141,True,False,2026-12-09 18:01:00
+IngridLok,1,6,Meow only,21,False,26,Y Y O,False,different,1809,True,False,2026-12-09 18:01:05
+IngridLok,1,6,Meow only,22,False,24,Y Y Y,True,same,980,True,False,2026-12-09 18:01:09
+IngridLok,1,6,Meow only,23,False,24,Y Y Y,True,same,855,True,False,2026-12-09 18:01:13
+IngridLok,1,6,Meow only,24,False,26,Y Y O,False,different,1038,True,False,2026-12-09 18:01:17
+IngridLok,1,6,Meow only,25,False,24,Y Y Y,True,same,930,True,False,2026-12-09 18:01:21
+IngridLok,1,6,Meow only,26,False,26,Y Y O,False,different,1330,True,False,2026-12-09 18:01:25
+IngridLok,1,6,Meow only,27,False,24,Y Y Y,True,same,808,True,False,2026-12-09 18:01:29
+IngridLok,1,6,Meow only,28,False,25,Y Y X,False,different,2856,True,False,2026-12-09 18:01:35
+IngridLok,1,6,Meow only,29,False,24,Y Y Y,True,same,2571,True,False,2026-12-09 18:01:40
+IngridLok,1,6,Meow only,30,False,26,Y Y O,False,different,1129,True,False,2026-12-09 18:01:45
+IngridLok,1,6,Meow only,31,False,26,Y Y O,False,different,1098,True,False,2026-12-09 18:01:49
+IngridLok,1,6,Meow only,32,False,24,Y Y Y,True,same,864,True,False,2026-12-09 18:01:53
+IngridLok,1,6,Meow only,33,False,25,Y Y X,False,different,1713,True,False,2026-12-09 18:01:58
+IngridLok,1,6,Meow only,34,False,25,Y Y X,False,different,2526,True,False,2026-12-09 18:02:03
+IngridLok,1,6,Meow only,35,False,24,Y Y Y,True,same,1229,True,False,2026-12-09 18:02:07
+IngridLok,1,6,Meow only,36,False,26,Y Y O,False,different,1154,True,False,2026-12-09 18:02:12
+IngridLok,1,6,Meow only,37,False,25,Y Y X,False,different,1173,True,False,2026-12-09 18:02:16
+IngridLok,1,6,Meow only,38,False,24,Y Y Y,True,same,1156,True,False,2026-12-09 18:02:20
+IngridLok,1,6,Meow only,39,False,26,Y Y O,False,different,1405,True,False,2026-12-09 18:02:25
+IngridLok,1,6,Meow only,40,False,24,Y Y Y,True,same,1022,True,False,2026-12-09 18:02:29
+IngridLok,1,6,Meow only,41,False,24,Y Y Y,True,same,949,True,False,2026-12-09 18:02:33
+IngridLok,1,6,Meow only,42,False,24,Y Y Y,True,same,1113,True,False,2026-12-09 18:02:37
+IngridLok,1,6,Meow only,43,False,24,Y Y Y,True,same,1015,True,False,2026-12-09 18:02:41
+IngridLok,1,6,Meow only,44,False,24,Y Y Y,True,same,940,True,False,2026-12-09 18:02:45
+IngridLok,1,6,Meow only,45,False,26,Y Y O,False,different,3188,True,False,2026-12-09 18:02:51
+IngridLok,1,6,Meow only,46,False,24,Y Y Y,True,same,1172,True,False,2026-12-09 18:02:55
+IngridLok,1,6,Meow only,47,False,26,Y Y O,False,different,956,True,False,2026-12-09 18:02:59
+IngridLok,1,6,Meow only,48,False,25,Y Y X,False,different,1105,True,False,2026-12-09 18:03:04
+IngridLok,1,6,Meow only,49,False,25,Y Y X,False,different,7105,True,False,2026-12-09 18:03:14
+IngridLok,1,6,Meow only,50,False,24,Y Y Y,True,same,4106,True,False,2026-12-09 18:03:21
+IngridLok,1,6,Meow only,51,False,24,Y Y Y,True,same,922,True,False,2026-12-09 18:03:25
+IngridLok,1,6,Meow only,52,False,26,Y Y O,False,different,946,True,False,2026-12-09 18:03:29
+IngridLok,1,6,Meow only,53,False,24,Y Y Y,True,same,740,True,False,2026-12-09 18:03:33
+IngridLok,1,6,Meow only,54,False,24,Y Y Y,True,same,1011,True,False,2026-12-09 18:03:37
+IngridLok,1,6,Meow only,55,False,25,Y Y X,False,different,1131,True,False,2026-12-09 18:03:41
+IngridLok,1,6,Meow only,56,False,24,Y Y Y,True,same,2091,True,False,2026-12-09 18:03:46
+IngridLok,1,6,Meow only,57,False,24,Y Y Y,True,same,929,True,False,2026-12-09 18:03:50
+IngridLok,1,6,Meow only,58,False,24,Y Y Y,True,same,739,True,False,2026-12-09 18:03:54
+IngridLok,1,6,Meow only,59,False,24,Y Y Y,True,same,805,True,False,2026-12-09 18:03:58
+IngridLok,1,6,Meow only,60,False,25,Y Y X,False,different,930,True,False,2026-12-09 18:04:02
+IngridLok,1,6,Meow only,61,False,25,Y Y X,False,different,864,True,False,2026-12-09 18:04:06
+IngridLok,1,6,Meow only,62,False,24,Y Y Y,True,same,699,True,False,2026-12-09 18:04:09
+IngridLok,1,6,Meow only,63,False,24,Y Y Y,True,same,723,True,False,2026-12-09 18:04:13
+IngridLok,1,6,Meow only,64,False,24,Y Y Y,True,same,726,True,False,2026-12-09 18:04:17
+IngridLok,1,6,Meow only,65,False,24,Y Y Y,True,same,550,True,False,2026-12-09 18:04:21
+IngridLok,1,6,Meow only,66,False,25,Y Y X,False,different,613,True,False,2026-12-09 18:04:24
+IngridLok,2,2,Cat + meow,1,True,5,BY BY BY,True,same,847,True,False,2026-12-09 18:04:37
+IngridLok,2,2,Cat + meow,2,True,5,BY BY BY,True,same,1006,True,False,2026-12-09 18:04:41
+IngridLok,2,2,Cat + meow,3,True,5,BY BY BY,True,same,912,True,False,2026-12-09 18:04:45
+IngridLok,2,2,Cat + meow,4,True,5,BY BY BY,True,same,1353,True,False,2026-12-09 18:04:50
+IngridLok,2,2,Cat + meow,5,True,5,BY BY BY,True,same,896,True,False,2026-12-09 18:04:54
+IngridLok,2,2,Cat + meow,6,True,5,BY BY BY,True,same,883,True,False,2026-12-09 18:04:58
+IngridLok,2,2,Cat + meow,7,True,5,BY BY BY,True,same,875,True,False,2026-12-09 18:05:02
+IngridLok,2,2,Cat + meow,8,True,5,BY BY BY,True,same,624,True,False,2026-12-09 18:05:05
+IngridLok,2,2,Cat + meow,9,True,5,BY BY BY,True,same,781,True,False,2026-12-09 18:05:09
+IngridLok,2,2,Cat + meow,10,True,5,BY BY BY,True,same,631,True,False,2026-12-09 18:05:13
+IngridLok,2,2,Cat + meow,11,True,5,BY BY BY,True,same,571,True,False,2026-12-09 18:05:17
+IngridLok,2,2,Cat + meow,12,True,5,BY BY BY,True,same,1072,True,False,2026-12-09 18:05:21
+IngridLok,2,2,Cat + meow,13,True,5,BY BY BY,True,same,938,True,False,2026-12-09 18:05:25
+IngridLok,2,2,Cat + meow,14,True,5,BY BY BY,True,same,1433,True,False,2026-12-09 18:05:29
+IngridLok,2,2,Cat + meow,15,True,5,BY BY BY,True,same,791,True,False,2026-12-09 18:05:33
+IngridLok,2,2,Cat + meow,16,True,5,BY BY BY,True,same,764,True,False,2026-12-09 18:05:37
+IngridLok,2,2,Cat + meow,17,True,5,BY BY BY,True,same,707,True,False,2026-12-09 18:05:41
+IngridLok,2,2,Cat + meow,18,True,5,BY BY BY,True,same,2224,True,False,2026-12-09 18:05:46
+IngridLok,2,2,Cat + meow,19,True,5,BY BY BY,True,same,771,True,False,2026-12-09 18:05:50
+IngridLok,2,2,Cat + meow,20,True,5,BY BY BY,True,same,823,True,False,2026-12-09 18:05:54
+IngridLok,2,2,Cat + meow,21,False,14,BY BY OO,False,different,1775,True,False,2026-12-09 18:05:58
+IngridLok,2,2,Cat + meow,22,False,5,BY BY BY,True,same,947,True,False,2026-12-09 18:06:02
+IngridLok,2,2,Cat + meow,23,False,5,BY BY BY,True,same,592,True,False,2026-12-09 18:06:06
+IngridLok,2,2,Cat + meow,24,False,8,BY BY AX,False,different,1048,True,False,2026-12-09 18:06:10
+IngridLok,2,2,Cat + meow,25,False,5,BY BY BY,True,same,722,True,False,2026-12-09 18:06:14
+IngridLok,2,2,Cat + meow,26,False,5,BY BY BY,True,same,545,True,False,2026-12-09 18:06:18
+IngridLok,2,2,Cat + meow,27,False,5,BY BY BY,True,same,671,True,False,2026-12-09 18:06:21
+IngridLok,2,2,Cat + meow,28,False,5,BY BY BY,True,same,581,True,False,2026-12-09 18:06:25
+IngridLok,2,2,Cat + meow,29,False,13,BY BY OY,False,different,1762,True,False,2026-12-09 18:06:30
+IngridLok,2,2,Cat + meow,30,False,5,BY BY BY,True,same,731,True,False,2026-12-09 18:06:34
+IngridLok,2,2,Cat + meow,31,False,5,BY BY BY,True,same,527,True,False,2026-12-09 18:06:37
+IngridLok,2,2,Cat + meow,32,False,5,BY BY BY,True,same,651,True,False,2026-12-09 18:06:41
+IngridLok,2,2,Cat + meow,33,False,8,BY BY AX,False,different,894,True,False,2026-12-09 18:06:45
+IngridLok,2,2,Cat + meow,34,False,5,BY BY BY,True,same,621,True,False,2026-12-09 18:06:49
+IngridLok,2,2,Cat + meow,35,False,5,BY BY BY,True,same,829,True,False,2026-12-09 18:06:52
+IngridLok,2,2,Cat + meow,36,False,5,BY BY BY,True,same,1046,True,False,2026-12-09 18:06:57
+IngridLok,2,2,Cat + meow,37,False,14,BY BY OO,False,different,1004,True,False,2026-12-09 18:07:01
+IngridLok,2,2,Cat + meow,38,False,5,BY BY BY,True,same,861,True,False,2026-12-09 18:07:05
+IngridLok,2,2,Cat + meow,39,False,7,BY BY AY,False,different,1457,True,False,2026-12-09 18:07:09
+IngridLok,2,2,Cat + meow,40,False,8,BY BY AX,False,different,998,True,False,2026-12-09 18:07:13
+IngridLok,2,2,Cat + meow,41,False,5,BY BY BY,True,same,539,True,False,2026-12-09 18:07:17
+IngridLok,2,2,Cat + meow,42,False,5,BY BY BY,True,same,405,True,False,2026-12-09 18:07:20
+IngridLok,2,2,Cat + meow,43,False,12,BY BY BO,False,different,1630,True,False,2026-12-09 18:07:25
+IngridLok,2,2,Cat + meow,44,False,5,BY BY BY,True,same,1138,True,False,2026-12-09 18:07:29
+IngridLok,2,2,Cat + meow,45,False,5,BY BY BY,True,same,954,True,False,2026-12-09 18:07:33
+IngridLok,2,2,Cat + meow,46,False,5,BY BY BY,True,same,590,True,False,2026-12-09 18:07:37
+IngridLok,2,2,Cat + meow,47,False,5,BY BY BY,True,same,424,True,False,2026-12-09 18:07:40
+IngridLok,2,2,Cat + meow,48,False,5,BY BY BY,True,same,678,True,False,2026-12-09 18:07:44
+IngridLok,2,2,Cat + meow,49,False,5,BY BY BY,True,same,547,True,False,2026-12-09 18:07:48
+IngridLok,2,2,Cat + meow,50,False,5,BY BY BY,True,same,663,True,False,2026-12-09 18:07:51
+IngridLok,2,2,Cat + meow,51,False,5,BY BY BY,True,same,562,True,False,2026-12-09 18:07:55
+IngridLok,2,2,Cat + meow,52,False,5,BY BY BY,True,same,497,True,False,2026-12-09 18:07:59
+IngridLok,2,2,Cat + meow,53,False,5,BY BY BY,True,same,695,True,False,2026-12-09 18:08:02
+IngridLok,2,2,Cat + meow,54,False,13,BY BY OY,False,different,1195,True,False,2026-12-09 18:08:07
+IngridLok,2,2,Cat + meow,55,False,5,BY BY BY,True,same,4013,True,False,2026-12-09 18:08:14
+IngridLok,2,2,Cat + meow,56,False,5,BY BY BY,True,same,857,True,False,2026-12-09 18:08:18
+IngridLok,2,2,Cat + meow,57,False,5,BY BY BY,True,same,704,True,False,2026-12-09 18:08:21
+IngridLok,2,2,Cat + meow,58,False,5,BY BY BY,True,same,913,True,False,2026-12-09 18:08:25
+IngridLok,2,2,Cat + meow,59,False,5,BY BY BY,True,same,721,True,False,2026-12-09 18:08:29
+IngridLok,2,2,Cat + meow,60,False,8,BY BY AX,False,different,908,True,False,2026-12-09 18:08:33
+IngridLok,2,2,Cat + meow,61,False,5,BY BY BY,True,same,748,True,False,2026-12-09 18:08:37
+IngridLok,2,2,Cat + meow,62,False,14,BY BY OO,False,different,1149,True,False,2026-12-09 18:08:41
+IngridLok,2,2,Cat + meow,63,False,5,BY BY BY,True,same,625,True,False,2026-12-09 18:08:45
+IngridLok,2,2,Cat + meow,64,False,5,BY BY BY,True,same,611,True,False,2026-12-09 18:08:48
+IngridLok,2,2,Cat + meow,65,False,8,BY BY AX,False,different,790,True,False,2026-12-09 18:08:52
+IngridLok,2,2,Cat + meow,66,False,5,BY BY BY,True,same,1088,True,False,2026-12-09 18:08:56
+IngridLok,2,2,Cat + meow,67,False,13,BY BY OY,False,different,989,True,False,2026-12-09 18:09:00
+IngridLok,2,2,Cat + meow,68,False,5,BY BY BY,True,same,570,True,False,2026-12-09 18:09:04
+IngridLok,2,2,Cat + meow,69,False,5,BY BY BY,True,same,621,True,False,2026-12-09 18:09:08
+IngridLok,2,2,Cat + meow,70,False,6,BY BY BX,False,different,788,True,False,2026-12-09 18:09:12
+IngridLok,2,2,Cat + meow,71,False,6,BY BY BX,False,different,747,True,False,2026-12-09 18:09:15
+IngridLok,2,2,Cat + meow,72,False,5,BY BY BY,True,same,726,True,False,2026-12-09 18:09:19
+IngridLok,2,2,Cat + meow,73,False,13,BY BY OY,False,different,1002,True,False,2026-12-09 18:09:23
+IngridLok,2,2,Cat + meow,74,False,5,BY BY BY,True,same,703,True,False,2026-12-09 18:09:27
+IngridLok,2,2,Cat + meow,75,False,5,BY BY BY,True,same,647,True,False,2026-12-09 18:09:31
+IngridLok,2,2,Cat + meow,76,False,5,BY BY BY,True,same,583,True,False,2026-12-09 18:09:34
+IngridLok,2,2,Cat + meow,77,False,13,BY BY OY,False,different,803,True,False,2026-12-09 18:09:38
+IngridLok,2,2,Cat + meow,78,False,5,BY BY BY,True,same,639,True,False,2026-12-09 18:09:42
+IngridLok,2,2,Cat + meow,79,False,5,BY BY BY,True,same,581,True,False,2026-12-09 18:09:46
+IngridLok,2,2,Cat + meow,80,False,5,BY BY BY,True,same,489,True,False,2026-12-09 18:09:49
+IngridLok,2,2,Cat + meow,81,False,5,BY BY BY,True,same,573,True,False,2026-12-09 18:09:53
+IngridLok,2,2,Cat + meow,82,False,8,BY BY AX,False,different,828,True,False,2026-12-09 18:09:57
+IngridLok,2,2,Cat + meow,83,False,5,BY BY BY,True,same,399,True,False,2026-12-09 18:10:00
+IngridLok,2,2,Cat + meow,84,False,14,BY BY OO,False,different,897,True,False,2026-12-09 18:10:04
+IngridLok,2,2,Cat + meow,85,False,5,BY BY BY,True,same,763,True,False,2026-12-09 18:10:08
+IngridLok,2,2,Cat + meow,86,False,5,BY BY BY,True,same,638,True,False,2026-12-09 18:10:12
+IngridLok,2,2,Cat + meow,87,False,5,BY BY BY,True,same,626,True,False,2026-12-09 18:10:15
+IngridLok,2,2,Cat + meow,88,False,5,BY BY BY,True,same,671,True,False,2026-12-09 18:10:19
+IngridLok,2,2,Cat + meow,89,False,14,BY BY OO,False,different,997,True,False,2026-12-09 18:10:23
+IngridLok,2,2,Cat + meow,90,False,5,BY BY BY,True,same,3580,True,False,2026-12-09 18:10:30
+IngridLok,2,2,Cat + meow,91,False,12,BY BY BO,False,different,1071,True,False,2026-12-09 18:10:34
+IngridLok,2,2,Cat + meow,92,False,5,BY BY BY,True,same,782,True,False,2026-12-09 18:10:38
+IngridLok,2,2,Cat + meow,93,False,5,BY BY BY,True,same,730,True,False,2026-12-09 18:10:42
+IngridLok,2,2,Cat + meow,94,False,5,BY BY BY,True,same,630,True,False,2026-12-09 18:10:45
+IngridLok,2,2,Cat + meow,95,False,12,BY BY BO,False,different,1347,True,False,2026-12-09 18:10:50
+IngridLok,2,2,Cat + meow,96,False,5,BY BY BY,True,same,3344,True,False,2026-12-09 18:10:56
+IngridLok,2,2,Cat + meow,97,False,7,BY BY AY,False,different,1131,True,False,2026-12-09 18:11:00
+IngridLok,2,2,Cat + meow,98,False,6,BY BY BX,False,different,1288,True,False,2026-12-09 18:11:05
+IngridLok,2,2,Cat + meow,99,False,6,BY BY BX,False,different,887,True,False,2026-12-09 18:11:09
+IngridLok,2,2,Cat + meow,100,False,5,BY BY BY,True,same,1107,True,False,2026-12-09 18:11:13
+IngridLok,2,2,Cat + meow,101,False,5,BY BY BY,True,same,1171,True,False,2026-12-09 18:11:17
+IngridLok,2,2,Cat + meow,102,False,5,BY BY BY,True,same,843,True,False,2026-12-09 18:11:21
+IngridLok,2,2,Cat + meow,103,False,7,BY BY AY,False,different,1698,True,False,2026-12-09 18:11:26
+IngridLok,2,2,Cat + meow,104,False,5,BY BY BY,True,same,1725,True,False,2026-12-09 18:11:30
+IngridLok,2,2,Cat + meow,105,False,5,BY BY BY,True,same,785,True,False,2026-12-09 18:11:34
+IngridLok,2,2,Cat + meow,106,False,5,BY BY BY,True,same,931,True,False,2026-12-09 18:11:38
+IngridLok,2,2,Cat + meow,107,False,14,BY BY OO,False,different,1004,True,False,2026-12-09 18:11:42
+IngridLok,2,2,Cat + meow,108,False,5,BY BY BY,True,same,660,True,False,2026-12-09 18:11:46
+IngridLok,2,2,Cat + meow,109,False,6,BY BY BX,False,different,850,True,False,2026-12-09 18:11:50
+IngridLok,2,2,Cat + meow,110,False,5,BY BY BY,True,same,825,True,False,2026-12-09 18:11:54
+IngridLok,2,2,Cat + meow,111,False,5,BY BY BY,True,same,772,True,False,2026-12-09 18:11:58
+IngridLok,2,2,Cat + meow,112,False,8,BY BY AX,False,different,2276,True,False,2026-12-09 18:12:03
+IngridLok,2,2,Cat + meow,113,False,5,BY BY BY,True,same,807,True,False,2026-12-09 18:12:07
+IngridLok,2,2,Cat + meow,114,False,6,BY BY BX,False,different,4688,True,False,2026-12-09 18:12:15
+IngridLok,2,2,Cat + meow,115,False,5,BY BY BY,True,same,656,True,False,2026-12-09 18:12:18
+IngridLok,2,2,Cat + meow,116,False,12,BY BY BO,False,different,1178,True,False,2026-12-09 18:12:23
+IngridLok,2,2,Cat + meow,117,False,13,BY BY OY,False,different,1116,True,False,2026-12-09 18:12:27
+IngridLok,2,2,Cat + meow,118,False,5,BY BY BY,True,same,1173,True,False,2026-12-09 18:12:31
+IngridLok,2,2,Cat + meow,119,False,7,BY BY AY,False,different,1705,True,False,2026-12-09 18:12:36
+IngridLok,2,2,Cat + meow,120,False,5,BY BY BY,True,same,907,True,False,2026-12-09 18:12:40
+IngridLok,2,2,Cat + meow,121,False,7,BY BY AY,False,different,1874,True,False,2026-12-09 18:12:45
+IngridLok,2,2,Cat + meow,122,False,5,BY BY BY,True,same,723,True,False,2026-12-09 18:12:49
+IngridLok,2,2,Cat + meow,123,False,5,BY BY BY,True,same,721,True,False,2026-12-09 18:12:52
+IngridLok,2,2,Cat + meow,124,False,8,BY BY AX,False,different,820,True,False,2026-12-09 18:12:56
+IngridLok,2,2,Cat + meow,125,False,5,BY BY BY,True,same,1326,True,False,2026-12-09 18:13:01
+IngridLok,2,2,Cat + meow,126,False,5,BY BY BY,True,same,1200,True,False,2026-12-09 18:13:05
+IngridLok,2,2,Cat + meow,127,False,5,BY BY BY,True,same,552,True,False,2026-12-09 18:13:08
+IngridLok,2,2,Cat + meow,128,False,5,BY BY BY,True,same,667,True,False,2026-12-09 18:13:12
+IngridLok,2,2,Cat + meow,129,False,5,BY BY BY,True,same,638,True,False,2026-12-09 18:13:16
+IngridLok,2,2,Cat + meow,130,False,5,BY BY BY,True,same,587,True,False,2026-12-09 18:13:20
+IngridLok,2,2,Cat + meow,131,False,5,BY BY BY,True,same,710,True,False,2026-12-09 18:13:23
+IngridLok,2,2,Cat + meow,132,False,7,BY BY AY,False,different,1080,True,False,2026-12-09 18:13:27
+IngridLok,2,2,Cat + meow,133,False,5,BY BY BY,True,same,579,True,False,2026-12-09 18:13:31
+IngridLok,2,2,Cat + meow,134,False,13,BY BY OY,False,different,910,True,False,2026-12-09 18:13:35
+IngridLok,2,2,Cat + meow,135,False,5,BY BY BY,True,same,670,True,False,2026-12-09 18:13:39
+IngridLok,2,2,Cat + meow,136,False,8,BY BY AX,False,different,889,True,False,2026-12-09 18:13:43
+IngridLok,2,2,Cat + meow,137,False,12,BY BY BO,False,different,1345,True,False,2026-12-09 18:13:47
+IngridLok,2,2,Cat + meow,138,False,5,BY BY BY,True,same,2655,True,False,2026-12-09 18:13:53
+IngridLok,2,2,Cat + meow,139,False,5,BY BY BY,True,same,790,True,False,2026-12-09 18:13:57
+IngridLok,2,2,Cat + meow,140,False,5,BY BY BY,True,same,1173,True,False,2026-12-09 18:14:01
+IngridLok,2,2,Cat + meow,141,False,5,BY BY BY,True,same,355,True,False,2026-12-09 18:14:04
+IngridLok,2,2,Cat + meow,142,False,13,BY BY OY,False,different,1020,True,False,2026-12-09 18:14:08
+IngridLok,2,2,Cat + meow,143,False,14,BY BY OO,False,different,955,True,False,2026-12-09 18:14:13
+IngridLok,2,2,Cat + meow,144,False,5,BY BY BY,True,same,2321,True,False,2026-12-09 18:14:18
+IngridLok,2,2,Cat + meow,145,False,5,BY BY BY,True,same,988,True,False,2026-12-09 18:14:22
+IngridLok,2,2,Cat + meow,146,False,5,BY BY BY,True,same,586,True,False,2026-12-09 18:14:26
+IngridLok,2,2,Cat + meow,147,False,12,BY BY BO,False,different,1059,True,False,2026-12-09 18:14:30
+IngridLok,2,2,Cat + meow,148,False,5,BY BY BY,True,same,582,True,False,2026-12-09 18:14:33
+IngridLok,2,2,Cat + meow,149,False,12,BY BY BO,False,different,929,True,False,2026-12-09 18:14:37
+IngridLok,2,2,Cat + meow,150,False,13,BY BY OY,False,different,1041,True,False,2026-12-09 18:14:41
+IngridLok,2,2,Cat + meow,151,False,5,BY BY BY,True,same,1930,True,False,2026-12-09 18:14:46
+IngridLok,2,2,Cat + meow,152,False,5,BY BY BY,True,same,922,True,False,2026-12-09 18:14:50
+IngridLok,2,2,Cat + meow,153,False,6,BY BY BX,False,different,887,True,False,2026-12-09 18:14:54
+IngridLok,2,2,Cat + meow,154,False,5,BY BY BY,True,same,731,True,False,2026-12-09 18:14:58
+IngridLok,2,2,Cat + meow,155,False,5,BY BY BY,True,same,1026,True,False,2026-12-09 18:15:02
+IngridLok,2,2,Cat + meow,156,False,5,BY BY BY,True,same,1446,True,False,2026-12-09 18:15:07
+IngridLok,2,2,Cat + meow,157,False,5,BY BY BY,True,same,1022,True,False,2026-12-09 18:15:11
+IngridLok,2,2,Cat + meow,158,False,7,BY BY AY,False,different,1205,True,False,2026-12-09 18:15:15
+IngridLok,2,2,Cat + meow,159,False,5,BY BY BY,True,same,521,True,False,2026-12-09 18:15:19
+IngridLok,2,2,Cat + meow,160,False,7,BY BY AY,False,different,722,True,False,2026-12-09 18:15:23
+IngridLok,2,2,Cat + meow,161,False,13,BY BY OY,False,different,2005,True,False,2026-12-09 18:15:28
+IngridLok,2,2,Cat + meow,162,False,8,BY BY AX,False,different,5506,True,False,2026-12-09 18:15:36
+IngridLok,2,2,Cat + meow,163,False,5,BY BY BY,True,same,1892,True,False,2026-12-09 18:15:41
+IngridLok,2,2,Cat + meow,164,False,5,BY BY BY,True,same,1363,True,False,2026-12-09 18:15:46
+IngridLok,2,2,Cat + meow,165,False,5,BY BY BY,True,same,707,True,False,2026-12-09 18:15:49
+IngridLok,2,2,Cat + meow,166,False,14,BY BY OO,False,different,2000,True,False,2026-12-09 18:15:54
+IngridLok,2,2,Cat + meow,167,False,12,BY BY BO,False,different,1538,True,False,2026-12-09 18:15:59
+IngridLok,2,2,Cat + meow,168,False,5,BY BY BY,True,same,755,True,False,2026-12-09 18:16:03
+IngridLok,2,2,Cat + meow,169,False,5,BY BY BY,True,same,793,True,False,2026-12-09 18:16:07
+IngridLok,2,2,Cat + meow,170,False,5,BY BY BY,True,same,2601,True,False,2026-12-09 18:16:12
+IngridLok,2,2,Cat + meow,171,False,5,BY BY BY,True,same,679,True,False,2026-12-09 18:16:16
+IngridLok,2,2,Cat + meow,172,False,5,BY BY BY,True,same,560,True,False,2026-12-09 18:16:20
+IngridLok,2,2,Cat + meow,173,False,5,BY BY BY,True,same,482,True,False,2026-12-09 18:16:23
+IngridLok,2,2,Cat + meow,174,False,5,BY BY BY,True,same,981,True,False,2026-12-09 18:16:27
+IngridLok,2,2,Cat + meow,175,False,5,BY BY BY,True,same,658,True,False,2026-12-09 18:16:31
+IngridLok,2,2,Cat + meow,176,False,5,BY BY BY,True,same,722,True,False,2026-12-09 18:16:35
+IngridLok,2,2,Cat + meow,177,False,5,BY BY BY,True,same,738,True,False,2026-12-09 18:16:39
+IngridLok,2,2,Cat + meow,178,False,5,BY BY BY,True,same,591,True,False,2026-12-09 18:16:42
+IngridLok,2,2,Cat + meow,179,False,14,BY BY OO,False,different,10038,True,False,2026-12-09 18:16:55
+IngridLok,2,2,Cat + meow,180,False,6,BY BY BX,False,different,2476,True,False,2026-12-09 18:17:01
+IngridLok,2,2,Cat + meow,181,False,5,BY BY BY,True,same,970,True,False,2026-12-09 18:17:05
+IngridLok,2,2,Cat + meow,182,False,5,BY BY BY,True,same,1095,True,False,2026-12-09 18:17:09
+IngridLok,2,2,Cat + meow,183,False,6,BY BY BX,False,different,897,True,False,2026-12-09 18:17:13
+IngridLok,2,2,Cat + meow,184,False,5,BY BY BY,True,same,656,True,False,2026-12-09 18:17:17
+IngridLok,2,2,Cat + meow,185,False,7,BY BY AY,False,different,1010,True,False,2026-12-09 18:17:21
+IngridLok,2,2,Cat + meow,186,False,5,BY BY BY,True,same,836,True,False,2026-12-09 18:17:25
+IngridLok,2,2,Cat + meow,187,False,5,BY BY BY,True,same,1084,True,False,2026-12-09 18:17:29
+IngridLok,2,2,Cat + meow,188,False,7,BY BY AY,False,different,3187,True,False,2026-12-09 18:17:35
+IngridLok,2,2,Cat + meow,189,False,14,BY BY OO,False,different,946,True,False,2026-12-09 18:17:39
+IngridLok,2,2,Cat + meow,190,False,6,BY BY BX,False,different,807,True,False,2026-12-09 18:17:43
+IngridLok,2,2,Cat + meow,191,False,5,BY BY BY,True,same,1003,True,False,2026-12-09 18:17:47
+IngridLok,2,2,Cat + meow,192,False,5,BY BY BY,True,same,639,True,False,2026-12-09 18:17:51
+IngridLok,2,2,Cat + meow,193,False,5,BY BY BY,True,same,838,True,False,2026-12-09 18:17:55
+IngridLok,2,2,Cat + meow,194,False,12,BY BY BO,False,different,795,True,False,2026-12-09 18:17:59
+IngridLok,2,2,Cat + meow,195,False,5,BY BY BY,True,same,1401,True,False,2026-12-09 18:18:03
+IngridLok,2,2,Cat + meow,196,False,5,BY BY BY,True,same,772,True,False,2026-12-09 18:18:07
+IngridLok,2,2,Cat + meow,197,False,5,BY BY BY,True,same,621,True,False,2026-12-09 18:18:11
+IngridLok,2,2,Cat + meow,198,False,5,BY BY BY,True,same,970,True,False,2026-12-09 18:18:15
+IngridLok,2,2,Cat + meow,199,False,5,BY BY BY,True,same,1112,True,False,2026-12-09 18:18:19
+IngridLok,2,2,Cat + meow,200,False,12,BY BY BO,False,different,1035,True,False,2026-12-09 18:18:23
+IngridLok,3,1,Dog + bark,1,True,1,AX AX AX,True,same,776,True,False,2026-12-09 19:40:27
+IngridLok,3,1,Dog + bark,2,True,1,AX AX AX,True,same,1830,True,False,2026-12-09 19:40:32
+IngridLok,3,1,Dog + bark,3,True,1,AX AX AX,True,same,5643,True,False,2026-12-09 19:40:40
+IngridLok,3,1,Dog + bark,4,True,1,AX AX AX,True,same,5141,True,False,2026-12-09 19:40:49
+IngridLok,3,1,Dog + bark,5,True,1,AX AX AX,True,same,2089,True,False,2026-12-09 19:40:54
+IngridLok,3,1,Dog + bark,6,True,1,AX AX AX,True,same,6571,True,False,2026-12-09 19:41:03
+IngridLok,3,1,Dog + bark,7,True,1,AX AX AX,True,same,671,True,False,2026-12-09 19:41:07
+IngridLok,3,1,Dog + bark,8,True,1,AX AX AX,True,same,1616,True,False,2026-12-09 19:41:12
+IngridLok,3,1,Dog + bark,9,True,1,AX AX AX,True,same,1380,True,False,2026-12-09 19:41:16
+IngridLok,3,1,Dog + bark,10,True,1,AX AX AX,True,same,897,True,False,2026-12-09 19:41:20
+IngridLok,3,1,Dog + bark,11,True,1,AX AX AX,True,same,980,True,False,2026-12-09 19:41:24
+IngridLok,3,1,Dog + bark,12,True,1,AX AX AX,True,same,595,True,False,2026-12-09 19:41:28
+IngridLok,3,1,Dog + bark,13,True,1,AX AX AX,True,same,1930,True,False,2026-12-09 19:41:33
+IngridLok,3,1,Dog + bark,14,True,1,AX AX AX,True,same,1515,True,False,2026-12-09 19:41:37
+IngridLok,3,1,Dog + bark,15,True,1,AX AX AX,True,same,931,True,False,2026-12-09 19:41:41
+IngridLok,3,1,Dog + bark,16,True,1,AX AX AX,True,same,623,True,False,2026-12-09 19:41:45
+IngridLok,3,1,Dog + bark,17,True,1,AX AX AX,True,same,1806,True,False,2026-12-09 19:41:50
+IngridLok,3,1,Dog + bark,18,True,1,AX AX AX,True,same,1055,True,False,2026-12-09 19:41:54
+IngridLok,3,1,Dog + bark,19,True,1,AX AX AX,True,same,1240,True,False,2026-12-09 19:41:58
+IngridLok,3,1,Dog + bark,20,True,1,AX AX AX,True,same,2905,True,False,2026-12-09 19:42:04
+IngridLok,3,1,Dog + bark,21,False,9,AX AX AO,False,different,1073,True,False,2026-12-09 19:42:09
+IngridLok,3,1,Dog + bark,22,False,1,AX AX AX,True,same,1975,True,False,2026-12-09 19:42:14
+IngridLok,3,1,Dog + bark,23,False,1,AX AX AX,True,same,830,True,False,2026-12-09 19:42:17
+IngridLok,3,1,Dog + bark,24,False,9,AX AX AO,False,different,991,True,False,2026-12-09 19:42:22
+IngridLok,3,1,Dog + bark,25,False,9,AX AX AO,False,different,847,True,False,2026-12-09 19:42:25
+IngridLok,3,1,Dog + bark,26,False,1,AX AX AX,True,same,1145,True,False,2026-12-09 19:42:30
+IngridLok,3,1,Dog + bark,27,False,1,AX AX AX,True,same,796,True,False,2026-12-09 19:42:34
+IngridLok,3,1,Dog + bark,28,False,1,AX AX AX,True,same,1557,True,False,2026-12-09 19:42:38
+IngridLok,3,1,Dog + bark,29,False,3,AX AX BX,False,same,1191,False,False,2026-12-09 19:42:42
+IngridLok,3,1,Dog + bark,30,False,1,AX AX AX,True,same,1682,True,False,2026-12-09 19:42:47
+IngridLok,3,1,Dog + bark,31,False,11,AX AX OO,False,different,1410,True,False,2026-12-09 19:42:52
+IngridLok,3,1,Dog + bark,32,False,1,AX AX AX,True,same,1332,True,False,2026-12-09 19:42:56
+IngridLok,3,1,Dog + bark,33,False,1,AX AX AX,True,same,1046,True,False,2026-12-09 19:43:00
+IngridLok,3,1,Dog + bark,34,False,1,AX AX AX,True,same,744,True,False,2026-12-09 19:43:04
+IngridLok,3,1,Dog + bark,35,False,1,AX AX AX,True,same,737,True,False,2026-12-09 19:43:08
+IngridLok,3,1,Dog + bark,36,False,1,AX AX AX,True,same,814,True,False,2026-12-09 19:43:12
+IngridLok,3,1,Dog + bark,37,False,10,AX AX OX,False,same,2063,False,False,2026-12-09 19:43:17
+IngridLok,3,1,Dog + bark,38,False,1,AX AX AX,True,same,667,True,False,2026-12-09 19:43:20
+IngridLok,3,1,Dog + bark,39,False,2,AX AX AY,False,different,1036,True,False,2026-12-09 19:43:25
+IngridLok,3,1,Dog + bark,40,False,9,AX AX AO,False,different,879,True,False,2026-12-09 19:43:28
+IngridLok,3,1,Dog + bark,41,False,3,AX AX BX,False,different,1422,True,False,2026-12-09 19:43:33
+IngridLok,3,1,Dog + bark,42,False,3,AX AX BX,False,different,1039,True,False,2026-12-09 19:43:37
+IngridLok,3,1,Dog + bark,43,False,1,AX AX AX,True,same,3140,True,False,2026-12-09 19:43:43
+IngridLok,3,1,Dog + bark,44,False,1,AX AX AX,True,same,522,True,False,2026-12-09 19:43:47
+IngridLok,3,1,Dog + bark,45,False,1,AX AX AX,True,same,605,True,False,2026-12-09 19:43:51
+IngridLok,3,1,Dog + bark,46,False,1,AX AX AX,True,same,523,True,False,2026-12-09 19:43:54
+IngridLok,3,1,Dog + bark,47,False,1,AX AX AX,True,same,603,True,False,2026-12-09 19:43:58
+IngridLok,3,1,Dog + bark,48,False,9,AX AX AO,False,different,1094,True,False,2026-12-09 19:44:02
+IngridLok,3,1,Dog + bark,49,False,2,AX AX AY,False,different,763,True,False,2026-12-09 19:44:06
+IngridLok,3,1,Dog + bark,50,False,1,AX AX AX,True,same,659,True,False,2026-12-09 19:44:09
+IngridLok,3,1,Dog + bark,51,False,1,AX AX AX,True,same,573,True,False,2026-12-09 19:44:13
+IngridLok,3,1,Dog + bark,52,False,11,AX AX OO,False,different,1074,True,False,2026-12-09 19:44:17
+IngridLok,3,1,Dog + bark,53,False,4,AX AX BY,False,different,806,True,False,2026-12-09 19:44:21
+IngridLok,3,1,Dog + bark,54,False,3,AX AX BX,False,different,1131,True,False,2026-12-09 19:44:25
+IngridLok,3,1,Dog + bark,55,False,1,AX AX AX,True,different,1378,False,False,2026-12-09 19:44:30
+IngridLok,3,1,Dog + bark,56,False,1,AX AX AX,True,same,1363,True,False,2026-12-09 19:44:34
+IngridLok,3,1,Dog + bark,57,False,1,AX AX AX,True,same,506,True,False,2026-12-09 19:44:38
+IngridLok,3,1,Dog + bark,58,False,1,AX AX AX,True,same,459,True,False,2026-12-09 19:44:41
+IngridLok,3,1,Dog + bark,59,False,1,AX AX AX,True,same,307,True,False,2026-12-09 19:44:45
+IngridLok,3,1,Dog + bark,60,False,2,AX AX AY,False,different,688,True,False,2026-12-09 19:44:48
+IngridLok,3,1,Dog + bark,61,False,1,AX AX AX,True,same,443,True,False,2026-12-09 19:44:52
+IngridLok,3,1,Dog + bark,62,False,1,AX AX AX,True,same,332,True,False,2026-12-09 19:44:55
+IngridLok,3,1,Dog + bark,63,False,1,AX AX AX,True,same,456,True,False,2026-12-09 19:44:59
+IngridLok,3,1,Dog + bark,64,False,1,AX AX AX,True,same,454,True,False,2026-12-09 19:45:02
+IngridLok,3,1,Dog + bark,65,False,1,AX AX AX,True,same,446,True,False,2026-12-09 19:45:06
+IngridLok,3,1,Dog + bark,66,False,1,AX AX AX,True,same,342,True,False,2026-12-09 19:45:09
+IngridLok,3,1,Dog + bark,67,False,1,AX AX AX,True,same,488,True,False,2026-12-09 19:45:13
+IngridLok,3,1,Dog + bark,68,False,1,AX AX AX,True,same,273,True,False,2026-12-09 19:45:16
+IngridLok,3,1,Dog + bark,69,False,1,AX AX AX,True,same,357,True,False,2026-12-09 19:45:20
+IngridLok,3,1,Dog + bark,70,False,3,AX AX BX,False,different,1162,True,False,2026-12-09 19:45:24
+IngridLok,3,1,Dog + bark,71,False,1,AX AX AX,True,same,298,True,False,2026-12-09 19:45:27
+IngridLok,3,1,Dog + bark,72,False,1,AX AX AX,True,same,310,True,False,2026-12-09 19:45:31
+IngridLok,3,1,Dog + bark,73,False,1,AX AX AX,True,same,292,True,False,2026-12-09 19:45:34
+IngridLok,3,1,Dog + bark,74,False,1,AX AX AX,True,same,389,True,False,2026-12-09 19:45:37
+IngridLok,3,1,Dog + bark,75,False,11,AX AX OO,False,different,1094,True,False,2026-12-09 19:45:41
+IngridLok,3,1,Dog + bark,76,False,4,AX AX BY,False,different,1071,True,False,2026-12-09 19:45:46
+IngridLok,3,1,Dog + bark,77,False,2,AX AX AY,False,different,2205,True,False,2026-12-09 19:45:51
+IngridLok,3,1,Dog + bark,78,False,1,AX AX AX,True,different,1074,False,False,2026-12-09 19:45:55
+IngridLok,3,1,Dog + bark,79,False,11,AX AX OO,False,different,1022,True,False,2026-12-09 19:45:59
+IngridLok,3,1,Dog + bark,80,False,10,AX AX OX,False,different,1091,True,False,2026-12-09 19:46:03
+IngridLok,3,1,Dog + bark,81,False,1,AX AX AX,True,same,1166,True,False,2026-12-09 19:46:07
+IngridLok,3,1,Dog + bark,82,False,1,AX AX AX,True,same,422,True,False,2026-12-09 19:46:11
+IngridLok,3,1,Dog + bark,83,False,1,AX AX AX,True,same,347,True,False,2026-12-09 19:46:14
+IngridLok,3,1,Dog + bark,84,False,1,AX AX AX,True,same,321,True,False,2026-12-09 19:46:18
+IngridLok,3,1,Dog + bark,85,False,1,AX AX AX,True,same,697,True,False,2026-12-09 19:46:22
+IngridLok,3,1,Dog + bark,86,False,10,AX AX OX,False,different,1033,True,False,2026-12-09 19:46:26
+IngridLok,3,1,Dog + bark,87,False,3,AX AX BX,False,different,958,True,False,2026-12-09 19:46:30
+IngridLok,3,1,Dog + bark,88,False,1,AX AX AX,True,same,375,True,False,2026-12-09 19:46:33
+IngridLok,3,1,Dog + bark,89,False,1,AX AX AX,True,same,762,True,False,2026-12-09 19:46:37
+IngridLok,3,1,Dog + bark,90,False,1,AX AX AX,True,same,3331,True,False,2026-12-09 19:46:43
+IngridLok,3,1,Dog + bark,91,False,1,AX AX AX,True,same,463,True,False,2026-12-09 19:46:47
+IngridLok,3,1,Dog + bark,92,False,1,AX AX AX,True,same,398,True,False,2026-12-09 19:46:50
+IngridLok,3,1,Dog + bark,93,False,1,AX AX AX,True,same,1453,True,False,2026-12-09 19:46:55
+IngridLok,3,1,Dog + bark,94,False,1,AX AX AX,True,same,347,True,False,2026-12-09 19:46:58
+IngridLok,3,1,Dog + bark,95,False,10,AX AX OX,False,different,1015,True,False,2026-12-09 19:47:02
+IngridLok,3,1,Dog + bark,96,False,1,AX AX AX,True,same,672,True,False,2026-12-09 19:47:06
+IngridLok,3,1,Dog + bark,97,False,10,AX AX OX,False,different,1049,True,False,2026-12-09 19:47:10
+IngridLok,3,1,Dog + bark,98,False,1,AX AX AX,True,same,414,True,False,2026-12-09 19:47:14
+IngridLok,3,1,Dog + bark,99,False,1,AX AX AX,True,same,438,True,False,2026-12-09 19:47:17
+IngridLok,3,1,Dog + bark,100,False,1,AX AX AX,True,same,413,True,False,2026-12-09 19:47:21
+IngridLok,3,1,Dog + bark,101,False,4,AX AX BY,False,different,1330,True,False,2026-12-09 19:47:25
+IngridLok,3,1,Dog + bark,102,False,1,AX AX AX,True,same,641,True,False,2026-12-09 19:47:29
+IngridLok,3,1,Dog + bark,103,False,2,AX AX AY,False,different,1097,True,False,2026-12-09 19:47:33
+IngridLok,3,1,Dog + bark,104,False,9,AX AX AO,False,different,889,True,False,2026-12-09 19:47:37
+IngridLok,3,1,Dog + bark,105,False,1,AX AX AX,True,same,1608,True,False,2026-12-09 19:47:41
+IngridLok,3,1,Dog + bark,106,False,4,AX AX BY,False,different,1037,True,False,2026-12-09 19:47:46
+IngridLok,3,1,Dog + bark,107,False,4,AX AX BY,False,different,827,True,False,2026-12-09 19:47:49
+IngridLok,3,1,Dog + bark,108,False,1,AX AX AX,True,same,541,True,False,2026-12-09 19:47:53
+IngridLok,3,1,Dog + bark,109,False,11,AX AX OO,False,different,2228,True,False,2026-12-09 19:47:58
+IngridLok,3,1,Dog + bark,110,False,1,AX AX AX,True,same,553,True,False,2026-12-09 19:48:02
+IngridLok,3,1,Dog + bark,111,False,9,AX AX AO,False,different,1265,True,False,2026-12-09 19:48:06
+IngridLok,3,1,Dog + bark,112,False,1,AX AX AX,True,same,2315,True,False,2026-12-09 19:48:12
+IngridLok,3,1,Dog + bark,113,False,1,AX AX AX,True,same,1091,True,False,2026-12-09 19:48:16
+IngridLok,3,1,Dog + bark,114,False,1,AX AX AX,True,same,716,True,False,2026-12-09 19:48:20
+IngridLok,3,1,Dog + bark,115,False,1,AX AX AX,True,same,673,True,False,2026-12-09 19:48:23
+IngridLok,3,1,Dog + bark,116,False,3,AX AX BX,False,different,990,True,False,2026-12-09 19:48:27
+IngridLok,3,1,Dog + bark,117,False,11,AX AX OO,False,different,1153,True,False,2026-12-09 19:48:32
+IngridLok,3,1,Dog + bark,118,False,11,AX AX OO,False,different,999,True,False,2026-12-09 19:48:36
+IngridLok,3,1,Dog + bark,119,False,1,AX AX AX,True,same,473,True,False,2026-12-09 19:48:39
+IngridLok,3,1,Dog + bark,120,False,2,AX AX AY,False,different,1094,True,False,2026-12-09 19:48:43
+IngridLok,3,1,Dog + bark,121,False,9,AX AX AO,False,different,1417,True,False,2026-12-09 19:48:48
+IngridLok,3,1,Dog + bark,122,False,1,AX AX AX,True,different,1129,False,False,2026-12-09 19:48:52
+IngridLok,3,1,Dog + bark,123,False,1,AX AX AX,True,different,721,False,False,2026-12-09 19:48:56
+IngridLok,3,1,Dog + bark,124,False,1,AX AX AX,True,same,523,True,False,2026-12-09 19:48:59
+IngridLok,3,1,Dog + bark,125,False,1,AX AX AX,True,same,378,True,False,2026-12-09 19:49:03
+IngridLok,3,1,Dog + bark,126,False,1,AX AX AX,True,same,448,True,False,2026-12-09 19:49:06
+IngridLok,3,1,Dog + bark,127,False,1,AX AX AX,True,same,420,True,False,2026-12-09 19:49:10
+IngridLok,3,1,Dog + bark,128,False,1,AX AX AX,True,same,455,True,False,2026-12-09 19:49:13
+IngridLok,3,1,Dog + bark,129,False,3,AX AX BX,False,different,1073,True,False,2026-12-09 19:49:18
+IngridLok,3,1,Dog + bark,130,False,1,AX AX AX,True,same,409,True,False,2026-12-09 19:49:21
+IngridLok,3,1,Dog + bark,131,False,1,AX AX AX,True,same,1201,True,False,2026-12-09 19:49:25
+IngridLok,3,1,Dog + bark,132,False,1,AX AX AX,True,same,1280,True,False,2026-12-09 19:49:30
+IngridLok,3,1,Dog + bark,133,False,1,AX AX AX,True,same,408,True,False,2026-12-09 19:49:33
+IngridLok,3,1,Dog + bark,134,False,10,AX AX OX,False,different,906,True,False,2026-12-09 19:49:37
+IngridLok,3,1,Dog + bark,135,False,4,AX AX BY,False,different,961,True,False,2026-12-09 19:49:41
+IngridLok,3,1,Dog + bark,136,False,4,AX AX BY,False,different,1686,True,False,2026-12-09 19:49:46
+IngridLok,3,1,Dog + bark,137,False,1,AX AX AX,True,same,433,True,False,2026-12-09 19:49:49
+IngridLok,3,1,Dog + bark,138,False,1,AX AX AX,True,same,501,True,False,2026-12-09 19:49:53
+IngridLok,3,1,Dog + bark,139,False,1,AX AX AX,True,same,468,True,False,2026-12-09 19:49:56
+IngridLok,3,1,Dog + bark,140,False,1,AX AX AX,True,same,530,True,False,2026-12-09 19:50:00
+IngridLok,3,1,Dog + bark,141,False,1,AX AX AX,True,same,597,True,False,2026-12-09 19:50:04
+IngridLok,3,1,Dog + bark,142,False,1,AX AX AX,True,same,429,True,False,2026-12-09 19:50:07
+IngridLok,3,1,Dog + bark,143,False,10,AX AX OX,False,different,1831,True,False,2026-12-09 19:50:12
+IngridLok,3,1,Dog + bark,144,False,9,AX AX AO,False,different,1072,True,False,2026-12-09 19:50:16
+IngridLok,3,1,Dog + bark,145,False,1,AX AX AX,True,same,414,True,False,2026-12-09 19:50:20
+IngridLok,3,1,Dog + bark,146,False,1,AX AX AX,True,same,421,True,False,2026-12-09 19:50:23
+IngridLok,3,1,Dog + bark,147,False,1,AX AX AX,True,same,355,True,False,2026-12-09 19:50:27
+IngridLok,3,1,Dog + bark,148,False,1,AX AX AX,True,same,404,True,False,2026-12-09 19:50:30
+IngridLok,3,1,Dog + bark,149,False,1,AX AX AX,True,same,371,True,False,2026-12-09 19:50:34
+IngridLok,3,1,Dog + bark,150,False,1,AX AX AX,True,same,440,True,False,2026-12-09 19:50:37
+IngridLok,3,1,Dog + bark,151,False,1,AX AX AX,True,same,346,True,False,2026-12-09 19:50:40
+IngridLok,3,1,Dog + bark,152,False,1,AX AX AX,True,same,357,True,False,2026-12-09 19:50:44
+IngridLok,3,1,Dog + bark,153,False,11,AX AX OO,False,different,782,True,False,2026-12-09 19:50:48
+IngridLok,3,1,Dog + bark,154,False,1,AX AX AX,True,same,476,True,False,2026-12-09 19:50:51
+IngridLok,3,1,Dog + bark,155,False,1,AX AX AX,True,same,417,True,False,2026-12-09 19:50:55
+IngridLok,3,1,Dog + bark,156,False,1,AX AX AX,True,same,414,True,False,2026-12-09 19:50:58
+IngridLok,3,1,Dog + bark,157,False,3,AX AX BX,False,different,510,True,False,2026-12-09 19:51:02
+IngridLok,3,1,Dog + bark,158,False,1,AX AX AX,True,same,597,True,False,2026-12-09 19:51:05
+IngridLok,3,1,Dog + bark,159,False,4,AX AX BY,False,different,543,True,False,2026-12-09 19:51:09
+IngridLok,3,1,Dog + bark,160,False,1,AX AX AX,True,same,466,True,False,2026-12-09 19:51:13
+IngridLok,3,1,Dog + bark,161,False,1,AX AX AX,True,same,497,True,False,2026-12-09 19:51:16
+IngridLok,3,1,Dog + bark,162,False,1,AX AX AX,True,same,616,True,False,2026-12-09 19:51:20
+IngridLok,3,1,Dog + bark,163,False,10,AX AX OX,False,different,1023,True,False,2026-12-09 19:51:24
+IngridLok,3,1,Dog + bark,164,False,1,AX AX AX,True,same,1808,True,False,2026-12-09 19:51:29
+IngridLok,3,1,Dog + bark,165,False,1,AX AX AX,True,same,1264,True,False,2026-12-09 19:51:33
+IngridLok,3,1,Dog + bark,166,False,1,AX AX AX,True,same,565,True,False,2026-12-09 19:51:37
+IngridLok,3,1,Dog + bark,167,False,1,AX AX AX,True,same,561,True,False,2026-12-09 19:51:40
+IngridLok,3,1,Dog + bark,168,False,1,AX AX AX,True,same,457,True,False,2026-12-09 19:51:44
+IngridLok,3,1,Dog + bark,169,False,1,AX AX AX,True,same,450,True,False,2026-12-09 19:51:47
+IngridLok,3,1,Dog + bark,170,False,1,AX AX AX,True,same,448,True,False,2026-12-09 19:51:51
+IngridLok,3,1,Dog + bark,171,False,1,AX AX AX,True,same,340,True,False,2026-12-09 19:51:54
+IngridLok,3,1,Dog + bark,172,False,1,AX AX AX,True,same,391,True,False,2026-12-09 19:51:58
+IngridLok,3,1,Dog + bark,173,False,1,AX AX AX,True,same,470,True,False,2026-12-09 19:52:01
+IngridLok,3,1,Dog + bark,174,False,1,AX AX AX,True,same,438,True,False,2026-12-09 19:52:05
+IngridLok,3,1,Dog + bark,175,False,11,AX AX OO,False,different,544,True,False,2026-12-09 19:52:08
+IngridLok,3,1,Dog + bark,176,False,11,AX AX OO,False,different,665,True,False,2026-12-09 19:52:12
+IngridLok,3,1,Dog + bark,177,False,10,AX AX OX,False,different,882,True,False,2026-12-09 19:52:16
+IngridLok,3,1,Dog + bark,178,False,1,AX AX AX,True,same,549,True,False,2026-12-09 19:52:20
+IngridLok,3,1,Dog + bark,179,False,10,AX AX OX,False,different,671,True,False,2026-12-09 19:52:23
+IngridLok,3,1,Dog + bark,180,False,2,AX AX AY,False,different,681,True,False,2026-12-09 19:52:27
+IngridLok,3,1,Dog + bark,181,False,2,AX AX AY,False,different,606,True,False,2026-12-09 19:52:31
+IngridLok,3,1,Dog + bark,182,False,1,AX AX AX,True,same,990,True,False,2026-12-09 19:52:35
+IngridLok,3,1,Dog + bark,183,False,1,AX AX AX,True,same,775,True,False,2026-12-09 19:52:39
+IngridLok,3,1,Dog + bark,184,False,1,AX AX AX,True,same,1074,True,False,2026-12-09 19:52:43
+IngridLok,3,1,Dog + bark,185,False,4,AX AX BY,False,different,1012,True,False,2026-12-09 19:52:47
+IngridLok,3,1,Dog + bark,186,False,1,AX AX AX,True,same,1208,True,False,2026-12-09 19:52:51
+IngridLok,3,1,Dog + bark,187,False,9,AX AX AO,False,different,1094,True,False,2026-12-09 19:52:55
+IngridLok,3,1,Dog + bark,188,False,1,AX AX AX,True,same,499,True,False,2026-12-09 19:52:59
+IngridLok,3,1,Dog + bark,189,False,2,AX AX AY,False,different,1628,True,False,2026-12-09 19:53:04
+IngridLok,3,1,Dog + bark,190,False,2,AX AX AY,False,different,1487,True,False,2026-12-09 19:53:08
+IngridLok,3,1,Dog + bark,191,False,1,AX AX AX,True,same,671,True,False,2026-12-09 19:53:12
+IngridLok,3,1,Dog + bark,192,False,1,AX AX AX,True,same,737,True,False,2026-12-09 19:53:16
+IngridLok,3,1,Dog + bark,193,False,1,AX AX AX,True,same,540,True,False,2026-12-09 19:53:19
+IngridLok,3,1,Dog + bark,194,False,1,AX AX AX,True,same,724,True,False,2026-12-09 19:53:23
+IngridLok,3,1,Dog + bark,195,False,4,AX AX BY,False,different,2256,True,False,2026-12-09 19:53:28
+IngridLok,3,1,Dog + bark,196,False,3,AX AX BX,False,different,956,True,False,2026-12-09 19:53:32
+IngridLok,3,1,Dog + bark,197,False,1,AX AX AX,True,same,463,True,False,2026-12-09 19:53:36
+IngridLok,3,1,Dog + bark,198,False,1,AX AX AX,True,same,461,True,False,2026-12-09 19:53:40
+IngridLok,3,1,Dog + bark,199,False,1,AX AX AX,True,same,412,True,False,2026-12-09 19:53:43
+IngridLok,3,1,Dog + bark,200,False,1,AX AX AX,True,same,470,True,False,2026-12-09 19:53:47
+IngridLok,4,3,Dog picture only,1,True,15,A A A,True,same,1598,True,False,2026-12-09 19:56:42
+IngridLok,4,3,Dog picture only,2,True,15,A A A,True,same,770,True,False,2026-12-09 19:56:46
+IngridLok,4,3,Dog picture only,3,True,15,A A A,True,same,789,True,False,2026-12-09 19:56:50
+IngridLok,4,3,Dog picture only,4,True,15,A A A,True,same,630,True,False,2026-12-09 19:56:53
+IngridLok,4,3,Dog picture only,5,True,15,A A A,True,same,314,True,False,2026-12-09 19:56:57
+IngridLok,4,3,Dog picture only,6,True,15,A A A,True,same,606,True,False,2026-12-09 19:57:00
+IngridLok,4,3,Dog picture only,7,True,15,A A A,True,same,373,True,False,2026-12-09 19:57:04
+IngridLok,4,3,Dog picture only,8,True,15,A A A,True,same,375,True,False,2026-12-09 19:57:07
+IngridLok,4,3,Dog picture only,9,True,15,A A A,True,same,450,True,False,2026-12-09 19:57:11
+IngridLok,4,3,Dog picture only,10,True,15,A A A,True,same,330,True,False,2026-12-09 19:57:14
+IngridLok,4,3,Dog picture only,11,True,15,A A A,True,same,354,True,False,2026-12-09 19:57:18
+IngridLok,4,3,Dog picture only,12,True,15,A A A,True,same,293,True,False,2026-12-09 19:57:21
+IngridLok,4,3,Dog picture only,13,True,15,A A A,True,same,363,True,False,2026-12-09 19:57:24
+IngridLok,4,3,Dog picture only,14,True,15,A A A,True,same,289,True,False,2026-12-09 19:57:28
+IngridLok,4,3,Dog picture only,15,True,15,A A A,True,same,664,True,False,2026-12-09 19:57:32
+IngridLok,4,3,Dog picture only,16,True,15,A A A,True,same,372,True,False,2026-12-09 19:57:35
+IngridLok,4,3,Dog picture only,17,True,15,A A A,True,same,913,True,False,2026-12-09 19:57:39
+IngridLok,4,3,Dog picture only,18,True,15,A A A,True,same,731,True,False,2026-12-09 19:57:43
+IngridLok,4,3,Dog picture only,19,True,15,A A A,True,same,629,True,False,2026-12-09 19:57:46
+IngridLok,4,3,Dog picture only,20,True,15,A A A,True,same,563,True,False,2026-12-09 19:57:50
+IngridLok,4,3,Dog picture only,21,False,16,A A B,False,different,1173,True,False,2026-12-09 19:57:54
+IngridLok,4,3,Dog picture only,22,False,15,A A A,True,same,1042,True,False,2026-12-09 19:57:58
+IngridLok,4,3,Dog picture only,23,False,17,A A O,False,different,1533,True,False,2026-12-09 19:58:03
+IngridLok,4,3,Dog picture only,24,False,16,A A B,False,different,1537,True,False,2026-12-09 19:58:08
+IngridLok,4,3,Dog picture only,25,False,15,A A A,True,same,721,True,False,2026-12-09 19:58:11
+IngridLok,4,3,Dog picture only,26,False,15,A A A,True,same,755,True,False,2026-12-09 19:58:15
+IngridLok,4,3,Dog picture only,27,False,15,A A A,True,same,662,True,False,2026-12-09 19:58:19
+IngridLok,4,3,Dog picture only,28,False,17,A A O,False,different,728,True,False,2026-12-09 19:58:23
+IngridLok,4,3,Dog picture only,29,False,15,A A A,True,same,852,True,False,2026-12-09 19:58:27
+IngridLok,4,3,Dog picture only,30,False,16,A A B,False,different,713,True,False,2026-12-09 19:58:30
+IngridLok,4,3,Dog picture only,31,False,15,A A A,True,same,723,True,False,2026-12-09 19:58:34
+IngridLok,4,3,Dog picture only,32,False,17,A A O,False,different,597,True,False,2026-12-09 19:58:38
+IngridLok,4,3,Dog picture only,33,False,17,A A O,False,different,618,True,False,2026-12-09 19:58:42
+IngridLok,4,3,Dog picture only,34,False,15,A A A,True,same,563,True,False,2026-12-09 19:58:45
+IngridLok,4,3,Dog picture only,35,False,17,A A O,False,different,536,True,False,2026-12-09 19:58:49
+IngridLok,4,3,Dog picture only,36,False,15,A A A,True,same,576,True,False,2026-12-09 19:58:52
+IngridLok,4,3,Dog picture only,37,False,15,A A A,True,same,596,True,False,2026-12-09 19:58:56
+IngridLok,4,3,Dog picture only,38,False,17,A A O,False,different,1378,True,False,2026-12-09 19:59:01
+IngridLok,4,3,Dog picture only,39,False,16,A A B,False,different,656,True,False,2026-12-09 19:59:04
+IngridLok,4,3,Dog picture only,40,False,16,A A B,False,different,625,True,False,2026-12-09 19:59:08
+IngridLok,4,3,Dog picture only,41,False,17,A A O,False,different,614,True,False,2026-12-09 19:59:12
+IngridLok,4,3,Dog picture only,42,False,17,A A O,False,different,446,True,False,2026-12-09 19:59:15
+IngridLok,4,3,Dog picture only,43,False,15,A A A,True,same,726,True,False,2026-12-09 19:59:19
+IngridLok,4,3,Dog picture only,44,False,15,A A A,True,same,800,True,False,2026-12-09 19:59:23
+IngridLok,4,3,Dog picture only,45,False,15,A A A,True,same,897,True,False,2026-12-09 19:59:27
+IngridLok,4,3,Dog picture only,46,False,15,A A A,True,same,521,True,False,2026-12-09 19:59:30
+IngridLok,4,3,Dog picture only,47,False,15,A A A,True,same,521,True,False,2026-12-09 19:59:34
+IngridLok,4,3,Dog picture only,48,False,15,A A A,True,same,714,True,False,2026-12-09 19:59:38
+IngridLok,4,3,Dog picture only,49,False,15,A A A,True,same,494,True,False,2026-12-09 19:59:41
+IngridLok,4,3,Dog picture only,50,False,16,A A B,False,different,1046,True,False,2026-12-09 19:59:45
+IngridLok,4,3,Dog picture only,51,False,15,A A A,True,same,421,True,False,2026-12-09 19:59:49
+IngridLok,4,3,Dog picture only,52,False,16,A A B,False,different,945,True,False,2026-12-09 19:59:53
+IngridLok,4,3,Dog picture only,53,False,15,A A A,True,same,602,True,False,2026-12-09 19:59:57
+IngridLok,4,3,Dog picture only,54,False,16,A A B,False,different,905,True,False,2026-12-09 20:00:01
+IngridLok,4,3,Dog picture only,55,False,17,A A O,False,different,807,True,False,2026-12-09 20:00:04
+IngridLok,4,3,Dog picture only,56,False,15,A A A,True,same,565,True,False,2026-12-09 20:00:08
+IngridLok,4,3,Dog picture only,57,False,16,A A B,False,different,921,True,False,2026-12-09 20:00:12
+IngridLok,4,3,Dog picture only,58,False,15,A A A,True,same,453,True,False,2026-12-09 20:00:16
+IngridLok,4,3,Dog picture only,59,False,17,A A O,False,different,845,True,False,2026-12-09 20:00:19
+IngridLok,4,3,Dog picture only,60,False,15,A A A,True,same,475,True,False,2026-12-09 20:00:23
+IngridLok,4,3,Dog picture only,61,False,15,A A A,True,same,1030,True,False,2026-12-09 20:00:27
+IngridLok,4,3,Dog picture only,62,False,15,A A A,True,same,443,True,False,2026-12-09 20:00:31
+IngridLok,4,3,Dog picture only,63,False,15,A A A,True,same,367,True,False,2026-12-09 20:00:34
+IngridLok,4,3,Dog picture only,64,False,15,A A A,True,same,651,True,False,2026-12-09 20:00:38
+IngridLok,4,3,Dog picture only,65,False,15,A A A,True,same,497,True,False,2026-12-09 20:00:41
+IngridLok,4,3,Dog picture only,66,False,16,A A B,False,different,926,True,False,2026-12-09 20:00:45
+IngridLok,5,4,Cat picture only,1,True,18,B B B,True,same,649,True,False,2026-12-09 20:01:03
+IngridLok,5,4,Cat picture only,2,True,18,B B B,True,same,688,True,False,2026-12-09 20:01:06
+IngridLok,5,4,Cat picture only,3,True,18,B B B,True,same,355,True,False,2026-12-09 20:01:10
+IngridLok,5,4,Cat picture only,4,True,18,B B B,True,same,296,True,False,2026-12-09 20:01:13
+IngridLok,5,4,Cat picture only,5,True,18,B B B,True,same,321,True,False,2026-12-09 20:01:17
+IngridLok,5,4,Cat picture only,6,True,18,B B B,True,same,419,True,False,2026-12-09 20:01:20
+IngridLok,5,4,Cat picture only,7,True,18,B B B,True,same,363,True,False,2026-12-09 20:01:24
+IngridLok,5,4,Cat picture only,8,True,18,B B B,True,same,336,True,False,2026-12-09 20:01:27
+IngridLok,5,4,Cat picture only,9,True,18,B B B,True,same,443,True,False,2026-12-09 20:01:30
+IngridLok,5,4,Cat picture only,10,True,18,B B B,True,same,380,True,False,2026-12-09 20:01:34
+IngridLok,5,4,Cat picture only,11,True,18,B B B,True,same,339,True,False,2026-12-09 20:01:37
+IngridLok,5,4,Cat picture only,12,True,18,B B B,True,same,443,True,False,2026-12-09 20:01:41
+IngridLok,5,4,Cat picture only,13,True,18,B B B,True,same,515,True,False,2026-12-09 20:01:44
+IngridLok,5,4,Cat picture only,14,True,18,B B B,True,same,686,True,False,2026-12-09 20:01:48
+IngridLok,5,4,Cat picture only,15,True,18,B B B,True,same,333,True,False,2026-12-09 20:01:52
+IngridLok,5,4,Cat picture only,16,True,18,B B B,True,same,312,True,False,2026-12-09 20:01:55
+IngridLok,5,4,Cat picture only,17,True,18,B B B,True,same,521,True,False,2026-12-09 20:01:59
+IngridLok,5,4,Cat picture only,18,True,18,B B B,True,same,675,True,False,2026-12-09 20:02:02
+IngridLok,5,4,Cat picture only,19,True,18,B B B,True,same,978,True,False,2026-12-09 20:02:06
+IngridLok,5,4,Cat picture only,20,True,18,B B B,True,same,489,True,False,2026-12-09 20:02:10
+IngridLok,5,4,Cat picture only,21,False,18,B B B,True,same,346,True,False,2026-12-09 20:02:13
+IngridLok,5,4,Cat picture only,22,False,18,B B B,True,same,528,True,False,2026-12-09 20:02:17
+IngridLok,5,4,Cat picture only,23,False,18,B B B,True,same,486,True,False,2026-12-09 20:02:20
+IngridLok,5,4,Cat picture only,24,False,18,B B B,True,same,484,True,False,2026-12-09 20:02:24
+IngridLok,5,4,Cat picture only,25,False,18,B B B,True,same,350,True,False,2026-12-09 20:02:27
+IngridLok,5,4,Cat picture only,26,False,18,B B B,True,same,537,True,False,2026-12-09 20:02:31
+IngridLok,5,4,Cat picture only,27,False,18,B B B,True,same,636,True,False,2026-12-09 20:02:35
+IngridLok,5,4,Cat picture only,28,False,20,B B O,False,same,509,False,False,2026-12-09 20:02:38
+IngridLok,5,4,Cat picture only,29,False,20,B B O,False,different,1012,True,False,2026-12-09 20:02:42
+IngridLok,5,4,Cat picture only,30,False,20,B B O,False,different,1186,True,False,2026-12-09 20:02:47
+IngridLok,5,4,Cat picture only,31,False,19,B B A,False,different,810,True,False,2026-12-09 20:02:50
+IngridLok,5,4,Cat picture only,32,False,18,B B B,True,same,1079,True,False,2026-12-09 20:02:55
+IngridLok,5,4,Cat picture only,33,False,19,B B A,False,different,671,True,False,2026-12-09 20:02:58
+IngridLok,5,4,Cat picture only,34,False,18,B B B,True,same,670,True,False,2026-12-09 20:03:02
+IngridLok,5,4,Cat picture only,35,False,19,B B A,False,different,720,True,False,2026-12-09 20:03:06
+IngridLok,5,4,Cat picture only,36,False,18,B B B,True,same,622,True,False,2026-12-09 20:03:10
+IngridLok,5,4,Cat picture only,37,False,18,B B B,True,same,503,True,False,2026-12-09 20:03:13
+IngridLok,5,4,Cat picture only,38,False,18,B B B,True,same,392,True,False,2026-12-09 20:03:17
+IngridLok,5,4,Cat picture only,39,False,20,B B O,False,different,546,True,False,2026-12-09 20:03:20
+IngridLok,5,4,Cat picture only,40,False,18,B B B,True,same,436,True,False,2026-12-09 20:03:24
+IngridLok,5,4,Cat picture only,41,False,19,B B A,False,different,536,True,False,2026-12-09 20:03:27
+IngridLok,5,4,Cat picture only,42,False,20,B B O,False,different,704,True,False,2026-12-09 20:03:31
+IngridLok,5,4,Cat picture only,43,False,18,B B B,True,same,687,True,False,2026-12-09 20:03:35
+IngridLok,5,4,Cat picture only,44,False,18,B B B,True,same,442,True,False,2026-12-09 20:03:38
+IngridLok,5,4,Cat picture only,45,False,18,B B B,True,same,462,True,False,2026-12-09 20:03:42
+IngridLok,5,4,Cat picture only,46,False,20,B B O,False,different,460,True,False,2026-12-09 20:03:45
+IngridLok,5,4,Cat picture only,47,False,20,B B O,False,different,454,True,False,2026-12-09 20:03:49
+IngridLok,5,4,Cat picture only,48,False,18,B B B,True,same,591,True,False,2026-12-09 20:03:53
+IngridLok,5,4,Cat picture only,49,False,18,B B B,True,same,768,True,False,2026-12-09 20:03:56
+IngridLok,5,4,Cat picture only,50,False,19,B B A,False,different,512,True,False,2026-12-09 20:04:00
+IngridLok,5,4,Cat picture only,51,False,18,B B B,True,same,323,True,False,2026-12-09 20:04:03
+IngridLok,5,4,Cat picture only,52,False,19,B B A,False,different,497,True,False,2026-12-09 20:04:07
+IngridLok,5,4,Cat picture only,53,False,19,B B A,False,different,485,True,False,2026-12-09 20:04:10
+IngridLok,5,4,Cat picture only,54,False,19,B B A,False,different,456,True,False,2026-12-09 20:04:14
+IngridLok,5,4,Cat picture only,55,False,19,B B A,False,different,661,True,False,2026-12-09 20:04:18
+IngridLok,5,4,Cat picture only,56,False,20,B B O,False,different,788,True,False,2026-12-09 20:04:22
+IngridLok,5,4,Cat picture only,57,False,18,B B B,True,same,742,True,False,2026-12-09 20:04:25
+IngridLok,5,4,Cat picture only,58,False,18,B B B,True,same,448,True,False,2026-12-09 20:04:29
+IngridLok,5,4,Cat picture only,59,False,19,B B A,False,different,917,True,False,2026-12-09 20:04:33
+IngridLok,5,4,Cat picture only,60,False,18,B B B,True,same,580,True,False,2026-12-09 20:04:36
+IngridLok,5,4,Cat picture only,61,False,18,B B B,True,same,487,True,False,2026-12-09 20:04:40
+IngridLok,5,4,Cat picture only,62,False,20,B B O,False,different,488,True,False,2026-12-09 20:04:44
+IngridLok,5,4,Cat picture only,63,False,18,B B B,True,same,1142,True,False,2026-12-09 20:04:48
+IngridLok,5,4,Cat picture only,64,False,18,B B B,True,same,605,True,False,2026-12-09 20:04:51
+IngridLok,5,4,Cat picture only,65,False,20,B B O,False,different,622,True,False,2026-12-09 20:04:55
+IngridLok,5,4,Cat picture only,66,False,18,B B B,True,same,662,True,False,2026-12-09 20:04:59
+IngridLok,6,5,Bark only,1,True,21,X X X,True,same,761,True,False,2026-12-09 20:05:12
+IngridLok,6,5,Bark only,2,True,21,X X X,True,same,631,True,False,2026-12-09 20:05:15
+IngridLok,6,5,Bark only,3,True,21,X X X,True,same,540,True,False,2026-12-09 20:05:19
+IngridLok,6,5,Bark only,4,True,21,X X X,True,same,757,True,False,2026-12-09 20:05:23
+IngridLok,6,5,Bark only,5,True,21,X X X,True,same,1156,True,False,2026-12-09 20:05:27
+IngridLok,6,5,Bark only,6,True,21,X X X,True,same,656,True,False,2026-12-09 20:05:31
+IngridLok,6,5,Bark only,7,True,21,X X X,True,same,977,True,False,2026-12-09 20:05:35
+IngridLok,6,5,Bark only,8,True,21,X X X,True,same,1078,True,False,2026-12-09 20:05:39
+IngridLok,6,5,Bark only,9,True,21,X X X,True,same,462,True,False,2026-12-09 20:05:42
+IngridLok,6,5,Bark only,10,True,21,X X X,True,same,469,True,False,2026-12-09 20:05:46
+IngridLok,6,5,Bark only,11,True,21,X X X,True,same,621,True,False,2026-12-09 20:05:49
+IngridLok,6,5,Bark only,12,True,21,X X X,True,same,655,True,False,2026-12-09 20:05:53
+IngridLok,6,5,Bark only,13,True,21,X X X,True,same,604,True,False,2026-12-09 20:05:57
+IngridLok,6,5,Bark only,14,True,21,X X X,True,same,576,True,False,2026-12-09 20:06:01
+IngridLok,6,5,Bark only,15,True,21,X X X,True,same,494,True,False,2026-12-09 20:06:04
+IngridLok,6,5,Bark only,16,True,21,X X X,True,same,1325,True,False,2026-12-09 20:06:08
+IngridLok,6,5,Bark only,17,True,21,X X X,True,same,1752,True,False,2026-12-09 20:06:13
+IngridLok,6,5,Bark only,18,True,21,X X X,True,same,996,True,False,2026-12-09 20:06:17
+IngridLok,6,5,Bark only,19,True,21,X X X,True,same,473,True,False,2026-12-09 20:06:21
+IngridLok,6,5,Bark only,20,True,21,X X X,True,same,487,True,False,2026-12-09 20:06:24
+IngridLok,6,5,Bark only,21,False,21,X X X,True,same,1059,True,False,2026-12-09 20:06:29
+IngridLok,6,5,Bark only,22,False,23,X X O,False,different,680,True,False,2026-12-09 20:06:32
+IngridLok,6,5,Bark only,23,False,22,X X Y,False,different,903,True,False,2026-12-09 20:06:36
+IngridLok,6,5,Bark only,24,False,21,X X X,True,same,757,True,False,2026-12-09 20:06:40
+IngridLok,6,5,Bark only,25,False,21,X X X,True,same,574,True,False,2026-12-09 20:06:44
+IngridLok,6,5,Bark only,26,False,22,X X Y,False,different,880,True,False,2026-12-09 20:06:48
+IngridLok,6,5,Bark only,27,False,22,X X Y,False,different,675,True,False,2026-12-09 20:06:51
+IngridLok,6,5,Bark only,28,False,23,X X O,False,same,552,False,False,2026-12-09 20:06:55
+IngridLok,6,5,Bark only,29,False,21,X X X,True,same,969,True,False,2026-12-09 20:06:59
+IngridLok,6,5,Bark only,30,False,23,X X O,False,different,1169,True,False,2026-12-09 20:07:03
+IngridLok,6,5,Bark only,31,False,21,X X X,True,same,913,True,False,2026-12-09 20:07:07
+IngridLok,6,5,Bark only,32,False,22,X X Y,False,different,814,True,False,2026-12-09 20:07:11
+IngridLok,6,5,Bark only,33,False,21,X X X,True,same,1889,True,False,2026-12-09 20:07:16
+IngridLok,6,5,Bark only,34,False,21,X X X,True,same,2536,True,False,2026-12-09 20:07:22
+IngridLok,6,5,Bark only,35,False,23,X X O,False,different,1107,True,False,2026-12-09 20:07:26
+IngridLok,6,5,Bark only,36,False,21,X X X,True,same,1729,True,False,2026-12-09 20:07:31
+IngridLok,6,5,Bark only,37,False,21,X X X,True,same,1154,True,False,2026-12-09 20:07:35
+IngridLok,6,5,Bark only,38,False,21,X X X,True,same,802,True,False,2026-12-09 20:07:39
+IngridLok,6,5,Bark only,39,False,21,X X X,True,same,604,True,False,2026-12-09 20:07:42
+IngridLok,6,5,Bark only,40,False,22,X X Y,False,different,1524,True,False,2026-12-09 20:07:47
+IngridLok,6,5,Bark only,41,False,21,X X X,True,same,1197,True,False,2026-12-09 20:07:51
+IngridLok,6,5,Bark only,42,False,21,X X X,True,same,872,True,False,2026-12-09 20:07:55
+IngridLok,6,5,Bark only,43,False,21,X X X,True,same,507,True,False,2026-12-09 20:07:59
+IngridLok,6,5,Bark only,44,False,21,X X X,True,same,913,True,False,2026-12-09 20:08:03
+IngridLok,6,5,Bark only,45,False,21,X X X,True,same,491,True,False,2026-12-09 20:08:06
+IngridLok,6,5,Bark only,46,False,21,X X X,True,same,1199,True,False,2026-12-09 20:08:11
+IngridLok,6,5,Bark only,47,False,22,X X Y,False,different,794,True,False,2026-12-09 20:08:14
+IngridLok,6,5,Bark only,48,False,21,X X X,True,same,2822,True,False,2026-12-09 20:08:20
+IngridLok,6,5,Bark only,49,False,23,X X O,False,different,1730,True,False,2026-12-09 20:08:25
+IngridLok,6,5,Bark only,50,False,21,X X X,True,same,602,True,False,2026-12-09 20:08:29
+IngridLok,6,5,Bark only,51,False,21,X X X,True,same,1679,True,False,2026-12-09 20:08:34
+IngridLok,6,5,Bark only,52,False,23,X X O,False,different,754,True,False,2026-12-09 20:08:37
+IngridLok,6,5,Bark only,53,False,22,X X Y,False,different,801,True,False,2026-12-09 20:08:41
+IngridLok,6,5,Bark only,54,False,21,X X X,True,same,1974,True,False,2026-12-09 20:08:46
+IngridLok,6,5,Bark only,55,False,23,X X O,False,different,560,True,False,2026-12-09 20:08:50
+IngridLok,6,5,Bark only,56,False,23,X X O,False,different,764,True,False,2026-12-09 20:08:54
+IngridLok,6,5,Bark only,57,False,22,X X Y,False,different,2560,True,False,2026-12-09 20:08:59
+IngridLok,6,5,Bark only,58,False,21,X X X,True,same,1027,True,False,2026-12-09 20:09:03
+IngridLok,6,5,Bark only,59,False,21,X X X,True,same,1873,True,False,2026-12-09 20:09:08
+IngridLok,6,5,Bark only,60,False,23,X X O,False,different,557,True,False,2026-12-09 20:09:12
+IngridLok,6,5,Bark only,61,False,21,X X X,True,same,1562,True,False,2026-12-09 20:09:17
+IngridLok,6,5,Bark only,62,False,21,X X X,True,same,941,True,False,2026-12-09 20:09:21
+IngridLok,6,5,Bark only,63,False,22,X X Y,False,different,764,True,False,2026-12-09 20:09:24
+IngridLok,6,5,Bark only,64,False,23,X X O,False,different,954,True,False,2026-12-09 20:09:28
+IngridLok,6,5,Bark only,65,False,22,X X Y,False,different,936,True,False,2026-12-09 20:09:32
+IngridLok,6,5,Bark only,66,False,21,X X X,True,same,1057,True,False,2026-12-09 20:09:37
