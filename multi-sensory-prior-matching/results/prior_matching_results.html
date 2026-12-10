@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multisensory prior matching: results</title>
+<style>
+  :root { --fg:#1f1e1c; --muted:#6b6860; --bg:#faf9f5; --panel:#ffffff; --line:#e4e1d8; --grid:#eeebe3; --ref:#9a968c;
+          --face:#2f6fd0; --ball:#d9822b; --none:#2e9e6b; --follow:#8a5cd1; --rt:#c94f7c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#ecebe6; --muted:#a8a59c; --bg:#1c1b19; --panel:#262522; --line:#3a3833; --grid:#302e2a; --ref:#7d7a72;
+            --face:#6b9ff0; --ball:#f0a058; --none:#5cc495; --follow:#b18cf0; --rt:#ec7fa6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .pm { max-width: 1040px; margin: 0 auto; padding: 24px 16px 48px; display: flex; flex-direction: column; gap: 20px; }
+  h1 { font: 400 28px/1.25 Georgia, "Times New Roman", serif; margin: 0; }
+  h2 { font-size: 17px; font-weight: 600; margin: 0; }
+  .lede { margin: 0; } .lede b { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .sub { font-size: 13px; color: var(--muted); margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
+  .legend li { display: flex; align-items: center; gap: 6px; }
+  .sw { display: inline-block; width: 18px; border-top: 3px solid; border-radius: 2px; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); opacity: .6; }
+  .sq { display: inline-block; width: 8px; height: 8px; background: var(--rt); }
+  .controls { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+  select { font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+  .chart { position: relative; min-height: 260px; }
+  .chart svg { display: block; width: 100%; overflow: visible; }
+  .chart text { fill: var(--muted); font-size: 12px; font-family: inherit; }
+  .tip { position: absolute; top: 4px; pointer-events: none; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.15);
+         border-radius: 8px; padding: 8px 10px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 2; }
+  .tip .h { font-weight: 600; margin-bottom: 4px; }
+  .tip .r { display: flex; justify-content: space-between; gap: 14px; color: var(--muted); }
+  .tip .r.s { color: var(--fg); margin-top: 4px; }
+  .tw { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; } .num { text-align: right; }
+  tr.gs td { border-top: 2px solid var(--line); }
+  .vals { color: var(--muted); }
+  .hl { background: color-mix(in srgb, var(--fg) 6%, transparent); }
+  details { font-size: 13px; color: var(--muted); } details ul { margin: 8px 0 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<div class="pm">
+  <h1>Multisensory prior matching: accuracy and reaction time by condition</h1>
+  <p class="lede" id="takeaway"></p>
+  <div class="controls"><label for="hl">Highlight a participant with ★:</label>
+    <select id="hl"><option value="">None</option></select></div>
+  <ul class="legend">
+    <li><span class="sw" style="border-color:var(--face)"></span>Face block (class mean)</li>
+    <li><span class="sw" style="border-color:var(--ball)"></span>Ball block (class mean)</li>
+    <li><span class="sw" style="border-color:var(--none)"></span>No label (class mean)</li>
+    <li><span class="dot"></span>Each participant</li>
+    <li>★ Highlighted participant</li>
+  </ul>
+  <div class="grid">
+    <section class="card"><h2>Percent correct by noise level and block label</h2>
+      <p class="sub">Face/ball trials only (noise-only trials have no correct answer). Dashed line = 50% chance.</p>
+      <div class="chart" id="acc"></div></section>
+    <section class="card"><h2>Mean reaction time by noise level and block label</h2>
+      <p class="sub">Milliseconds from the answer screen appearing, all trials, excluding trials slower than 3 s.</p>
+      <div class="chart" id="rt"></div></section>
+  </div>
+  <section class="card"><h2>Each participant's blocks, lined up by condition</h2>
+    <p class="sub">Each cell lists the participant's block numbers (position in their session) in that condition, then their percent correct and mean RT pooled over those blocks.</p>
+    <div class="tw"><table id="ctab"></table></div></section>
+  <section class="card"><h2>Noise-only trials: how often answers followed the sound, and how fast</h2>
+    <p class="sub">Trials whose image held no face or ball, only noise. An answer follows the sound when speech is answered "face" or a bouncing ball is answered "ball" (left axis; the dashed line at 50% is what no pull from the sound would give). Reaction time is the mean on those same speech and bouncing-ball trials, excluding trials slower than 3 s (right axis).</p>
+    <p class="lede" id="no-takeaway"></p>
+    <ul class="legend">
+      <li><span class="sw" style="border-color:var(--follow)"></span>Followed the sound, class mean (left axis)</li>
+      <li><span class="sw" style="border-color:var(--rt)"></span><span class="sq"></span>Mean reaction time, class mean (right axis)</li>
+      <li><span class="dot"></span>Each participant</li><li>★ Highlighted participant</li>
+    </ul>
+    <div class="chart" id="no"></div>
+    <div class="tw"><table id="ntab"></table></div>
+    <p class="sub">Participant columns: percent of each participant's noise-only speech and bouncing-ball trials whose answer followed the sound. The "Face" columns show the class average share of "face" answers after each sound.</p></section>
+  <details><summary>How these numbers were made</summary><ul>
+    <li>Data: every complete session uploaded to the multi-sensory-prior-matching project (15 blocks of 80 trials each; 6,000 trials in all). One session stopped after 31 trials was left out; there were no pilot sessions.</li>
+    <li>Anonymized: names and dates removed, participants labelled P1–P5.</li>
+    <li>Conditions: the note shown before each block (face, ball or no label) crossed with that block's noise level gives 9 conditions; each person has 1 or 2 blocks in each.</li>
+    <li>Within a person, trials from all their blocks in a condition are pooled; class values are the average of the participants' values.</li>
+    <li>The label is a hint, not always right: within each label some blocks mostly showed the labelled category and some the other one. Those block types are pooled here.</li>
+    <li>Built 2026-12-10 from the anonymized trial file. This copy is a snapshot: it does not update when new data are uploaded.</li>
+  </ul></details>
+</div>
+<script>
+const D = {"participants":["P1","P2","P3","P4","P5"],"n_trials":6000,"per":[{"participant":"P1","block_label":"ball","noise_level":"high","blocks":"10, 15","pct_correct":53.7,"mean_rt":384},{"participant":"P1","block_label":"ball","noise_level":"low","blocks":"4, 9","pct_correct":92.1,"mean_rt":321},{"participant":"P1","block_label":"ball","noise_level":"medium","blocks":"1","pct_correct":84.3,"mean_rt":379},{"participant":"P1","block_label":"face","noise_level":"high","blocks":"12","pct_correct":58.6,"mean_rt":321},{"participant":"P1","block_label":"face","noise_level":"low","blocks":"3, 14","pct_correct":86.6,"mean_rt":298},{"participant":"P1","block_label":"face","noise_level":"medium","blocks":"5, 8","pct_correct":74.3,"mean_rt":372},{"participant":"P1","block_label":"none","noise_level":"high","blocks":"6, 11","pct_correct":37.9,"mean_rt":420},{"participant":"P1","block_label":"none","noise_level":"low","blocks":"2","pct_correct":94.3,"mean_rt":414},{"participant":"P1","block_label":"none","noise_level":"medium","blocks":"7, 13","pct_correct":65.7,"mean_rt":332},{"participant":"P2","block_label":"ball","noise_level":"high","blocks":"7, 9","pct_correct":58.2,"mean_rt":536},{"participant":"P2","block_label":"ball","noise_level":"low","blocks":"10, 14","pct_correct":99.3,"mean_rt":343},{"participant":"P2","block_label":"ball","noise_level":"medium","blocks":"5","pct_correct":82.9,"mean_rt":503},{"participant":"P2","block_label":"face","noise_level":"high","blocks":"11, 12","pct_correct":57.1,"mean_rt":491},{"participant":"P2","block_label":"face","noise_level":"low","blocks":"4","pct_correct":98.6,"mean_rt":455},{"participant":"P2","block_label":"face","noise_level":"medium","blocks":"2, 13","pct_correct":87.3,"mean_rt":483},{"participant":"P2","block_label":"none","noise_level":"high","blocks":"15","pct_correct":72.9,"mean_rt":397},{"participant":"P2","block_label":"none","noise_level":"low","blocks":"6, 8","pct_correct":97.0,"mean_rt":359},{"participant":"P2","block_label":"none","noise_level":"medium","blocks":"1, 3","pct_correct":81.4,"mean_rt":511},{"participant":"P3","block_label":"ball","noise_level":"high","blocks":"2","pct_correct":54.3,"mean_rt":595},{"participant":"P3","block_label":"ball","noise_level":"low","blocks":"1, 15","pct_correct":99.3,"mean_rt":446},{"participant":"P3","block_label":"ball","noise_level":"medium","blocks":"5, 8","pct_correct":88.6,"mean_rt":370},{"participant":"P3","block_label":"face","noise_level":"high","blocks":"9, 13","pct_correct":67.2,"mean_rt":414},{"participant":"P3","block_label":"face","noise_level":"low","blocks":"3, 6","pct_correct":95.0,"mean_rt":353},{"participant":"P3","block_label":"face","noise_level":"medium","blocks":"12","pct_correct":78.6,"mean_rt":314},{"participant":"P3","block_label":"none","noise_level":"high","blocks":"7, 11","pct_correct":63.6,"mean_rt":375},{"participant":"P3","block_label":"none","noise_level":"low","blocks":"4","pct_correct":95.7,"mean_rt":290},{"participant":"P3","block_label":"none","noise_level":"medium","blocks":"10, 14","pct_correct":91.0,"mean_rt":353},{"participant":"P4","block_label":"ball","noise_level":"high","blocks":"9","pct_correct":47.1,"mean_rt":313},{"participant":"P4","block_label":"ball","noise_level":"low","blocks":"5, 11","pct_correct":97.9,"mean_rt":268},{"participant":"P4","block_label":"ball","noise_level":"medium","blocks":"12, 13","pct_correct":84.3,"mean_rt":250},{"participant":"P4","block_label":"face","noise_level":"high","blocks":"4, 14","pct_correct":50.7,"mean_rt":373},{"participant":"P4","block_label":"face","noise_level":"low","blocks":"1, 6","pct_correct":98.5,"mean_rt":415},{"participant":"P4","block_label":"face","noise_level":"medium","blocks":"8","pct_correct":61.4,"mean_rt":299},{"participant":"P4","block_label":"none","noise_level":"high","blocks":"7, 15","pct_correct":70.9,"mean_rt":293},{"participant":"P4","block_label":"none","noise_level":"low","blocks":"2","pct_correct":95.7,"mean_rt":353},{"participant":"P4","block_label":"none","noise_level":"medium","blocks":"3, 10","pct_correct":72.1,"mean_rt":378},{"participant":"P5","block_label":"ball","noise_level":"high","blocks":"13","pct_correct":55.7,"mean_rt":55},{"participant":"P5","block_label":"ball","noise_level":"low","blocks":"2, 3","pct_correct":70.7,"mean_rt":273},{"participant":"P5","block_label":"ball","noise_level":"medium","blocks":"6, 9","pct_correct":48.5,"mean_rt":39},{"participant":"P5","block_label":"face","noise_level":"high","blocks":"5, 12","pct_correct":45.5,"mean_rt":46},{"participant":"P5","block_label":"face","noise_level":"low","blocks":"15","pct_correct":54.3,"mean_rt":49},{"participant":"P5","block_label":"face","noise_level":"medium","blocks":"7, 8","pct_correct":47.9,"mean_rt":43},{"participant":"P5","block_label":"none","noise_level":"high","blocks":"10, 11","pct_correct":55.0,"mean_rt":40},{"participant":"P5","block_label":"none","noise_level":"low","blocks":"1, 14","pct_correct":69.4,"mean_rt":220},{"participant":"P5","block_label":"none","noise_level":"medium","blocks":"4","pct_correct":51.4,"mean_rt":47}],"cond":[{"block_label":"face","noise_level":"low","pct_correct":86.6,"mean_rt":314},{"block_label":"face","noise_level":"medium","pct_correct":69.9,"mean_rt":302},{"block_label":"face","noise_level":"high","pct_correct":55.8,"mean_rt":329},{"block_label":"ball","noise_level":"low","pct_correct":91.9,"mean_rt":330},{"block_label":"ball","noise_level":"medium","pct_correct":77.7,"mean_rt":308},{"block_label":"ball","noise_level":"high","pct_correct":53.8,"mean_rt":377},{"block_label":"none","noise_level":"low","pct_correct":90.4,"mean_rt":327},{"block_label":"none","noise_level":"medium","pct_correct":72.3,"mean_rt":324},{"block_label":"none","noise_level":"high","pct_correct":60.1,"mean_rt":305}],"by_noise":[{"noise_level":"low","pct_correct":89.6,"mean_rt":324},{"noise_level":"medium","pct_correct":73.3,"mean_rt":312},{"noise_level":"high","pct_correct":56.6,"mean_rt":337}],"by_label":[{"block_label":"face","pct_correct":70.8},{"block_label":"ball","pct_correct":74.5},{"block_label":"none","pct_correct":74.3}],"no_per":[{"participant":"P1","noise_level":"high","trials":39,"followed_pct":53.8,"mean_rt":429,"face_speech":59.1,"face_bounce":52.9,"face_tone":58.8},{"participant":"P1","noise_level":"low","trials":39,"followed_pct":56.4,"mean_rt":317,"face_speech":40.9,"face_bounce":23.5,"face_tone":29.4},{"participant":"P1","noise_level":"medium","trials":39,"followed_pct":48.7,"mean_rt":475,"face_speech":45.5,"face_bounce":47.1,"face_tone":52.9},{"participant":"P2","noise_level":"high","trials":39,"followed_pct":69.2,"mean_rt":500,"face_speech":81.8,"face_bounce":47.1,"face_tone":47.1},{"participant":"P2","noise_level":"low","trials":39,"followed_pct":59.0,"mean_rt":485,"face_speech":50.0,"face_bounce":29.4,"face_tone":47.1},{"participant":"P2","noise_level":"medium","trials":39,"followed_pct":51.3,"mean_rt":570,"face_speech":45.5,"face_bounce":41.2,"face_tone":11.8},{"participant":"P3","noise_level":"high","trials":39,"followed_pct":79.5,"mean_rt":465,"face_speech":63.6,"face_bounce":0.0,"face_tone":35.3},{"participant":"P3","noise_level":"low","trials":39,"followed_pct":64.1,"mean_rt":516,"face_speech":40.9,"face_bounce":5.9,"face_tone":29.4},{"participant":"P3","noise_level":"medium","trials":39,"followed_pct":56.4,"mean_rt":426,"face_speech":31.8,"face_bounce":11.8,"face_tone":23.5},{"participant":"P4","noise_level":"high","trials":39,"followed_pct":43.6,"mean_rt":378,"face_speech":36.4,"face_bounce":47.1,"face_tone":47.1},{"participant":"P4","noise_level":"low","trials":39,"followed_pct":53.8,"mean_rt":487,"face_speech":36.4,"face_bounce":23.5,"face_tone":41.2},{"participant":"P4","noise_level":"medium","trials":39,"followed_pct":35.9,"mean_rt":297,"face_speech":22.7,"face_bounce":47.1,"face_tone":47.1},{"participant":"P5","noise_level":"high","trials":39,"followed_pct":53.8,"mean_rt":50,"face_speech":59.1,"face_bounce":52.9,"face_tone":35.3},{"participant":"P5","noise_level":"low","trials":39,"followed_pct":46.2,"mean_rt":217,"face_speech":45.5,"face_bounce":52.9,"face_tone":35.3},{"participant":"P5","noise_level":"medium","trials":39,"followed_pct":43.6,"mean_rt":42,"face_speech":45.5,"face_bounce":58.8,"face_tone":52.9}],"no_class":[{"noise_level":"low","followed_pct":55.9,"mean_rt":404,"face_speech":42.7,"face_bounce":27.0,"face_tone":36.5},{"noise_level":"medium","followed_pct":47.2,"mean_rt":362,"face_speech":38.2,"face_bounce":41.2,"face_tone":37.6},{"noise_level":"high","followed_pct":60.0,"mean_rt":364,"face_speech":60.0,"face_bounce":40.0,"face_tone":44.7}],"built":"2026-12-10"};
+const NOISE = ['low', 'medium', 'high'];
+const LABELS = [{ key: 'face', name: 'Face block' }, { key: 'ball', name: 'Ball block' }, { key: 'none', name: 'No label' }];
+const COLOR = { face: 'var(--face)', ball: 'var(--ball)', none: 'var(--none)' };
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const f1 = (v) => (v == null ? '—' : v.toFixed(1));
+const NS = 'http://www.w3.org/2000/svg';
+let HL = '';
+
+function el(tag, attrs, parent, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function niceMax(v) { const s = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 2, 2.5, 5, 10]) if (m * s >= v) return m * s; return 10 * s; }
+function ticks(max, n) { const step = niceMax(max / n); const out = []; for (let t = 0; t <= max + 1e-9; t += step) out.push(+t.toFixed(6)); return out; }
+
+function frame(box, H, m, yMax, yFmt, ref, aria) {
+  box.replaceChildren();
+  const W = Math.max(280, box.clientWidth);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, height: H, role: 'img', 'aria-label': aria }, box);
+  const step = (W - m.left - m.right) / NOISE.length;
+  const x = (n) => m.left + step * (NOISE.indexOf(n) + 0.5);
+  const y = (v) => H - m.bottom - (v / yMax) * (H - m.top - m.bottom);
+  for (const t of ticks(yMax, 5)) {
+    el('line', { x1: m.left, x2: W - m.right, y1: y(t), y2: y(t), stroke: 'var(--grid)' }, svg);
+    el('text', { x: m.left - 6, y: y(t), 'text-anchor': 'end', 'dominant-baseline': 'middle' }, svg, yFmt(t));
+  }
+  for (const n of NOISE) el('text', { x: x(n), y: H - m.bottom + 18, 'text-anchor': 'middle' }, svg, cap(n));
+  el('text', { x: (m.left + W - m.right) / 2, y: H - 3, 'text-anchor': 'middle' }, svg, 'Noise level');
+  if (ref != null) el('line', { x1: m.left, x2: W - m.right, y1: y(ref), y2: y(ref), stroke: 'var(--ref)', 'stroke-dasharray': '4 4', 'stroke-width': 1.5 }, svg);
+  return { svg, W, x, y, step };
+}
+function path(svg, pts, color) { if (pts.length) el('path', { d: 'M' + pts.map((p) => p.join(',')).join('L'), fill: 'none', stroke: color, 'stroke-width': 2.5 }, svg); }
+function star(svg, cx, cy, color) { el('text', { x: cx, y: cy, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: `fill:${color};font-size:15px;paint-order:stroke;stroke:var(--panel);stroke-width:2px` }, svg, '★'); }
+function hover(box, f, H, m, rowsFor) {
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; box.appendChild(tip);
+  const band = el('rect', { y: m.top, height: H - m.top - m.bottom, width: f.step, fill: 'var(--fg)', 'fill-opacity': 0.05, style: 'display:none' }, f.svg);
+  const show = (ev) => {
+    const r = box.getBoundingClientRect(); const sx = (ev.clientX - r.left) * (f.W / r.width);
+    const n = NOISE.reduce((a, b) => (Math.abs(f.x(b) - sx) < Math.abs(f.x(a) - sx) ? b : a));
+    band.setAttribute('x', f.x(n) - f.step / 2); band.style.display = '';
+    tip.replaceChildren();
+    const h = document.createElement('div'); h.className = 'h'; h.textContent = cap(n) + ' noise'; tip.appendChild(h);
+    for (const [label, val, strong] of rowsFor(n)) {
+      const d = document.createElement('div'); d.className = 'r' + (strong ? ' s' : '');
+      const a = document.createElement('span'); a.textContent = label; const b = document.createElement('span'); b.textContent = val; d.append(a, b); tip.appendChild(d);
+    }
+    tip.hidden = false;
+    const left = f.x(n) * (r.width / f.W), tw = tip.offsetWidth;
+    tip.style.left = Math.max(0, left + 14 + tw > r.width ? left - tw - 14 : left + 14) + 'px';
+  };
+  const hit = el('rect', { x: 0, y: 0, width: f.W, height: H, fill: 'transparent' }, f.svg);
+  hit.addEventListener('pointermove', show); hit.addEventListener('pointerdown', show);
+  hit.addEventListener('pointerleave', () => { tip.hidden = true; band.style.display = 'none'; });
+}
+
+function conditionChart(id, field, opts) {
+  const box = document.getElementById(id), H = 280, m = { top: 14, right: 16, bottom: 38, left: 56 };
+  const vals = D.per.map((r) => r[field]).filter((v) => v != null);
+  const yMax = opts.yMax || niceMax(Math.max(...vals));
+  const f = frame(box, H, m, yMax, opts.tick, opts.ref, opts.aria);
+  const off = f.step * 0.16, dx = (l) => (LABELS.findIndex((x) => x.key === l) - 1) * off;
+  for (const r of D.per) if (r[field] != null && r.participant !== HL)
+    el('circle', { cx: f.x(r.noise_level) + dx(r.block_label), cy: f.y(r[field]), r: 3.5, fill: COLOR[r.block_label], 'fill-opacity': 0.4 }, f.svg);
+  for (const l of LABELS) {
+    const rows = NOISE.map((n) => D.cond.find((r) => r.block_label === l.key && r.noise_level === n)).filter(Boolean);
+    path(f.svg, rows.map((r) => [f.x(r.noise_level) + dx(l.key), f.y(r[field])]), COLOR[l.key]);
+    for (const r of rows) el('circle', { cx: f.x(r.noise_level) + dx(l.key), cy: f.y(r[field]), r: 5, fill: COLOR[l.key], stroke: 'var(--panel)', 'stroke-width': 2 }, f.svg);
+  }
+  for (const r of D.per) if (r[field] != null && r.participant === HL) star(f.svg, f.x(r.noise_level) + dx(r.block_label) + 9, f.y(r[field]), COLOR[r.block_label]);
+  hover(box, f, H, m, (n) => {
+    const out = [];
+    for (const l of LABELS) {
+      const c = D.cond.find((r) => r.block_label === l.key && r.noise_level === n); if (!c) continue;
+      out.push([l.name + ', class mean', opts.fmt(c[field]), true]);
+      for (const p of D.per.filter((r) => r.block_label === l.key && r.noise_level === n))
+        out.push([(p.participant === HL ? '★ ' : '') + p.participant + ' (block ' + p.blocks + ')', opts.fmt(p[field])]);
+    }
+    return out;
+  });
+}
+
+function noiseOnlyChart() {
+  const box = document.getElementById('no'), H = 260, m = { top: 14, right: 64, bottom: 38, left: 56 };
+  const f = frame(box, H, m, 100, (v) => v + '%', 50,
+    'Chart of noise-only trials at low, medium and high noise: percent whose answer followed the sound (left axis, with each participant as a dot) and class mean reaction time in ms (right axis, square markers).');
+  const n = D.participants.length, jit = (p) => (D.participants.indexOf(p) - (n - 1) / 2) * 7;
+  for (const r of D.no_per) if (r.followed_pct != null && r.participant !== HL)
+    el('circle', { cx: f.x(r.noise_level) + jit(r.participant), cy: f.y(r.followed_pct), r: 3.5, fill: 'var(--follow)', 'fill-opacity': 0.4 }, f.svg);
+  const rows = NOISE.map((nz) => D.no_class.find((r) => r.noise_level === nz)).filter(Boolean);
+  path(f.svg, rows.filter((r) => r.followed_pct != null).map((r) => [f.x(r.noise_level), f.y(r.followed_pct)]), 'var(--follow)');
+  for (const r of rows) if (r.followed_pct != null) el('circle', { cx: f.x(r.noise_level), cy: f.y(r.followed_pct), r: 5, fill: 'var(--follow)', stroke: 'var(--panel)', 'stroke-width': 2 }, f.svg);
+  for (const r of D.no_per) if (r.followed_pct != null && r.participant === HL) star(f.svg, f.x(r.noise_level) + jit(r.participant), f.y(r.followed_pct), 'var(--follow)');
+  // right axis: reaction time
+  const rtMax = niceMax(Math.max(100, 1.25 * Math.max(...rows.map((r) => r.mean_rt || 0))));
+  const y2 = (v) => H - m.bottom - (v / rtMax) * (H - m.top - m.bottom);
+  for (const t of ticks(rtMax, 5)) el('text', { x: f.W - m.right + 6, y: y2(t), 'dominant-baseline': 'middle' }, f.svg, t + ' ms');
+  const rr = rows.filter((r) => r.mean_rt != null);
+  path(f.svg, rr.map((r) => [f.x(r.noise_level), y2(r.mean_rt)]), 'var(--rt)');
+  for (const r of rr) el('rect', { x: f.x(r.noise_level) - 5, y: y2(r.mean_rt) - 5, width: 10, height: 10, fill: 'var(--rt)', stroke: 'var(--panel)', 'stroke-width': 2 }, f.svg);
+  hover(box, f, H, m, (nz) => {
+    const c = D.no_class.find((r) => r.noise_level === nz);
+    const out = [['Followed the sound, class mean', f1(c.followed_pct) + '%', true], ['Mean reaction time, class mean', (c.mean_rt ?? '—') + ' ms', true]];
+    for (const p of D.no_per.filter((r) => r.noise_level === nz))
+      out.push([(p.participant === HL ? '★ ' : '') + p.participant + ' (' + p.trials + ' trials)', f1(p.followed_pct) + '% · ' + (p.mean_rt ?? '—') + ' ms']);
+    return out;
+  });
+}
+
+function td(tr, text, cls) { const c = document.createElement(tr.parentNode && tr.parentNode.tagName === 'THEAD' ? 'th' : 'td'); if (cls) c.className = cls; c.textContent = text; tr.appendChild(c); return c; }
+function tables() {
+  const P = D.participants;
+  const ct = document.getElementById('ctab'); ct.replaceChildren();
+  const th = ct.createTHead().insertRow();
+  for (const [t, c] of [['Block label'], ['Noise'], ...P.map((p) => [(p === HL ? '★ ' : '') + p, p === HL ? 'hl' : '']), ['Class % correct', 'num'], ['Class mean RT (ms)', 'num']]) {
+    const h = document.createElement('th'); h.textContent = t; if (c) h.className = c; th.appendChild(h);
+  }
+  const tb = ct.createTBody(); let last = null;
+  for (const c of D.cond) {
+    const tr = tb.insertRow(); if (last && c.block_label !== last) tr.className = 'gs';
+    td(tr, c.block_label === last ? '' : LABELS.find((l) => l.key === c.block_label).name); td(tr, c.noise_level);
+    for (const p of P) {
+      const r = D.per.find((x) => x.participant === p && x.block_label === c.block_label && x.noise_level === c.noise_level);
+      const cell = td(tr, '', p === HL ? 'hl' : '');
+      if (r) { const a = document.createElement('div'); a.textContent = (r.blocks.includes(',') ? 'Blocks ' : 'Block ') + r.blocks;
+        const b = document.createElement('div'); b.className = 'vals'; b.textContent = f1(r.pct_correct) + '% · ' + r.mean_rt + ' ms'; cell.append(a, b); }
+      else cell.textContent = '—';
+    }
+    td(tr, f1(c.pct_correct), 'num'); td(tr, String(c.mean_rt), 'num'); last = c.block_label;
+  }
+  const nt = document.getElementById('ntab'); nt.replaceChildren();
+  const nh = nt.createTHead().insertRow();
+  for (const [t, c] of [['Noise'], ['Followed the sound (class %)', 'num'], ['Mean RT (class, ms)', 'num'], ['"Face" after speech', 'num'], ['"Face" after bouncing ball', 'num'], ['"Face" after tone', 'num'], ...P.map((p) => [(p === HL ? '★ ' : '') + p, 'num' + (p === HL ? ' hl' : '')])]) {
+    const h = document.createElement('th'); h.textContent = t; if (c) h.className = c; nh.appendChild(h);
+  }
+  const nb = nt.createTBody();
+  for (const c of D.no_class) {
+    const tr = nb.insertRow();
+    td(tr, cap(c.noise_level)); td(tr, f1(c.followed_pct), 'num'); td(tr, c.mean_rt == null ? '—' : String(c.mean_rt), 'num');
+    td(tr, f1(c.face_speech), 'num'); td(tr, f1(c.face_bounce), 'num'); td(tr, f1(c.face_tone), 'num');
+    for (const p of P) { const r = D.no_per.find((x) => x.participant === p && x.noise_level === c.noise_level); td(tr, f1(r && r.followed_pct), 'num' + (p === HL ? ' hl' : '')); }
+  }
+}
+
+function sentences() {
+  const bn = (n) => D.by_noise.find((r) => r.noise_level === n), bl = (l) => D.by_label.find((r) => r.block_label === l);
+  const no = (n) => D.no_class.find((r) => r.noise_level === n);
+  const t = document.getElementById('takeaway'); t.replaceChildren();
+  const parts = ['Across ', [D.participants.length], ' anonymized participants, class accuracy was ', [f1(bn('low').pct_correct) + '%'], ' at low noise, ',
+    [f1(bn('medium').pct_correct) + '%'], ' at medium noise and ', [f1(bn('high').pct_correct) + '%'], ' at high noise, with mean reaction times of ',
+    [bn('low').mean_rt], ', ', [bn('medium').mean_rt], ' and ', [bn('high').mean_rt], ' ms. Averaged over noise levels, face-labelled blocks were ',
+    [f1(bl('face').pct_correct) + '%'], ' correct, ball-labelled blocks ', [f1(bl('ball').pct_correct) + '%'], ' and unlabelled blocks ', [f1(bl('none').pct_correct) + '%'], '.'];
+  const fill = (node, ps) => { for (const p of ps) { if (Array.isArray(p)) { const b = document.createElement('b'); b.textContent = String(p[0]); node.appendChild(b); } else node.appendChild(document.createTextNode(p)); } };
+  fill(t, parts);
+  const n2 = document.getElementById('no-takeaway'); n2.replaceChildren();
+  fill(n2, ['Answers followed the sound on ', [f1(no('low').followed_pct) + '%'], ' of noise-only trials at low noise, ', [f1(no('medium').followed_pct) + '%'],
+    ' at medium noise and ', [f1(no('high').followed_pct) + '%'], ' at high noise. Mean reaction times on those trials were ',
+    [no('low').mean_rt], ', ', [no('medium').mean_rt], ' and ', [no('high').mean_rt], ' ms.']);
+}
+
+function drawAll() {
+  conditionChart('acc', 'pct_correct', { yMax: 100, tick: (v) => v + '%', fmt: (v) => f1(v) + '%', ref: 50,
+    aria: 'Line chart of percent correct at low, medium and high noise for face-labelled, ball-labelled and unlabelled blocks, with each participant as a dot.' });
+  conditionChart('rt', 'mean_rt', { tick: (v) => v + ' ms', fmt: (v) => (v == null ? '—' : v + ' ms'), ref: null,
+    aria: 'Line chart of mean reaction time at low, medium and high noise for face-labelled, ball-labelled and unlabelled blocks, with each participant as a dot.' });
+  noiseOnlyChart(); tables();
+}
+const sel = document.getElementById('hl');
+for (const p of D.participants) sel.appendChild(new Option(p, p));
+sel.addEventListener('change', () => { HL = sel.value; drawAll(); });
+sentences(); drawAll();
+let rw = 0; new ResizeObserver(() => { const w = document.querySelector('.pm').clientWidth; if (w !== rw) { rw = w; drawAll(); } }).observe(document.querySelector('.pm'));
+</script>
+</body>
+</html>
