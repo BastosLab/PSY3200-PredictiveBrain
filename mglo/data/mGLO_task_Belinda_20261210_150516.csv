@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+Belinda,1,6,Meow only,1,True,24,Y Y Y,True,same,996,True,False,2026-12-10 15:05:46
+Belinda,1,6,Meow only,2,True,24,Y Y Y,True,same,1426,True,False,2026-12-10 15:05:51
+Belinda,1,6,Meow only,3,True,24,Y Y Y,True,same,707,True,False,2026-12-10 15:05:54
+Belinda,1,6,Meow only,4,True,24,Y Y Y,True,same,826,True,False,2026-12-10 15:05:58
+Belinda,1,6,Meow only,5,True,24,Y Y Y,True,same,887,True,False,2026-12-10 15:06:02
+Belinda,1,6,Meow only,6,True,24,Y Y Y,True,same,699,True,False,2026-12-10 15:06:06
+Belinda,1,6,Meow only,7,True,24,Y Y Y,True,same,575,True,False,2026-12-10 15:06:10
+Belinda,1,6,Meow only,8,True,24,Y Y Y,True,same,782,True,False,2026-12-10 15:06:14
+Belinda,1,6,Meow only,9,True,24,Y Y Y,True,same,929,True,False,2026-12-10 15:06:18
+Belinda,1,6,Meow only,10,True,24,Y Y Y,True,same,815,True,False,2026-12-10 15:06:21
+Belinda,1,6,Meow only,11,True,24,Y Y Y,True,same,535,True,False,2026-12-10 15:06:25
+Belinda,1,6,Meow only,12,True,24,Y Y Y,True,same,494,True,False,2026-12-10 15:06:29
+Belinda,1,6,Meow only,13,True,24,Y Y Y,True,same,634,True,False,2026-12-10 15:06:32
+Belinda,1,6,Meow only,14,True,24,Y Y Y,True,same,718,True,False,2026-12-10 15:06:36
+Belinda,1,6,Meow only,15,True,24,Y Y Y,True,same,716,True,False,2026-12-10 15:06:40
+Belinda,1,6,Meow only,16,True,24,Y Y Y,True,same,148,True,False,2026-12-10 15:06:43
+Belinda,1,6,Meow only,17,True,24,Y Y Y,True,same,633,True,False,2026-12-10 15:06:47
+Belinda,1,6,Meow only,18,True,24,Y Y Y,True,same,1741,True,False,2026-12-10 15:06:52
+Belinda,1,6,Meow only,19,True,24,Y Y Y,True,same,885,True,False,2026-12-10 15:06:56
+Belinda,1,6,Meow only,20,True,24,Y Y Y,True,same,808,True,False,2026-12-10 15:06:59
+Belinda,1,6,Meow only,21,False,26,Y Y O,False,different,2092,True,False,2026-12-10 15:07:05
+Belinda,1,6,Meow only,22,False,26,Y Y O,False,different,838,True,False,2026-12-10 15:07:09
+Belinda,1,6,Meow only,23,False,25,Y Y X,False,different,1045,True,False,2026-12-10 15:07:13
+Belinda,1,6,Meow only,24,False,26,Y Y O,False,same,622,False,False,2026-12-10 15:07:16
+Belinda,1,6,Meow only,25,False,24,Y Y Y,True,same,1283,True,False,2026-12-10 15:07:21
+Belinda,1,6,Meow only,26,False,26,Y Y O,False,different,647,True,False,2026-12-10 15:07:24
+Belinda,1,6,Meow only,27,False,24,Y Y Y,True,same,708,True,False,2026-12-10 15:07:28
+Belinda,1,6,Meow only,28,False,25,Y Y X,False,different,942,True,False,2026-12-10 15:07:32
+Belinda,1,6,Meow only,29,False,24,Y Y Y,True,same,938,True,False,2026-12-10 15:07:36
+Belinda,1,6,Meow only,30,False,25,Y Y X,False,different,1050,True,False,2026-12-10 15:07:40
+Belinda,1,6,Meow only,31,False,25,Y Y X,False,different,745,True,False,2026-12-10 15:07:44
+Belinda,1,6,Meow only,32,False,24,Y Y Y,True,same,1108,True,False,2026-12-10 15:07:48
+Belinda,1,6,Meow only,33,False,24,Y Y Y,True,same,763,True,False,2026-12-10 15:07:52
+Belinda,1,6,Meow only,34,False,24,Y Y Y,True,same,664,True,False,2026-12-10 15:07:56
+Belinda,1,6,Meow only,35,False,26,Y Y O,False,same,727,False,False,2026-12-10 15:08:00
+Belinda,1,6,Meow only,36,False,26,Y Y O,False,different,513,True,False,2026-12-10 15:08:03
+Belinda,1,6,Meow only,37,False,24,Y Y Y,True,same,1053,True,False,2026-12-10 15:08:07
+Belinda,1,6,Meow only,38,False,24,Y Y Y,True,same,932,True,False,2026-12-10 15:08:11
+Belinda,1,6,Meow only,39,False,25,Y Y X,False,different,608,True,False,2026-12-10 15:08:15
+Belinda,1,6,Meow only,40,False,24,Y Y Y,True,same,886,True,False,2026-12-10 15:08:19
+Belinda,1,6,Meow only,41,False,26,Y Y O,False,different,1805,True,False,2026-12-10 15:08:24
+Belinda,1,6,Meow only,42,False,25,Y Y X,False,different,817,True,False,2026-12-10 15:08:28
+Belinda,1,6,Meow only,43,False,24,Y Y Y,True,different,88,False,False,2026-12-10 15:08:31
+Belinda,1,6,Meow only,44,False,24,Y Y Y,True,different,2884,False,False,2026-12-10 15:08:37
+Belinda,1,6,Meow only,45,False,24,Y Y Y,True,different,1754,False,False,2026-12-10 15:08:42
+Belinda,1,6,Meow only,46,False,24,Y Y Y,True,same,2805,True,False,2026-12-10 15:08:48
+Belinda,1,6,Meow only,47,False,25,Y Y X,False,different,1045,True,False,2026-12-10 15:08:52
+Belinda,1,6,Meow only,48,False,24,Y Y Y,True,different,4483,False,False,2026-12-10 15:08:59
+Belinda,1,6,Meow only,49,False,24,Y Y Y,True,different,6301,False,False,2026-12-10 15:09:09
+Belinda,1,6,Meow only,50,False,25,Y Y X,False,different,290,True,False,2026-12-10 15:09:12
+Belinda,1,6,Meow only,51,False,24,Y Y Y,True,different,2674,False,False,2026-12-10 15:09:18
+Belinda,1,6,Meow only,52,False,26,Y Y O,False,different,6852,True,False,2026-12-10 15:09:28
+Belinda,1,6,Meow only,53,False,26,Y Y O,False,different,956,True,False,2026-12-10 15:09:32
+Belinda,1,6,Meow only,54,False,24,Y Y Y,True,different,700,False,False,2026-12-10 15:09:35
+Belinda,1,6,Meow only,55,False,25,Y Y X,False,different,5222,True,False,2026-12-10 15:09:44
+Belinda,1,6,Meow only,56,False,24,Y Y Y,True,same,957,True,False,2026-12-10 15:09:48
+Belinda,1,6,Meow only,57,False,24,Y Y Y,True,same,915,True,False,2026-12-10 15:09:52
+Belinda,1,6,Meow only,58,False,26,Y Y O,False,different,1536,True,False,2026-12-10 15:09:56
+Belinda,1,6,Meow only,59,False,24,Y Y Y,True,same,1072,True,False,2026-12-10 15:10:00
+Belinda,1,6,Meow only,60,False,24,Y Y Y,True,same,890,True,False,2026-12-10 15:10:04
+Belinda,1,6,Meow only,61,False,24,Y Y Y,True,same,951,True,False,2026-12-10 15:10:08
+Belinda,1,6,Meow only,62,False,24,Y Y Y,True,same,731,True,False,2026-12-10 15:10:12
+Belinda,1,6,Meow only,63,False,24,Y Y Y,True,same,769,True,False,2026-12-10 15:10:16
+Belinda,1,6,Meow only,64,False,24,Y Y Y,True,same,511,True,False,2026-12-10 15:10:20
+Belinda,1,6,Meow only,65,False,25,Y Y X,False,different,542,True,False,2026-12-10 15:10:23
+Belinda,1,6,Meow only,66,False,24,Y Y Y,True,same,791,True,False,2026-12-10 15:10:27
+Belinda,2,3,Dog picture only,1,True,15,A A A,True,same,595,True,False,2026-12-10 15:10:37
+Belinda,2,3,Dog picture only,2,True,15,A A A,True,same,614,True,False,2026-12-10 15:10:41
+Belinda,2,3,Dog picture only,3,True,15,A A A,True,same,808,True,False,2026-12-10 15:10:45
+Belinda,2,3,Dog picture only,4,True,15,A A A,True,same,793,True,False,2026-12-10 15:10:49
+Belinda,2,3,Dog picture only,5,True,15,A A A,True,same,714,True,False,2026-12-10 15:10:52
+Belinda,2,3,Dog picture only,6,True,15,A A A,True,same,672,True,False,2026-12-10 15:10:56
+Belinda,2,3,Dog picture only,7,True,15,A A A,True,same,749,True,False,2026-12-10 15:11:00
+Belinda,2,3,Dog picture only,8,True,15,A A A,True,same,838,True,False,2026-12-10 15:11:04
+Belinda,2,3,Dog picture only,9,True,15,A A A,True,same,762,True,False,2026-12-10 15:11:08
+Belinda,2,3,Dog picture only,10,True,15,A A A,True,same,769,True,False,2026-12-10 15:11:12
+Belinda,2,3,Dog picture only,11,True,15,A A A,True,same,679,True,False,2026-12-10 15:11:15
+Belinda,2,3,Dog picture only,12,True,15,A A A,True,same,509,True,False,2026-12-10 15:11:19
+Belinda,2,3,Dog picture only,13,True,15,A A A,True,same,543,True,False,2026-12-10 15:11:22
+Belinda,2,3,Dog picture only,14,True,15,A A A,True,same,393,True,False,2026-12-10 15:11:26
+Belinda,2,3,Dog picture only,15,True,15,A A A,True,same,786,True,False,2026-12-10 15:11:30
+Belinda,2,3,Dog picture only,16,True,15,A A A,True,same,649,True,False,2026-12-10 15:11:33
+Belinda,2,3,Dog picture only,17,True,15,A A A,True,same,319,True,False,2026-12-10 15:11:37
+Belinda,2,3,Dog picture only,18,True,15,A A A,True,same,556,True,False,2026-12-10 15:11:40
+Belinda,2,3,Dog picture only,19,True,15,A A A,True,same,489,True,False,2026-12-10 15:11:44
+Belinda,2,3,Dog picture only,20,True,15,A A A,True,same,396,True,False,2026-12-10 15:11:48
+Belinda,2,3,Dog picture only,21,False,17,A A O,False,different,2003,True,False,2026-12-10 15:11:53
+Belinda,2,3,Dog picture only,22,False,17,A A O,False,different,1742,True,False,2026-12-10 15:11:57
+Belinda,2,3,Dog picture only,23,False,15,A A A,True,same,1138,True,False,2026-12-10 15:12:02
+Belinda,2,3,Dog picture only,24,False,16,A A B,False,different,1872,True,False,2026-12-10 15:12:07
+Belinda,2,3,Dog picture only,25,False,17,A A O,False,different,1391,True,False,2026-12-10 15:12:11
+Belinda,2,3,Dog picture only,26,False,15,A A A,True,same,999,True,False,2026-12-10 15:12:15
+Belinda,2,3,Dog picture only,27,False,17,A A O,False,different,1319,True,False,2026-12-10 15:12:19
+Belinda,2,3,Dog picture only,28,False,15,A A A,True,same,1001,True,False,2026-12-10 15:12:24
+Belinda,2,3,Dog picture only,29,False,15,A A A,True,same,852,True,False,2026-12-10 15:12:27
+Belinda,2,3,Dog picture only,30,False,16,A A B,False,different,1562,True,False,2026-12-10 15:12:32
+Belinda,2,3,Dog picture only,31,False,15,A A A,True,same,1413,True,False,2026-12-10 15:12:37
+Belinda,2,3,Dog picture only,32,False,15,A A A,True,same,825,True,False,2026-12-10 15:12:40
+Belinda,2,3,Dog picture only,33,False,16,A A B,False,different,1299,True,False,2026-12-10 15:12:45
+Belinda,2,3,Dog picture only,34,False,16,A A B,False,different,805,True,False,2026-12-10 15:12:49
+Belinda,2,3,Dog picture only,35,False,15,A A A,True,same,895,True,False,2026-12-10 15:12:53
+Belinda,2,3,Dog picture only,36,False,15,A A A,True,same,853,True,False,2026-12-10 15:12:57
+Belinda,2,3,Dog picture only,37,False,15,A A A,True,same,1581,True,False,2026-12-10 15:13:01
+Belinda,2,3,Dog picture only,38,False,16,A A B,False,different,926,True,False,2026-12-10 15:13:05
+Belinda,2,3,Dog picture only,39,False,17,A A O,False,different,1442,True,False,2026-12-10 15:13:10
+Belinda,2,3,Dog picture only,40,False,15,A A A,True,different,2089,False,False,2026-12-10 15:13:15
+Belinda,2,3,Dog picture only,41,False,15,A A A,True,same,834,True,False,2026-12-10 15:13:19
+Belinda,2,3,Dog picture only,42,False,15,A A A,True,same,835,True,False,2026-12-10 15:13:23
+Belinda,2,3,Dog picture only,43,False,15,A A A,True,same,815,True,False,2026-12-10 15:13:27
+Belinda,2,3,Dog picture only,44,False,16,A A B,False,different,844,True,False,2026-12-10 15:13:30
+Belinda,2,3,Dog picture only,45,False,16,A A B,False,different,770,True,False,2026-12-10 15:13:34
+Belinda,2,3,Dog picture only,46,False,17,A A O,False,same,564,False,False,2026-12-10 15:13:38
+Belinda,2,3,Dog picture only,47,False,15,A A A,True,same,869,True,False,2026-12-10 15:13:42
+Belinda,2,3,Dog picture only,48,False,15,A A A,True,different,1558,False,False,2026-12-10 15:13:47
+Belinda,2,3,Dog picture only,49,False,15,A A A,True,same,1237,True,False,2026-12-10 15:13:51
+Belinda,2,3,Dog picture only,50,False,15,A A A,True,same,853,True,False,2026-12-10 15:13:55
+Belinda,2,3,Dog picture only,51,False,16,A A B,False,same,1744,False,False,2026-12-10 15:14:00
+Belinda,2,3,Dog picture only,52,False,15,A A A,True,same,996,True,False,2026-12-10 15:14:04
+Belinda,2,3,Dog picture only,53,False,15,A A A,True,same,1431,True,False,2026-12-10 15:14:08
+Belinda,2,3,Dog picture only,54,False,17,A A O,False,same,359,False,False,2026-12-10 15:14:12
+Belinda,2,3,Dog picture only,55,False,15,A A A,True,same,1516,True,False,2026-12-10 15:14:16
+Belinda,2,3,Dog picture only,56,False,16,A A B,False,different,1274,True,False,2026-12-10 15:14:20
+Belinda,2,3,Dog picture only,57,False,15,A A A,True,different,3555,False,False,2026-12-10 15:14:27
+Belinda,2,3,Dog picture only,58,False,17,A A O,False,different,1014,True,False,2026-12-10 15:14:31
+Belinda,2,3,Dog picture only,59,False,17,A A O,False,different,1080,True,False,2026-12-10 15:14:35
+Belinda,2,3,Dog picture only,60,False,15,A A A,True,different,1738,False,False,2026-12-10 15:14:40
+Belinda,2,3,Dog picture only,61,False,15,A A A,True,same,1279,True,False,2026-12-10 15:14:44
+Belinda,2,3,Dog picture only,62,False,15,A A A,True,same,971,True,False,2026-12-10 15:14:49
+Belinda,2,3,Dog picture only,63,False,17,A A O,False,different,1340,True,False,2026-12-10 15:14:53
+Belinda,2,3,Dog picture only,64,False,16,A A B,False,different,999,True,False,2026-12-10 15:14:57
+Belinda,2,3,Dog picture only,65,False,15,A A A,True,same,949,True,False,2026-12-10 15:15:01
+Belinda,2,3,Dog picture only,66,False,15,A A A,True,same,826,True,False,2026-12-10 15:15:05
+Belinda,3,5,Bark only,1,True,21,X X X,True,same,560,True,False,2026-12-10 15:15:15
+Belinda,3,5,Bark only,2,True,21,X X X,True,same,1004,True,False,2026-12-10 15:15:19
+Belinda,3,5,Bark only,3,True,21,X X X,True,same,941,True,False,2026-12-10 15:15:23
+Belinda,3,5,Bark only,4,True,21,X X X,True,same,1777,True,False,2026-12-10 15:15:27
+Belinda,3,5,Bark only,5,True,21,X X X,True,same,710,True,False,2026-12-10 15:15:31
+Belinda,3,5,Bark only,6,True,21,X X X,True,same,847,True,False,2026-12-10 15:15:35
+Belinda,3,5,Bark only,7,True,21,X X X,True,same,1045,True,False,2026-12-10 15:15:39
+Belinda,3,5,Bark only,8,True,21,X X X,True,same,907,True,False,2026-12-10 15:15:43
+Belinda,3,5,Bark only,9,True,21,X X X,True,same,569,True,False,2026-12-10 15:15:47
+Belinda,3,5,Bark only,10,True,21,X X X,True,same,686,True,False,2026-12-10 15:15:51
+Belinda,3,5,Bark only,11,True,21,X X X,True,same,753,True,False,2026-12-10 15:15:54
+Belinda,3,5,Bark only,12,True,21,X X X,True,same,632,True,False,2026-12-10 15:15:58
+Belinda,3,5,Bark only,13,True,21,X X X,True,same,546,True,False,2026-12-10 15:16:02
+Belinda,3,5,Bark only,14,True,21,X X X,True,same,493,True,False,2026-12-10 15:16:05
+Belinda,3,5,Bark only,15,True,21,X X X,True,same,524,True,False,2026-12-10 15:16:09
+Belinda,3,5,Bark only,16,True,21,X X X,True,same,635,True,False,2026-12-10 15:16:13
+Belinda,3,5,Bark only,17,True,21,X X X,True,same,508,True,False,2026-12-10 15:16:16
+Belinda,3,5,Bark only,18,True,21,X X X,True,same,649,True,False,2026-12-10 15:16:20
+Belinda,3,5,Bark only,19,True,21,X X X,True,same,595,True,False,2026-12-10 15:16:24
+Belinda,3,5,Bark only,20,True,21,X X X,True,same,747,True,False,2026-12-10 15:16:27
+Belinda,3,5,Bark only,21,False,21,X X X,True,same,640,True,False,2026-12-10 15:16:31
+Belinda,3,5,Bark only,22,False,21,X X X,True,same,1008,True,False,2026-12-10 15:16:35
+Belinda,3,5,Bark only,23,False,23,X X O,False,different,908,True,False,2026-12-10 15:16:39
+Belinda,3,5,Bark only,24,False,21,X X X,True,same,685,True,False,2026-12-10 15:16:43
+Belinda,3,5,Bark only,25,False,23,X X O,False,different,818,True,False,2026-12-10 15:16:47
+Belinda,3,5,Bark only,26,False,21,X X X,True,same,832,True,False,2026-12-10 15:16:51
+Belinda,3,5,Bark only,27,False,21,X X X,True,different,469,False,False,2026-12-10 15:16:54
+Belinda,3,5,Bark only,28,False,22,X X Y,False,different,940,True,False,2026-12-10 15:16:58
+Belinda,3,5,Bark only,29,False,21,X X X,True,different,618,False,False,2026-12-10 15:17:02
+Belinda,3,5,Bark only,30,False,21,X X X,True,same,600,True,False,2026-12-10 15:17:06
+Belinda,3,5,Bark only,31,False,21,X X X,True,same,482,True,False,2026-12-10 15:17:09
+Belinda,3,5,Bark only,32,False,21,X X X,True,same,464,True,False,2026-12-10 15:17:13
+Belinda,3,5,Bark only,33,False,21,X X X,True,different,332,False,False,2026-12-10 15:17:16
+Belinda,3,5,Bark only,34,False,21,X X X,True,same,466,True,False,2026-12-10 15:17:20
+Belinda,3,5,Bark only,35,False,21,X X X,True,same,828,True,False,2026-12-10 15:17:24
+Belinda,3,5,Bark only,36,False,21,X X X,True,same,729,True,False,2026-12-10 15:17:27
+Belinda,3,5,Bark only,37,False,21,X X X,True,same,613,True,False,2026-12-10 15:17:31
+Belinda,3,5,Bark only,38,False,22,X X Y,False,different,820,True,False,2026-12-10 15:17:35
+Belinda,3,5,Bark only,39,False,23,X X O,False,same,1413,False,False,2026-12-10 15:17:39
+Belinda,3,5,Bark only,40,False,21,X X X,True,same,924,True,False,2026-12-10 15:17:43
+Belinda,3,5,Bark only,41,False,22,X X Y,False,different,1462,True,False,2026-12-10 15:17:48
+Belinda,3,5,Bark only,42,False,21,X X X,True,same,1355,True,False,2026-12-10 15:17:52
+Belinda,3,5,Bark only,43,False,21,X X X,True,same,1439,True,False,2026-12-10 15:17:57
+Belinda,3,5,Bark only,44,False,22,X X Y,False,different,2319,True,False,2026-12-10 15:18:02
+Belinda,3,5,Bark only,45,False,23,X X O,False,different,2172,True,False,2026-12-10 15:18:07
+Belinda,3,5,Bark only,46,False,23,X X O,False,different,688,True,False,2026-12-10 15:18:11
+Belinda,3,5,Bark only,47,False,23,X X O,False,different,828,True,False,2026-12-10 15:18:15
+Belinda,3,5,Bark only,48,False,21,X X X,True,same,1691,True,False,2026-12-10 15:18:20
+Belinda,3,5,Bark only,49,False,21,X X X,True,same,813,True,False,2026-12-10 15:18:24
+Belinda,3,5,Bark only,50,False,23,X X O,False,different,1332,True,False,2026-12-10 15:18:28
+Belinda,3,5,Bark only,51,False,21,X X X,True,same,1650,True,False,2026-12-10 15:18:33
+Belinda,3,5,Bark only,52,False,22,X X Y,False,different,873,True,False,2026-12-10 15:18:37
+Belinda,3,5,Bark only,53,False,23,X X O,False,different,1889,True,False,2026-12-10 15:18:42
+Belinda,3,5,Bark only,54,False,23,X X O,False,different,2081,True,False,2026-12-10 15:18:47
+Belinda,3,5,Bark only,55,False,22,X X Y,False,different,906,True,False,2026-12-10 15:18:51
+Belinda,3,5,Bark only,56,False,21,X X X,True,different,873,False,False,2026-12-10 15:18:55
+Belinda,3,5,Bark only,57,False,22,X X Y,False,same,792,False,False,2026-12-10 15:18:59
+Belinda,3,5,Bark only,58,False,21,X X X,True,same,813,True,False,2026-12-10 15:19:03
+Belinda,3,5,Bark only,59,False,21,X X X,True,same,494,True,False,2026-12-10 15:19:06
+Belinda,3,5,Bark only,60,False,21,X X X,True,same,660,True,False,2026-12-10 15:19:10
+Belinda,3,5,Bark only,61,False,21,X X X,True,same,917,True,False,2026-12-10 15:19:14
+Belinda,3,5,Bark only,62,False,23,X X O,False,different,5773,True,False,2026-12-10 15:19:23
+Belinda,3,5,Bark only,63,False,22,X X Y,False,different,979,True,False,2026-12-10 15:19:27
+Belinda,3,5,Bark only,64,False,22,X X Y,False,different,1002,True,False,2026-12-10 15:19:31
+Belinda,3,5,Bark only,65,False,22,X X Y,False,different,1049,True,False,2026-12-10 15:19:35
+Belinda,3,5,Bark only,66,False,21,X X X,True,same,1768,True,False,2026-12-10 15:19:40
+Belinda,4,1,Dog + bark,1,True,1,AX AX AX,True,same,826,True,False,2026-12-10 15:20:06
+Belinda,4,1,Dog + bark,2,True,1,AX AX AX,True,same,974,True,False,2026-12-10 15:20:10
+Belinda,4,1,Dog + bark,3,True,1,AX AX AX,True,same,1390,True,False,2026-12-10 15:20:15
+Belinda,4,1,Dog + bark,4,True,1,AX AX AX,True,same,1087,True,False,2026-12-10 15:20:19
+Belinda,4,1,Dog + bark,5,True,1,AX AX AX,True,same,709,True,False,2026-12-10 15:20:23
+Belinda,4,1,Dog + bark,6,True,1,AX AX AX,True,different,581,False,False,2026-12-10 15:20:26
+Belinda,4,1,Dog + bark,7,True,1,AX AX AX,True,same,819,True,False,2026-12-10 15:20:30
+Belinda,4,1,Dog + bark,8,True,1,AX AX AX,True,same,661,True,False,2026-12-10 15:20:34
+Belinda,4,1,Dog + bark,9,True,1,AX AX AX,True,same,664,True,False,2026-12-10 15:20:38
+Belinda,4,1,Dog + bark,10,True,1,AX AX AX,True,same,618,True,False,2026-12-10 15:20:42
+Belinda,4,1,Dog + bark,11,True,1,AX AX AX,True,same,952,True,False,2026-12-10 15:20:46
+Belinda,4,1,Dog + bark,12,True,1,AX AX AX,True,same,916,True,False,2026-12-10 15:20:50
+Belinda,4,1,Dog + bark,13,True,1,AX AX AX,True,same,1628,True,False,2026-12-10 15:20:54
+Belinda,4,1,Dog + bark,14,True,1,AX AX AX,True,same,1892,True,False,2026-12-10 15:20:59
+Belinda,4,1,Dog + bark,15,True,1,AX AX AX,True,same,712,True,False,2026-12-10 15:21:03
+Belinda,4,1,Dog + bark,16,True,1,AX AX AX,True,same,691,True,False,2026-12-10 15:21:07
+Belinda,4,1,Dog + bark,17,True,1,AX AX AX,True,same,460,True,False,2026-12-10 15:21:10
+Belinda,4,1,Dog + bark,18,True,1,AX AX AX,True,same,401,True,False,2026-12-10 15:21:14
+Belinda,4,1,Dog + bark,19,True,1,AX AX AX,True,same,851,True,False,2026-12-10 15:21:18
+Belinda,4,1,Dog + bark,20,True,1,AX AX AX,True,same,884,True,False,2026-12-10 15:21:22
+Belinda,4,1,Dog + bark,21,False,11,AX AX OO,False,different,1000,True,False,2026-12-10 15:21:26
+Belinda,4,1,Dog + bark,22,False,1,AX AX AX,True,same,817,True,False,2026-12-10 15:21:30
+Belinda,4,1,Dog + bark,23,False,10,AX AX OX,False,different,1120,True,False,2026-12-10 15:21:34
+Belinda,4,1,Dog + bark,24,False,1,AX AX AX,True,same,1263,True,False,2026-12-10 15:21:38
+Belinda,4,1,Dog + bark,25,False,1,AX AX AX,True,same,1281,True,False,2026-12-10 15:21:42
+Belinda,4,1,Dog + bark,26,False,1,AX AX AX,True,same,1210,True,False,2026-12-10 15:21:47
+Belinda,4,1,Dog + bark,27,False,9,AX AX AO,False,different,1188,True,False,2026-12-10 15:21:51
+Belinda,4,1,Dog + bark,28,False,11,AX AX OO,False,different,912,True,False,2026-12-10 15:21:55
+Belinda,4,1,Dog + bark,29,False,9,AX AX AO,False,same,953,False,False,2026-12-10 15:21:59
+Belinda,4,1,Dog + bark,30,False,1,AX AX AX,True,different,1135,False,False,2026-12-10 15:22:03
+Belinda,4,1,Dog + bark,31,False,10,AX AX OX,False,different,2422,True,False,2026-12-10 15:22:09
+Belinda,4,1,Dog + bark,32,False,1,AX AX AX,True,same,824,True,False,2026-12-10 15:22:13
+Belinda,4,1,Dog + bark,33,False,1,AX AX AX,True,same,739,True,False,2026-12-10 15:22:16
+Belinda,4,1,Dog + bark,34,False,1,AX AX AX,True,different,960,False,False,2026-12-10 15:22:20
+Belinda,4,1,Dog + bark,35,False,9,AX AX AO,False,different,1677,True,False,2026-12-10 15:22:25
+Belinda,4,1,Dog + bark,36,False,3,AX AX BX,False,different,4498,True,False,2026-12-10 15:22:33
+Belinda,4,1,Dog + bark,37,False,11,AX AX OO,False,different,1037,True,False,2026-12-10 15:22:37
+Belinda,4,1,Dog + bark,38,False,1,AX AX AX,True,different,870,False,False,2026-12-10 15:22:41
+Belinda,4,1,Dog + bark,39,False,1,AX AX AX,True,same,21222,True,False,2026-12-10 15:23:05
+Belinda,4,1,Dog + bark,40,False,1,AX AX AX,True,different,2512,False,False,2026-12-10 15:23:11
+Belinda,4,1,Dog + bark,41,False,1,AX AX AX,True,same,1485,True,False,2026-12-10 15:23:15
+Belinda,4,1,Dog + bark,42,False,1,AX AX AX,True,same,1449,True,False,2026-12-10 15:23:20
+Belinda,4,1,Dog + bark,43,False,1,AX AX AX,True,same,1064,True,False,2026-12-10 15:23:24
+Belinda,4,1,Dog + bark,44,False,2,AX AX AY,False,different,1295,True,False,2026-12-10 15:23:28
+Belinda,4,1,Dog + bark,45,False,1,AX AX AX,True,same,1774,True,False,2026-12-10 15:23:33
+Belinda,4,1,Dog + bark,46,False,2,AX AX AY,False,different,1629,True,False,2026-12-10 15:23:38
+Belinda,4,1,Dog + bark,47,False,10,AX AX OX,False,different,1509,True,False,2026-12-10 15:23:42
+Belinda,4,1,Dog + bark,48,False,1,AX AX AX,True,different,1510,False,False,2026-12-10 15:23:47
+Belinda,4,1,Dog + bark,49,False,1,AX AX AX,True,same,1509,True,False,2026-12-10 15:23:51
+Belinda,4,1,Dog + bark,50,False,1,AX AX AX,True,same,6035,True,False,2026-12-10 15:24:01
+Belinda,4,1,Dog + bark,51,False,3,AX AX BX,False,same,9306,False,False,2026-12-10 15:24:13
+Belinda,4,1,Dog + bark,52,False,1,AX AX AX,True,different,2282,False,False,2026-12-10 15:24:18
+Belinda,4,1,Dog + bark,53,False,1,AX AX AX,True,same,1506,True,False,2026-12-10 15:24:23
+Belinda,4,1,Dog + bark,54,False,1,AX AX AX,True,same,676,True,False,2026-12-10 15:24:27
+Belinda,4,1,Dog + bark,55,False,1,AX AX AX,True,same,737,True,False,2026-12-10 15:24:30
+Belinda,4,1,Dog + bark,56,False,1,AX AX AX,True,same,719,True,False,2026-12-10 15:24:34
+Belinda,4,1,Dog + bark,57,False,1,AX AX AX,True,same,813,True,False,2026-12-10 15:24:38
+Belinda,4,1,Dog + bark,58,False,9,AX AX AO,False,same,957,False,False,2026-12-10 15:24:42
+Belinda,4,1,Dog + bark,59,False,1,AX AX AX,True,same,11141,True,False,2026-12-10 15:24:56
+Belinda,4,1,Dog + bark,60,False,1,AX AX AX,True,same,2634,True,False,2026-12-10 15:25:02
+Belinda,4,1,Dog + bark,61,False,1,AX AX AX,True,same,2041,True,False,2026-12-10 15:25:07
+Belinda,4,1,Dog + bark,62,False,1,AX AX AX,True,same,1303,True,False,2026-12-10 15:25:12
+Belinda,4,1,Dog + bark,63,False,1,AX AX AX,True,same,1018,True,False,2026-12-10 15:25:16
+Belinda,4,1,Dog + bark,64,False,1,AX AX AX,True,same,600,True,False,2026-12-10 15:25:19
+Belinda,4,1,Dog + bark,65,False,11,AX AX OO,False,different,691,True,False,2026-12-10 15:25:23
+Belinda,4,1,Dog + bark,66,False,11,AX AX OO,False,same,586,False,False,2026-12-10 15:25:27
+Belinda,4,1,Dog + bark,67,False,1,AX AX AX,True,same,898,True,False,2026-12-10 15:25:31
+Belinda,4,1,Dog + bark,68,False,11,AX AX OO,False,different,1136,True,False,2026-12-10 15:25:35
+Belinda,4,1,Dog + bark,69,False,1,AX AX AX,True,same,1392,True,False,2026-12-10 15:25:39
+Belinda,4,1,Dog + bark,70,False,3,AX AX BX,False,same,1208,False,False,2026-12-10 15:25:44
+Belinda,4,1,Dog + bark,71,False,1,AX AX AX,True,same,1019,True,False,2026-12-10 15:25:48
+Belinda,4,1,Dog + bark,72,False,11,AX AX OO,False,different,745,True,False,2026-12-10 15:25:52
+Belinda,4,1,Dog + bark,73,False,1,AX AX AX,True,same,818,True,False,2026-12-10 15:25:55
+Belinda,4,1,Dog + bark,74,False,1,AX AX AX,True,same,692,True,False,2026-12-10 15:25:59
+Belinda,4,1,Dog + bark,75,False,1,AX AX AX,True,same,731,True,False,2026-12-10 15:26:03
+Belinda,4,1,Dog + bark,76,False,1,AX AX AX,True,same,628,True,False,2026-12-10 15:26:07
+Belinda,4,1,Dog + bark,77,False,3,AX AX BX,False,different,1598,True,False,2026-12-10 15:26:11
+Belinda,4,1,Dog + bark,78,False,1,AX AX AX,True,different,649,False,False,2026-12-10 15:26:15
+Belinda,4,1,Dog + bark,79,False,2,AX AX AY,False,different,2068,True,False,2026-12-10 15:26:20
+Belinda,4,1,Dog + bark,80,False,3,AX AX BX,False,different,1544,True,False,2026-12-10 15:26:25
+Belinda,4,1,Dog + bark,81,False,10,AX AX OX,False,different,1291,True,False,2026-12-10 15:26:29
+Belinda,4,1,Dog + bark,82,False,1,AX AX AX,True,same,1564,True,False,2026-12-10 15:26:34
+Belinda,4,1,Dog + bark,83,False,1,AX AX AX,True,same,803,True,False,2026-12-10 15:26:38
+Belinda,4,1,Dog + bark,84,False,1,AX AX AX,True,same,441,True,False,2026-12-10 15:26:41
+Belinda,4,1,Dog + bark,85,False,1,AX AX AX,True,same,849,True,False,2026-12-10 15:26:45
+Belinda,4,1,Dog + bark,86,False,1,AX AX AX,True,same,491,True,False,2026-12-10 15:26:49
+Belinda,4,1,Dog + bark,87,False,1,AX AX AX,True,same,761,True,False,2026-12-10 15:26:52
+Belinda,4,1,Dog + bark,88,False,1,AX AX AX,True,same,818,True,False,2026-12-10 15:26:56
+Belinda,4,1,Dog + bark,89,False,1,AX AX AX,True,same,754,True,False,2026-12-10 15:27:00
+Belinda,4,1,Dog + bark,90,False,2,AX AX AY,False,same,1206,False,False,2026-12-10 15:27:04
+Belinda,4,1,Dog + bark,91,False,1,AX AX AX,True,same,841,True,False,2026-12-10 15:27:08
+Belinda,4,1,Dog + bark,92,False,1,AX AX AX,True,same,634,True,False,2026-12-10 15:27:12
+Belinda,4,1,Dog + bark,93,False,9,AX AX AO,False,same,730,False,False,2026-12-10 15:27:16
+Belinda,4,1,Dog + bark,94,False,4,AX AX BY,False,different,1317,True,False,2026-12-10 15:27:20
+Belinda,4,1,Dog + bark,95,False,1,AX AX AX,True,different,735,False,False,2026-12-10 15:27:24
+Belinda,4,1,Dog + bark,96,False,1,AX AX AX,True,same,696,True,False,2026-12-10 15:27:28
+Belinda,4,1,Dog + bark,97,False,2,AX AX AY,False,different,1320,True,False,2026-12-10 15:27:32
+Belinda,4,1,Dog + bark,98,False,1,AX AX AX,True,same,2048,True,False,2026-12-10 15:27:37
+Belinda,4,1,Dog + bark,99,False,9,AX AX AO,False,different,1754,True,False,2026-12-10 15:27:42
+Belinda,4,1,Dog + bark,100,False,10,AX AX OX,False,same,3886,False,False,2026-12-10 15:27:49
+Belinda,4,1,Dog + bark,101,False,1,AX AX AX,True,same,14250,True,False,2026-12-10 15:28:06
+Belinda,4,1,Dog + bark,102,False,2,AX AX AY,False,same,5035,False,False,2026-12-10 15:28:15
+Belinda,4,1,Dog + bark,103,False,1,AX AX AX,True,same,1779,True,False,2026-12-10 15:28:19
+Belinda,4,1,Dog + bark,104,False,1,AX AX AX,True,same,318,True,False,2026-12-10 15:28:23
+Belinda,4,1,Dog + bark,105,False,1,AX AX AX,True,same,1318,True,False,2026-12-10 15:28:27
+Belinda,4,1,Dog + bark,106,False,1,AX AX AX,True,same,3464,True,False,2026-12-10 15:28:34
+Belinda,4,1,Dog + bark,107,False,1,AX AX AX,True,same,1037,True,False,2026-12-10 15:28:38
+Belinda,4,1,Dog + bark,108,False,1,AX AX AX,True,same,1968,True,False,2026-12-10 15:28:43
+Belinda,4,1,Dog + bark,109,False,1,AX AX AX,True,same,1009,True,False,2026-12-10 15:28:47
+Belinda,4,1,Dog + bark,110,False,1,AX AX AX,True,same,2076,True,False,2026-12-10 15:28:52
+Belinda,4,1,Dog + bark,111,False,11,AX AX OO,False,same,435,False,False,2026-12-10 15:28:56
+Belinda,4,1,Dog + bark,112,False,9,AX AX AO,False,same,975,False,False,2026-12-10 15:29:00
+Belinda,4,1,Dog + bark,113,False,1,AX AX AX,True,same,2360,True,False,2026-12-10 15:29:05
+Belinda,4,1,Dog + bark,114,False,1,AX AX AX,True,same,1222,True,False,2026-12-10 15:29:09
+Belinda,4,1,Dog + bark,115,False,2,AX AX AY,False,different,1271,True,False,2026-12-10 15:29:14
+Belinda,4,1,Dog + bark,116,False,1,AX AX AX,True,different,2512,False,False,2026-12-10 15:29:19
+Belinda,4,1,Dog + bark,117,False,2,AX AX AY,False,different,965,True,False,2026-12-10 15:29:23
+Belinda,4,1,Dog + bark,118,False,1,AX AX AX,True,same,689,True,False,2026-12-10 15:29:27
+Belinda,4,1,Dog + bark,119,False,3,AX AX BX,False,different,1053,True,False,2026-12-10 15:29:31
+Belinda,4,1,Dog + bark,120,False,9,AX AX AO,False,different,1237,True,False,2026-12-10 15:29:36
+Belinda,4,1,Dog + bark,121,False,1,AX AX AX,True,different,789,False,False,2026-12-10 15:29:39
+Belinda,4,1,Dog + bark,122,False,1,AX AX AX,True,same,862,True,False,2026-12-10 15:29:43
+Belinda,4,1,Dog + bark,123,False,1,AX AX AX,True,same,680,True,False,2026-12-10 15:29:47
+Belinda,4,1,Dog + bark,124,False,1,AX AX AX,True,different,499,False,False,2026-12-10 15:29:51
+Belinda,4,1,Dog + bark,125,False,1,AX AX AX,True,same,512,True,False,2026-12-10 15:29:54
+Belinda,4,1,Dog + bark,126,False,1,AX AX AX,True,same,445,True,False,2026-12-10 15:29:58
+Belinda,4,1,Dog + bark,127,False,10,AX AX OX,False,same,655,False,False,2026-12-10 15:30:01
+Belinda,4,1,Dog + bark,128,False,1,AX AX AX,True,different,875,False,False,2026-12-10 15:30:05
+Belinda,4,1,Dog + bark,129,False,1,AX AX AX,True,different,799,False,False,2026-12-10 15:30:09
+Belinda,4,1,Dog + bark,130,False,1,AX AX AX,True,same,598,True,False,2026-12-10 15:30:13
+Belinda,4,1,Dog + bark,131,False,2,AX AX AY,False,different,822,True,False,2026-12-10 15:30:17
+Belinda,4,1,Dog + bark,132,False,1,AX AX AX,True,different,718,False,False,2026-12-10 15:30:21
+Belinda,4,1,Dog + bark,133,False,1,AX AX AX,True,same,991,True,False,2026-12-10 15:30:25
+Belinda,4,1,Dog + bark,134,False,1,AX AX AX,True,same,1000,True,False,2026-12-10 15:30:29
+Belinda,4,1,Dog + bark,135,False,1,AX AX AX,True,same,639,True,False,2026-12-10 15:30:32
+Belinda,4,1,Dog + bark,136,False,4,AX AX BY,False,different,1208,True,False,2026-12-10 15:30:37
+Belinda,4,1,Dog + bark,137,False,1,AX AX AX,True,different,687,False,False,2026-12-10 15:30:40
+Belinda,4,1,Dog + bark,138,False,3,AX AX BX,False,different,1034,True,False,2026-12-10 15:30:45
+Belinda,4,1,Dog + bark,139,False,10,AX AX OX,False,different,3548,True,False,2026-12-10 15:30:51
+Belinda,4,1,Dog + bark,140,False,1,AX AX AX,True,different,1032,False,False,2026-12-10 15:30:55
+Belinda,4,1,Dog + bark,141,False,1,AX AX AX,True,same,29007,True,False,2026-12-10 15:31:27
+Belinda,4,1,Dog + bark,142,False,1,AX AX AX,True,same,652,True,False,2026-12-10 15:31:31
+Belinda,4,1,Dog + bark,143,False,1,AX AX AX,True,same,1849,True,False,2026-12-10 15:31:36
+Belinda,4,1,Dog + bark,144,False,1,AX AX AX,True,same,562,True,False,2026-12-10 15:31:40
+Belinda,4,1,Dog + bark,145,False,1,AX AX AX,True,same,626,True,False,2026-12-10 15:31:43
+Belinda,4,1,Dog + bark,146,False,4,AX AX BY,False,different,948,True,False,2026-12-10 15:31:47
+Belinda,4,1,Dog + bark,147,False,1,AX AX AX,True,same,795,True,False,2026-12-10 15:31:51
+Belinda,4,1,Dog + bark,148,False,1,AX AX AX,True,same,721,True,False,2026-12-10 15:31:55
+Belinda,4,1,Dog + bark,149,False,1,AX AX AX,True,same,855,True,False,2026-12-10 15:31:59
+Belinda,4,1,Dog + bark,150,False,2,AX AX AY,False,different,870,True,False,2026-12-10 15:32:03
+Belinda,4,1,Dog + bark,151,False,4,AX AX BY,False,different,1116,True,False,2026-12-10 15:32:07
+Belinda,4,1,Dog + bark,152,False,1,AX AX AX,True,same,715,True,False,2026-12-10 15:32:11
+Belinda,4,1,Dog + bark,153,False,1,AX AX AX,True,same,538,True,False,2026-12-10 15:32:14
+Belinda,4,1,Dog + bark,154,False,1,AX AX AX,True,same,368,True,False,2026-12-10 15:32:18
+Belinda,4,1,Dog + bark,155,False,4,AX AX BY,False,different,569,True,False,2026-12-10 15:32:22
+Belinda,4,1,Dog + bark,156,False,10,AX AX OX,False,different,869,True,False,2026-12-10 15:32:25
+Belinda,4,1,Dog + bark,157,False,1,AX AX AX,True,different,547,False,False,2026-12-10 15:32:29
+Belinda,4,1,Dog + bark,158,False,1,AX AX AX,True,same,858,True,False,2026-12-10 15:32:33
+Belinda,4,1,Dog + bark,159,False,1,AX AX AX,True,different,509,False,False,2026-12-10 15:32:37
+Belinda,4,1,Dog + bark,160,False,1,AX AX AX,True,different,855,False,False,2026-12-10 15:32:41
+Belinda,4,1,Dog + bark,161,False,11,AX AX OO,False,different,792,True,False,2026-12-10 15:32:44
+Belinda,4,1,Dog + bark,162,False,9,AX AX AO,False,different,11707,True,False,2026-12-10 15:32:59
+Belinda,4,1,Dog + bark,163,False,1,AX AX AX,True,different,1467,False,False,2026-12-10 15:33:04
+Belinda,4,1,Dog + bark,164,False,1,AX AX AX,True,different,530,False,False,2026-12-10 15:33:07
+Belinda,4,1,Dog + bark,165,False,1,AX AX AX,True,same,1181,True,False,2026-12-10 15:33:12
+Belinda,4,1,Dog + bark,166,False,1,AX AX AX,True,same,736,True,False,2026-12-10 15:33:15
+Belinda,4,1,Dog + bark,167,False,1,AX AX AX,True,same,1137,True,False,2026-12-10 15:33:20
+Belinda,4,1,Dog + bark,168,False,1,AX AX AX,True,same,544,True,False,2026-12-10 15:33:23
+Belinda,4,1,Dog + bark,169,False,9,AX AX AO,False,different,683,True,False,2026-12-10 15:33:27
+Belinda,4,1,Dog + bark,170,False,4,AX AX BY,False,different,740,True,False,2026-12-10 15:33:31
+Belinda,4,1,Dog + bark,171,False,1,AX AX AX,True,same,1010,True,False,2026-12-10 15:33:35
+Belinda,4,1,Dog + bark,172,False,1,AX AX AX,True,same,609,True,False,2026-12-10 15:33:38
+Belinda,4,1,Dog + bark,173,False,1,AX AX AX,True,same,340,True,False,2026-12-10 15:33:42
+Belinda,4,1,Dog + bark,174,False,1,AX AX AX,True,same,463,True,False,2026-12-10 15:33:45
+Belinda,4,1,Dog + bark,175,False,1,AX AX AX,True,same,690,True,False,2026-12-10 15:33:49
+Belinda,4,1,Dog + bark,176,False,4,AX AX BY,False,different,864,True,False,2026-12-10 15:33:53
+Belinda,4,1,Dog + bark,177,False,11,AX AX OO,False,same,472,False,False,2026-12-10 15:33:57
+Belinda,4,1,Dog + bark,178,False,1,AX AX AX,True,different,3481,False,False,2026-12-10 15:34:03
+Belinda,4,1,Dog + bark,179,False,1,AX AX AX,True,different,3257,False,False,2026-12-10 15:34:10
+Belinda,4,1,Dog + bark,180,False,1,AX AX AX,True,same,861,True,False,2026-12-10 15:34:13
+Belinda,4,1,Dog + bark,181,False,1,AX AX AX,True,same,827,True,False,2026-12-10 15:34:17
+Belinda,4,1,Dog + bark,182,False,3,AX AX BX,False,same,17872,False,False,2026-12-10 15:34:38
+Belinda,4,1,Dog + bark,183,False,1,AX AX AX,True,same,1969,True,False,2026-12-10 15:34:43
+Belinda,4,1,Dog + bark,184,False,1,AX AX AX,True,same,908,True,False,2026-12-10 15:34:47
+Belinda,4,1,Dog + bark,185,False,1,AX AX AX,True,same,540,True,False,2026-12-10 15:34:51
+Belinda,4,1,Dog + bark,186,False,1,AX AX AX,True,same,422,True,False,2026-12-10 15:34:54
+Belinda,4,1,Dog + bark,187,False,4,AX AX BY,False,different,1664,True,False,2026-12-10 15:34:59
+Belinda,4,1,Dog + bark,188,False,1,AX AX AX,True,same,1769,True,False,2026-12-10 15:35:04
+Belinda,4,1,Dog + bark,189,False,3,AX AX BX,False,different,1120,True,False,2026-12-10 15:35:08
+Belinda,4,1,Dog + bark,190,False,1,AX AX AX,True,same,462,True,False,2026-12-10 15:35:12
+Belinda,4,1,Dog + bark,191,False,1,AX AX AX,True,same,802,True,False,2026-12-10 15:35:16
+Belinda,4,1,Dog + bark,192,False,10,AX AX OX,False,different,1187,True,False,2026-12-10 15:35:20
+Belinda,4,1,Dog + bark,193,False,1,AX AX AX,True,same,907,True,False,2026-12-10 15:35:24
+Belinda,4,1,Dog + bark,194,False,1,AX AX AX,True,same,1220,True,False,2026-12-10 15:35:28
+Belinda,4,1,Dog + bark,195,False,3,AX AX BX,False,different,1027,True,False,2026-12-10 15:35:32
+Belinda,4,1,Dog + bark,196,False,1,AX AX AX,True,same,874,True,False,2026-12-10 15:35:36
+Belinda,4,1,Dog + bark,197,False,4,AX AX BY,False,different,977,True,False,2026-12-10 15:35:40
+Belinda,4,1,Dog + bark,198,False,10,AX AX OX,False,same,1316,False,False,2026-12-10 15:35:45
+Belinda,4,1,Dog + bark,199,False,4,AX AX BY,False,different,4664,True,False,2026-12-10 15:35:52
+Belinda,4,1,Dog + bark,200,False,1,AX AX AX,True,same,1147,True,False,2026-12-10 15:35:57
+Belinda,5,2,Cat + meow,1,True,5,BY BY BY,True,same,724,True,False,2026-12-10 15:36:07
+Belinda,5,2,Cat + meow,2,True,5,BY BY BY,True,same,748,True,False,2026-12-10 15:36:11
+Belinda,5,2,Cat + meow,3,True,5,BY BY BY,True,same,662,True,False,2026-12-10 15:36:15
+Belinda,5,2,Cat + meow,4,True,5,BY BY BY,True,same,611,True,False,2026-12-10 15:36:18
+Belinda,5,2,Cat + meow,5,True,5,BY BY BY,True,same,816,True,False,2026-12-10 15:36:22
+Belinda,5,2,Cat + meow,6,True,5,BY BY BY,True,same,879,True,False,2026-12-10 15:36:26
+Belinda,5,2,Cat + meow,7,True,5,BY BY BY,True,same,673,True,False,2026-12-10 15:36:30
+Belinda,5,2,Cat + meow,8,True,5,BY BY BY,True,same,669,True,False,2026-12-10 15:36:34
+Belinda,5,2,Cat + meow,9,True,5,BY BY BY,True,same,1088,True,False,2026-12-10 15:36:38
+Belinda,5,2,Cat + meow,10,True,5,BY BY BY,True,same,986,True,False,2026-12-10 15:36:42
+Belinda,5,2,Cat + meow,11,True,5,BY BY BY,True,same,636,True,False,2026-12-10 15:36:46
+Belinda,5,2,Cat + meow,12,True,5,BY BY BY,True,same,1197,True,False,2026-12-10 15:36:50
+Belinda,5,2,Cat + meow,13,True,5,BY BY BY,True,same,1285,True,False,2026-12-10 15:36:54
+Belinda,5,2,Cat + meow,14,True,5,BY BY BY,True,same,1307,True,False,2026-12-10 15:36:59
+Belinda,5,2,Cat + meow,15,True,5,BY BY BY,True,same,842,True,False,2026-12-10 15:37:03
+Belinda,5,2,Cat + meow,16,True,5,BY BY BY,True,same,631,True,False,2026-12-10 15:37:06
+Belinda,5,2,Cat + meow,17,True,5,BY BY BY,True,same,626,True,False,2026-12-10 15:37:10
+Belinda,5,2,Cat + meow,18,True,5,BY BY BY,True,same,2454,True,False,2026-12-10 15:37:15
+Belinda,5,2,Cat + meow,19,True,5,BY BY BY,True,same,621,True,False,2026-12-10 15:37:19
+Belinda,5,2,Cat + meow,20,True,5,BY BY BY,True,same,625,True,False,2026-12-10 15:37:23
+Belinda,5,2,Cat + meow,21,False,5,BY BY BY,True,same,659,True,False,2026-12-10 15:37:27
+Belinda,5,2,Cat + meow,22,False,13,BY BY OY,False,different,1704,True,False,2026-12-10 15:37:31
+Belinda,5,2,Cat + meow,23,False,14,BY BY OO,False,same,9804,False,False,2026-12-10 15:37:44
+Belinda,5,2,Cat + meow,24,False,5,BY BY BY,True,same,865,True,False,2026-12-10 15:37:48
+Belinda,5,2,Cat + meow,25,False,5,BY BY BY,True,same,1301,True,False,2026-12-10 15:37:53
+Belinda,5,2,Cat + meow,26,False,7,BY BY AY,False,different,1597,True,False,2026-12-10 15:37:57
+Belinda,5,2,Cat + meow,27,False,7,BY BY AY,False,different,3445,True,False,2026-12-10 15:38:04
+Belinda,5,2,Cat + meow,28,False,5,BY BY BY,True,different,3508,False,False,2026-12-10 15:38:10
+Belinda,5,2,Cat + meow,29,False,5,BY BY BY,True,same,1251,True,False,2026-12-10 15:38:15
+Belinda,5,2,Cat + meow,30,False,13,BY BY OY,False,same,1997,False,False,2026-12-10 15:38:20
+Belinda,5,2,Cat + meow,31,False,5,BY BY BY,True,same,1902,True,False,2026-12-10 15:38:25
+Belinda,5,2,Cat + meow,32,False,5,BY BY BY,True,different,992,False,False,2026-12-10 15:38:29
+Belinda,5,2,Cat + meow,33,False,7,BY BY AY,False,different,1086,True,False,2026-12-10 15:38:33
+Belinda,5,2,Cat + meow,34,False,5,BY BY BY,True,same,1140,True,False,2026-12-10 15:38:37
+Belinda,5,2,Cat + meow,35,False,13,BY BY OY,False,different,961,True,False,2026-12-10 15:38:41
+Belinda,5,2,Cat + meow,36,False,5,BY BY BY,True,different,679,False,False,2026-12-10 15:38:45
+Belinda,5,2,Cat + meow,37,False,5,BY BY BY,True,different,1127,False,False,2026-12-10 15:38:49
+Belinda,5,2,Cat + meow,38,False,5,BY BY BY,True,same,1111,True,False,2026-12-10 15:38:53
+Belinda,5,2,Cat + meow,39,False,5,BY BY BY,True,same,714,True,False,2026-12-10 15:38:57
+Belinda,5,2,Cat + meow,40,False,5,BY BY BY,True,same,630,True,False,2026-12-10 15:39:01
+Belinda,5,2,Cat + meow,41,False,7,BY BY AY,False,different,922,True,False,2026-12-10 15:39:05
+Belinda,5,2,Cat + meow,42,False,5,BY BY BY,True,same,787,True,False,2026-12-10 15:39:09
+Belinda,5,2,Cat + meow,43,False,5,BY BY BY,True,same,614,True,False,2026-12-10 15:39:12
+Belinda,5,2,Cat + meow,44,False,13,BY BY OY,False,same,358,False,False,2026-12-10 15:39:16
+Belinda,5,2,Cat + meow,45,False,5,BY BY BY,True,same,996,True,False,2026-12-10 15:39:20
+Belinda,5,2,Cat + meow,46,False,5,BY BY BY,True,different,3421,False,False,2026-12-10 15:39:26
+Belinda,5,2,Cat + meow,47,False,5,BY BY BY,True,same,972,True,False,2026-12-10 15:39:30
+Belinda,5,2,Cat + meow,48,False,12,BY BY BO,False,different,967,True,False,2026-12-10 15:39:34
+Belinda,5,2,Cat + meow,49,False,5,BY BY BY,True,different,1377,False,False,2026-12-10 15:39:39
+Belinda,5,2,Cat + meow,50,False,5,BY BY BY,True,same,980,True,False,2026-12-10 15:39:43
+Belinda,5,2,Cat + meow,51,False,6,BY BY BX,False,different,1230,True,False,2026-12-10 15:39:47
+Belinda,5,2,Cat + meow,52,False,5,BY BY BY,True,same,1347,True,False,2026-12-10 15:39:52
+Belinda,5,2,Cat + meow,53,False,5,BY BY BY,True,same,623,True,False,2026-12-10 15:39:55
+Belinda,5,2,Cat + meow,54,False,5,BY BY BY,True,same,689,True,False,2026-12-10 15:39:59
+Belinda,5,2,Cat + meow,55,False,5,BY BY BY,True,same,711,True,False,2026-12-10 15:40:03
+Belinda,5,2,Cat + meow,56,False,14,BY BY OO,False,different,1214,True,False,2026-12-10 15:40:07
+Belinda,5,2,Cat + meow,57,False,5,BY BY BY,True,different,608,False,False,2026-12-10 15:40:11
+Belinda,5,2,Cat + meow,58,False,14,BY BY OO,False,different,1018,True,False,2026-12-10 15:40:15
+Belinda,5,2,Cat + meow,59,False,6,BY BY BX,False,different,1374,True,False,2026-12-10 15:40:19
+Belinda,5,2,Cat + meow,60,False,12,BY BY BO,False,same,3469,False,False,2026-12-10 15:40:26
+Belinda,5,2,Cat + meow,61,False,5,BY BY BY,True,same,3068,True,False,2026-12-10 15:40:32
+Belinda,5,2,Cat + meow,62,False,8,BY BY AX,False,different,2829,True,False,2026-12-10 15:40:38
+Belinda,5,2,Cat + meow,63,False,5,BY BY BY,True,same,13618,True,False,2026-12-10 15:40:55
+Belinda,5,2,Cat + meow,64,False,5,BY BY BY,True,same,2344,True,False,2026-12-10 15:41:00
+Belinda,5,2,Cat + meow,65,False,5,BY BY BY,True,same,1741,True,False,2026-12-10 15:41:05
+Belinda,5,2,Cat + meow,66,False,5,BY BY BY,True,same,1657,True,False,2026-12-10 15:41:09
+Belinda,5,2,Cat + meow,67,False,5,BY BY BY,True,same,2308,True,False,2026-12-10 15:41:15
+Belinda,5,2,Cat + meow,68,False,6,BY BY BX,False,same,3364,False,False,2026-12-10 15:41:21
+Belinda,5,2,Cat + meow,69,False,13,BY BY OY,False,same,1978,False,False,2026-12-10 15:41:26
+Belinda,5,2,Cat + meow,70,False,14,BY BY OO,False,different,1241,True,False,2026-12-10 15:41:31
+Belinda,5,2,Cat + meow,71,False,5,BY BY BY,True,different,1589,False,False,2026-12-10 15:41:35
+Belinda,5,2,Cat + meow,72,False,8,BY BY AX,False,different,1194,True,False,2026-12-10 15:41:40
+Belinda,5,2,Cat + meow,73,False,5,BY BY BY,True,different,789,False,False,2026-12-10 15:41:43
+Belinda,5,2,Cat + meow,74,False,5,BY BY BY,True,same,816,True,False,2026-12-10 15:41:47
+Belinda,5,2,Cat + meow,75,False,5,BY BY BY,True,different,531,False,False,2026-12-10 15:41:51
+Belinda,5,2,Cat + meow,76,False,5,BY BY BY,True,different,745,False,False,2026-12-10 15:41:55
+Belinda,5,2,Cat + meow,77,False,12,BY BY BO,False,different,519,True,False,2026-12-10 15:41:58
+Belinda,5,2,Cat + meow,78,False,5,BY BY BY,True,different,6005,False,False,2026-12-10 15:42:07
+Belinda,5,2,Cat + meow,79,False,5,BY BY BY,True,different,747,False,False,2026-12-10 15:42:11
+Belinda,5,2,Cat + meow,80,False,5,BY BY BY,True,different,826,False,False,2026-12-10 15:42:15
+Belinda,5,2,Cat + meow,81,False,7,BY BY AY,False,same,703,False,False,2026-12-10 15:42:19
+Belinda,5,2,Cat + meow,82,False,5,BY BY BY,True,different,616,False,False,2026-12-10 15:42:23
+Belinda,5,2,Cat + meow,83,False,5,BY BY BY,True,same,947,True,False,2026-12-10 15:42:27
+Belinda,5,2,Cat + meow,84,False,12,BY BY BO,False,same,611,False,False,2026-12-10 15:42:30
+Belinda,5,2,Cat + meow,85,False,14,BY BY OO,False,different,760,True,False,2026-12-10 15:42:34
+Belinda,5,2,Cat + meow,86,False,5,BY BY BY,True,same,1215,True,False,2026-12-10 15:42:38
+Belinda,5,2,Cat + meow,87,False,5,BY BY BY,True,same,740,True,False,2026-12-10 15:42:42
+Belinda,5,2,Cat + meow,88,False,5,BY BY BY,True,same,793,True,False,2026-12-10 15:42:46
+Belinda,5,2,Cat + meow,89,False,5,BY BY BY,True,same,8819,True,False,2026-12-10 15:42:58
+Belinda,5,2,Cat + meow,90,False,12,BY BY BO,False,same,5453,False,False,2026-12-10 15:43:07
+Belinda,5,2,Cat + meow,91,False,5,BY BY BY,True,same,8460,True,False,2026-12-10 15:43:18
+Belinda,5,2,Cat + meow,92,False,5,BY BY BY,True,different,6507,False,False,2026-12-10 15:43:28
+Belinda,5,2,Cat + meow,93,False,7,BY BY AY,False,same,1253,False,False,2026-12-10 15:43:32
+Belinda,5,2,Cat + meow,94,False,14,BY BY OO,False,different,899,True,False,2026-12-10 15:43:36
+Belinda,5,2,Cat + meow,95,False,6,BY BY BX,False,different,16993,True,False,2026-12-10 15:43:56
+Belinda,5,2,Cat + meow,96,False,5,BY BY BY,True,same,1049,True,False,2026-12-10 15:44:00
+Belinda,5,2,Cat + meow,97,False,5,BY BY BY,True,same,9661,True,False,2026-12-10 15:44:13
+Belinda,5,2,Cat + meow,98,False,6,BY BY BX,False,same,1384,False,False,2026-12-10 15:44:17
+Belinda,5,2,Cat + meow,99,False,5,BY BY BY,True,different,2026,False,False,2026-12-10 15:44:22
+Belinda,5,2,Cat + meow,100,False,5,BY BY BY,True,same,1218,True,False,2026-12-10 15:44:27
+Belinda,5,2,Cat + meow,101,False,5,BY BY BY,True,same,1011,True,False,2026-12-10 15:44:31
+Belinda,5,2,Cat + meow,102,False,5,BY BY BY,True,same,1283,True,False,2026-12-10 15:44:35
+Belinda,5,2,Cat + meow,103,False,5,BY BY BY,True,same,4419,True,False,2026-12-10 15:44:42
+Belinda,5,2,Cat + meow,104,False,5,BY BY BY,True,same,793,True,False,2026-12-10 15:44:46
+Belinda,5,2,Cat + meow,105,False,8,BY BY AX,False,same,915,False,False,2026-12-10 15:44:50
+Belinda,5,2,Cat + meow,106,False,5,BY BY BY,True,same,889,True,False,2026-12-10 15:44:54
+Belinda,5,2,Cat + meow,107,False,12,BY BY BO,False,same,1149,False,False,2026-12-10 15:44:58
+Belinda,5,2,Cat + meow,108,False,7,BY BY AY,False,different,1786,True,False,2026-12-10 15:45:03
+Belinda,5,2,Cat + meow,109,False,14,BY BY OO,False,same,745,False,False,2026-12-10 15:45:07
+Belinda,5,2,Cat + meow,110,False,5,BY BY BY,True,same,1160,True,False,2026-12-10 15:45:11
+Belinda,5,2,Cat + meow,111,False,5,BY BY BY,True,same,965,True,False,2026-12-10 15:45:15
+Belinda,5,2,Cat + meow,112,False,5,BY BY BY,True,same,5886,True,False,2026-12-10 15:45:24
+Belinda,5,2,Cat + meow,113,False,5,BY BY BY,True,same,11262,True,False,2026-12-10 15:45:39
+Belinda,5,2,Cat + meow,114,False,5,BY BY BY,True,same,569,True,False,2026-12-10 15:45:42
+Belinda,5,2,Cat + meow,115,False,6,BY BY BX,False,different,573,True,False,2026-12-10 15:45:46
+Belinda,5,2,Cat + meow,116,False,5,BY BY BY,True,same,583,True,False,2026-12-10 15:45:50
+Belinda,5,2,Cat + meow,117,False,5,BY BY BY,True,same,590,True,False,2026-12-10 15:45:53
+Belinda,5,2,Cat + meow,118,False,5,BY BY BY,True,same,547,True,False,2026-12-10 15:45:57
+Belinda,5,2,Cat + meow,119,False,8,BY BY AX,False,same,697,False,False,2026-12-10 15:46:01
+Belinda,5,2,Cat + meow,120,False,13,BY BY OY,False,different,1020,True,False,2026-12-10 15:46:05
+Belinda,5,2,Cat + meow,121,False,5,BY BY BY,True,same,986,True,False,2026-12-10 15:46:09
+Belinda,5,2,Cat + meow,122,False,5,BY BY BY,True,same,869,True,False,2026-12-10 15:46:13
+Belinda,5,2,Cat + meow,123,False,5,BY BY BY,True,same,634,True,False,2026-12-10 15:46:16
+Belinda,5,2,Cat + meow,124,False,5,BY BY BY,True,same,633,True,False,2026-12-10 15:46:20
+Belinda,5,2,Cat + meow,125,False,8,BY BY AX,False,same,605,False,False,2026-12-10 15:46:24
+Belinda,5,2,Cat + meow,126,False,8,BY BY AX,False,same,728,False,False,2026-12-10 15:46:28
+Belinda,5,2,Cat + meow,127,False,5,BY BY BY,True,same,966,True,False,2026-12-10 15:46:32
+Belinda,5,2,Cat + meow,128,False,5,BY BY BY,True,same,754,True,False,2026-12-10 15:46:36
+Belinda,5,2,Cat + meow,129,False,5,BY BY BY,True,different,1807,False,False,2026-12-10 15:46:40
+Belinda,5,2,Cat + meow,130,False,14,BY BY OO,False,different,1678,True,False,2026-12-10 15:46:45
+Belinda,5,2,Cat + meow,131,False,12,BY BY BO,False,different,2458,True,False,2026-12-10 15:46:51
+Belinda,5,2,Cat + meow,132,False,5,BY BY BY,True,different,1725,False,False,2026-12-10 15:46:56
+Belinda,5,2,Cat + meow,133,False,5,BY BY BY,True,same,45366,True,False,2026-12-10 15:47:44
+Belinda,5,2,Cat + meow,134,False,5,BY BY BY,True,same,1729,True,False,2026-12-10 15:47:49
+Belinda,5,2,Cat + meow,135,False,5,BY BY BY,True,same,4643,True,False,2026-12-10 15:47:56
+Belinda,5,2,Cat + meow,136,False,6,BY BY BX,False,different,747,True,False,2026-12-10 15:48:00
+Belinda,5,2,Cat + meow,137,False,7,BY BY AY,False,different,1586,True,False,2026-12-10 15:48:05
+Belinda,5,2,Cat + meow,138,False,12,BY BY BO,False,different,1323,True,False,2026-12-10 15:48:09
+Belinda,5,2,Cat + meow,139,False,5,BY BY BY,True,different,1183,False,False,2026-12-10 15:48:14
+Belinda,5,2,Cat + meow,140,False,5,BY BY BY,True,different,1068,False,False,2026-12-10 15:48:18
+Belinda,5,2,Cat + meow,141,False,5,BY BY BY,True,different,53,False,False,2026-12-10 15:48:21
+Belinda,5,2,Cat + meow,142,False,5,BY BY BY,True,same,577,True,False,2026-12-10 15:48:25
+Belinda,5,2,Cat + meow,143,False,5,BY BY BY,True,same,566,True,False,2026-12-10 15:48:28
+Belinda,5,2,Cat + meow,144,False,5,BY BY BY,True,same,476,True,False,2026-12-10 15:48:32
+Belinda,5,2,Cat + meow,145,False,14,BY BY OO,False,different,736,True,False,2026-12-10 15:48:36
+Belinda,5,2,Cat + meow,146,False,13,BY BY OY,False,different,1054,True,False,2026-12-10 15:48:40
+Belinda,5,2,Cat + meow,147,False,5,BY BY BY,True,different,745,False,False,2026-12-10 15:48:43
+Belinda,5,2,Cat + meow,148,False,5,BY BY BY,True,same,1413,True,False,2026-12-10 15:48:48
+Belinda,5,2,Cat + meow,149,False,13,BY BY OY,False,different,844,True,False,2026-12-10 15:48:52
+Belinda,5,2,Cat + meow,150,False,5,BY BY BY,True,same,3577,True,False,2026-12-10 15:48:58
+Belinda,5,2,Cat + meow,151,False,13,BY BY OY,False,same,15170,False,False,2026-12-10 15:49:17
+Belinda,5,2,Cat + meow,152,False,5,BY BY BY,True,same,3673,True,False,2026-12-10 15:49:23
+Belinda,5,2,Cat + meow,153,False,5,BY BY BY,True,same,2140,True,False,2026-12-10 15:49:29
+Belinda,5,2,Cat + meow,154,False,5,BY BY BY,True,same,4513,True,False,2026-12-10 15:49:36
+Belinda,5,2,Cat + meow,155,False,5,BY BY BY,True,same,683,True,False,2026-12-10 15:49:40
+Belinda,5,2,Cat + meow,156,False,5,BY BY BY,True,same,1377,True,False,2026-12-10 15:49:44
+Belinda,5,2,Cat + meow,157,False,5,BY BY BY,True,same,2974,True,False,2026-12-10 15:49:51
+Belinda,5,2,Cat + meow,158,False,5,BY BY BY,True,same,5886,True,False,2026-12-10 15:49:59
+Belinda,5,2,Cat + meow,159,False,5,BY BY BY,True,same,2840,True,False,2026-12-10 15:50:05
+Belinda,5,2,Cat + meow,160,False,5,BY BY BY,True,same,837,True,False,2026-12-10 15:50:09
+Belinda,5,2,Cat + meow,161,False,5,BY BY BY,True,same,249,True,False,2026-12-10 15:50:13
+Belinda,5,2,Cat + meow,162,False,8,BY BY AX,False,same,717,False,False,2026-12-10 15:50:16
+Belinda,5,2,Cat + meow,163,False,12,BY BY BO,False,same,883,False,False,2026-12-10 15:50:20
+Belinda,5,2,Cat + meow,164,False,7,BY BY AY,False,different,845,True,False,2026-12-10 15:50:24
+Belinda,5,2,Cat + meow,165,False,5,BY BY BY,True,same,866,True,False,2026-12-10 15:50:28
+Belinda,5,2,Cat + meow,166,False,5,BY BY BY,True,same,518,True,False,2026-12-10 15:50:32
+Belinda,5,2,Cat + meow,167,False,5,BY BY BY,True,same,454,True,False,2026-12-10 15:50:35
+Belinda,5,2,Cat + meow,168,False,5,BY BY BY,True,same,614,True,False,2026-12-10 15:50:39
+Belinda,5,2,Cat + meow,169,False,5,BY BY BY,True,same,668,True,False,2026-12-10 15:50:43
+Belinda,5,2,Cat + meow,170,False,5,BY BY BY,True,same,885,True,False,2026-12-10 15:50:47
+Belinda,5,2,Cat + meow,171,False,8,BY BY AX,False,different,850,True,False,2026-12-10 15:50:51
+Belinda,5,2,Cat + meow,172,False,6,BY BY BX,False,same,1352,False,False,2026-12-10 15:50:55
+Belinda,5,2,Cat + meow,173,False,8,BY BY AX,False,same,7007,False,False,2026-12-10 15:51:05
+Belinda,5,2,Cat + meow,174,False,5,BY BY BY,True,different,4243,False,False,2026-12-10 15:51:12
+Belinda,5,2,Cat + meow,175,False,5,BY BY BY,True,same,2091,True,False,2026-12-10 15:51:18
+Belinda,5,2,Cat + meow,176,False,5,BY BY BY,True,same,2485,True,False,2026-12-10 15:51:23
+Belinda,5,2,Cat + meow,177,False,7,BY BY AY,False,different,2788,True,False,2026-12-10 15:51:29
+Belinda,5,2,Cat + meow,178,False,5,BY BY BY,True,same,1577,True,False,2026-12-10 15:51:34
+Belinda,5,2,Cat + meow,179,False,5,BY BY BY,True,same,713,True,False,2026-12-10 15:51:37
+Belinda,5,2,Cat + meow,180,False,14,BY BY OO,False,different,996,True,False,2026-12-10 15:51:42
+Belinda,5,2,Cat + meow,181,False,5,BY BY BY,True,different,648,False,False,2026-12-10 15:51:45
+Belinda,5,2,Cat + meow,182,False,5,BY BY BY,True,same,508,True,False,2026-12-10 15:51:49
+Belinda,5,2,Cat + meow,183,False,5,BY BY BY,True,different,2521,False,False,2026-12-10 15:51:54
+Belinda,5,2,Cat + meow,184,False,5,BY BY BY,True,different,3808,False,False,2026-12-10 15:52:01
+Belinda,5,2,Cat + meow,185,False,6,BY BY BX,False,different,616,True,False,2026-12-10 15:52:05
+Belinda,5,2,Cat + meow,186,False,12,BY BY BO,False,different,808,True,False,2026-12-10 15:52:09
+Belinda,5,2,Cat + meow,187,False,5,BY BY BY,True,different,812,False,False,2026-12-10 15:52:13
+Belinda,5,2,Cat + meow,188,False,5,BY BY BY,True,different,706,False,False,2026-12-10 15:52:17
+Belinda,5,2,Cat + meow,189,False,5,BY BY BY,True,same,979,True,False,2026-12-10 15:52:21
+Belinda,5,2,Cat + meow,190,False,5,BY BY BY,True,same,731,True,False,2026-12-10 15:52:24
+Belinda,5,2,Cat + meow,191,False,5,BY BY BY,True,same,686,True,False,2026-12-10 15:52:28
+Belinda,5,2,Cat + meow,192,False,13,BY BY OY,False,different,602,True,False,2026-12-10 15:52:32
+Belinda,5,2,Cat + meow,193,False,5,BY BY BY,True,same,546,True,False,2026-12-10 15:52:35
+Belinda,5,2,Cat + meow,194,False,5,BY BY BY,True,same,492,True,False,2026-12-10 15:52:39
+Belinda,5,2,Cat + meow,195,False,5,BY BY BY,True,same,600,True,False,2026-12-10 15:52:43
+Belinda,5,2,Cat + meow,196,False,8,BY BY AX,False,same,782,False,False,2026-12-10 15:52:47
+Belinda,5,2,Cat + meow,197,False,5,BY BY BY,True,same,494,True,False,2026-12-10 15:52:50
+Belinda,5,2,Cat + meow,198,False,5,BY BY BY,True,same,229,True,False,2026-12-10 15:52:53
+Belinda,5,2,Cat + meow,199,False,6,BY BY BX,False,different,826,True,False,2026-12-10 15:52:57
+Belinda,5,2,Cat + meow,200,False,5,BY BY BY,True,same,1855,True,False,2026-12-10 15:53:02
+Belinda,6,4,Cat picture only,1,True,18,B B B,True,same,2508,True,False,2026-12-10 15:53:13
+Belinda,6,4,Cat picture only,2,True,18,B B B,True,same,528,True,False,2026-12-10 15:53:17
+Belinda,6,4,Cat picture only,3,True,18,B B B,True,same,313,True,False,2026-12-10 15:53:20
+Belinda,6,4,Cat picture only,4,True,18,B B B,True,same,379,True,False,2026-12-10 15:53:24
+Belinda,6,4,Cat picture only,5,True,18,B B B,True,same,1434,True,False,2026-12-10 15:53:28
+Belinda,6,4,Cat picture only,6,True,18,B B B,True,same,609,True,False,2026-12-10 15:53:32
+Belinda,6,4,Cat picture only,7,True,18,B B B,True,same,502,True,False,2026-12-10 15:53:35
+Belinda,6,4,Cat picture only,8,True,18,B B B,True,same,545,True,False,2026-12-10 15:53:39
+Belinda,6,4,Cat picture only,9,True,18,B B B,True,same,510,True,False,2026-12-10 15:53:43
+Belinda,6,4,Cat picture only,10,True,18,B B B,True,same,590,True,False,2026-12-10 15:53:46
+Belinda,6,4,Cat picture only,11,True,18,B B B,True,same,459,True,False,2026-12-10 15:53:50
+Belinda,6,4,Cat picture only,12,True,18,B B B,True,same,645,True,False,2026-12-10 15:53:53
+Belinda,6,4,Cat picture only,13,True,18,B B B,True,same,225,True,False,2026-12-10 15:53:57
+Belinda,6,4,Cat picture only,14,True,18,B B B,True,same,4597,True,False,2026-12-10 15:54:04
+Belinda,6,4,Cat picture only,15,True,18,B B B,True,same,686,True,False,2026-12-10 15:54:08
+Belinda,6,4,Cat picture only,16,True,18,B B B,True,same,523,True,False,2026-12-10 15:54:12
+Belinda,6,4,Cat picture only,17,True,18,B B B,True,same,498,True,False,2026-12-10 15:54:15
+Belinda,6,4,Cat picture only,18,True,18,B B B,True,same,526,True,False,2026-12-10 15:54:19
+Belinda,6,4,Cat picture only,19,True,18,B B B,True,same,491,True,False,2026-12-10 15:54:23
+Belinda,6,4,Cat picture only,20,True,18,B B B,True,same,505,True,False,2026-12-10 15:54:26
+Belinda,6,4,Cat picture only,21,False,19,B B A,False,same,1197,False,False,2026-12-10 15:54:30
+Belinda,6,4,Cat picture only,22,False,19,B B A,False,different,1343,True,False,2026-12-10 15:54:35
+Belinda,6,4,Cat picture only,23,False,18,B B B,True,same,747,True,False,2026-12-10 15:54:39
+Belinda,6,4,Cat picture only,24,False,19,B B A,False,different,1605,True,False,2026-12-10 15:54:43
+Belinda,6,4,Cat picture only,25,False,19,B B A,False,same,23334,False,False,2026-12-10 15:55:10
+Belinda,6,4,Cat picture only,26,False,18,B B B,True,same,867,True,False,2026-12-10 15:55:14
+Belinda,6,4,Cat picture only,27,False,18,B B B,True,same,6826,True,False,2026-12-10 15:55:23
+Belinda,6,4,Cat picture only,28,False,18,B B B,True,same,593,True,False,2026-12-10 15:55:27
+Belinda,6,4,Cat picture only,29,False,18,B B B,True,same,614,True,False,2026-12-10 15:55:31
+Belinda,6,4,Cat picture only,30,False,18,B B B,True,same,388,True,False,2026-12-10 15:55:34
+Belinda,6,4,Cat picture only,31,False,19,B B A,False,same,452,False,False,2026-12-10 15:55:38
+Belinda,6,4,Cat picture only,32,False,20,B B O,False,different,2942,True,False,2026-12-10 15:55:44
+Belinda,6,4,Cat picture only,33,False,20,B B O,False,same,867,False,False,2026-12-10 15:55:48
+Belinda,6,4,Cat picture only,34,False,18,B B B,True,same,610,True,False,2026-12-10 15:55:51
+Belinda,6,4,Cat picture only,35,False,18,B B B,True,same,641,True,False,2026-12-10 15:55:55
+Belinda,6,4,Cat picture only,36,False,18,B B B,True,same,377,True,False,2026-12-10 15:55:59
+Belinda,6,4,Cat picture only,37,False,18,B B B,True,same,456,True,False,2026-12-10 15:56:02
+Belinda,6,4,Cat picture only,38,False,20,B B O,False,same,253,False,False,2026-12-10 15:56:05
+Belinda,6,4,Cat picture only,39,False,18,B B B,True,same,537,True,False,2026-12-10 15:56:09
+Belinda,6,4,Cat picture only,40,False,20,B B O,False,same,1569,False,False,2026-12-10 15:56:14
+Belinda,6,4,Cat picture only,41,False,19,B B A,False,same,701,False,False,2026-12-10 15:56:17
+Belinda,6,4,Cat picture only,42,False,18,B B B,True,different,684,False,False,2026-12-10 15:56:21
+Belinda,6,4,Cat picture only,43,False,18,B B B,True,same,1423,True,False,2026-12-10 15:56:26
+Belinda,6,4,Cat picture only,44,False,18,B B B,True,same,655,True,False,2026-12-10 15:56:29
+Belinda,6,4,Cat picture only,45,False,19,B B A,False,different,597,True,False,2026-12-10 15:56:33
+Belinda,6,4,Cat picture only,46,False,19,B B A,False,different,915,True,False,2026-12-10 15:56:37
+Belinda,6,4,Cat picture only,47,False,18,B B B,True,same,968,True,False,2026-12-10 15:56:41
+Belinda,6,4,Cat picture only,48,False,18,B B B,True,same,691,True,False,2026-12-10 15:56:45
+Belinda,6,4,Cat picture only,49,False,20,B B O,False,different,1773,True,False,2026-12-10 15:56:50
+Belinda,6,4,Cat picture only,50,False,18,B B B,True,different,1779,False,False,2026-12-10 15:56:55
+Belinda,6,4,Cat picture only,51,False,18,B B B,True,same,900,True,False,2026-12-10 15:56:59
+Belinda,6,4,Cat picture only,52,False,18,B B B,True,different,308,False,False,2026-12-10 15:57:02
+Belinda,6,4,Cat picture only,53,False,18,B B B,True,different,618,False,False,2026-12-10 15:57:06
+Belinda,6,4,Cat picture only,54,False,20,B B O,False,different,696,True,False,2026-12-10 15:57:09
+Belinda,6,4,Cat picture only,55,False,20,B B O,False,same,793,False,False,2026-12-10 15:57:13
+Belinda,6,4,Cat picture only,56,False,18,B B B,True,different,1745,False,False,2026-12-10 15:57:18
+Belinda,6,4,Cat picture only,57,False,20,B B O,False,different,975,True,False,2026-12-10 15:57:22
+Belinda,6,4,Cat picture only,58,False,18,B B B,True,same,1860,True,False,2026-12-10 15:57:27
+Belinda,6,4,Cat picture only,59,False,20,B B O,False,different,4117,True,False,2026-12-10 15:57:34
+Belinda,6,4,Cat picture only,60,False,18,B B B,True,same,803,True,False,2026-12-10 15:57:38
+Belinda,6,4,Cat picture only,61,False,19,B B A,False,different,1030,True,False,2026-12-10 15:57:42
+Belinda,6,4,Cat picture only,62,False,20,B B O,False,same,1075,False,False,2026-12-10 15:57:46
+Belinda,6,4,Cat picture only,63,False,19,B B A,False,different,745,True,False,2026-12-10 15:57:50
+Belinda,6,4,Cat picture only,64,False,18,B B B,True,different,1831,False,False,2026-12-10 15:57:55
+Belinda,6,4,Cat picture only,65,False,18,B B B,True,same,624,True,False,2026-12-10 15:57:59
+Belinda,6,4,Cat picture only,66,False,18,B B B,True,same,769,True,False,2026-12-10 15:58:03
