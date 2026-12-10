@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+Jade,2026-12-10,practice,volatile,practice,50,50,50.0,20.0,20,10,2026-12-10T16:58:27
+Jade,2026-12-10,1,volatile,friend,81,66,80.0,80.0,55,10,2026-12-10T17:00:37
+Jade,2026-12-10,2,stable,foe,23,69,20.0,0.0,55,10,2026-12-10T17:02:51
+Jade,2026-12-10,3,volatile,foe,22,50,20.0,90.0,55,10,2026-12-10T17:05:03
+Jade,2026-12-10,4,stable,foe,31,51,20.0,90.0,55,10,2026-12-10T17:07:24
+Jade,2026-12-10,5,stable,friend,82,50,80.0,70.0,55,10,2026-12-10T17:09:32
+Jade,2026-12-10,6,volatile,foe,25,30,20.0,20.0,55,10,2026-12-10T17:11:46
+Jade,2026-12-10,7,stable,friend,80,81,80.0,90.0,55,10,2026-12-10T17:14:05
+Jade,2026-12-10,8,volatile,friend,75,77,80.0,90.0,55,10,2026-12-10T17:16:22
