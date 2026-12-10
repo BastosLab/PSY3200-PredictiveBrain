@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+P0504,1,6,Meow only,1,True,24,Y Y Y,True,same,1394,True,False,2026-12-10 11:20:37
+P0504,1,6,Meow only,2,True,24,Y Y Y,True,same,1166,True,False,2026-12-10 11:20:42
+P0504,1,6,Meow only,3,True,24,Y Y Y,True,same,1091,True,False,2026-12-10 11:20:46
+P0504,1,6,Meow only,4,True,24,Y Y Y,True,same,1061,True,False,2026-12-10 11:20:50
+P0504,1,6,Meow only,5,True,24,Y Y Y,True,same,1233,True,False,2026-12-10 11:20:54
+P0504,1,6,Meow only,6,True,24,Y Y Y,True,same,1036,True,False,2026-12-10 11:20:58
+P0504,1,6,Meow only,7,True,24,Y Y Y,True,same,1016,True,False,2026-12-10 11:21:02
+P0504,1,6,Meow only,8,True,24,Y Y Y,True,same,1160,True,False,2026-12-10 11:21:07
+P0504,1,6,Meow only,9,True,24,Y Y Y,True,same,1024,True,False,2026-12-10 11:21:11
+P0504,1,6,Meow only,10,True,24,Y Y Y,True,same,926,True,False,2026-12-10 11:21:15
+P0504,1,6,Meow only,11,True,24,Y Y Y,True,same,1009,True,False,2026-12-10 11:21:19
+P0504,1,6,Meow only,12,True,24,Y Y Y,True,same,1035,True,False,2026-12-10 11:21:23
+P0504,1,6,Meow only,13,True,24,Y Y Y,True,same,1074,True,False,2026-12-10 11:21:27
+P0504,1,6,Meow only,14,True,24,Y Y Y,True,same,991,True,False,2026-12-10 11:21:31
+P0504,1,6,Meow only,15,True,24,Y Y Y,True,same,996,True,False,2026-12-10 11:21:35
+P0504,1,6,Meow only,16,True,24,Y Y Y,True,same,993,True,False,2026-12-10 11:21:39
+P0504,1,6,Meow only,17,True,24,Y Y Y,True,same,1081,True,False,2026-12-10 11:21:43
+P0504,1,6,Meow only,18,True,24,Y Y Y,True,same,367,True,False,2026-12-10 11:21:47
+P0504,1,6,Meow only,19,True,24,Y Y Y,True,same,779,True,False,2026-12-10 11:21:51
+P0504,1,6,Meow only,20,True,24,Y Y Y,True,same,1123,True,False,2026-12-10 11:21:55
+P0504,1,6,Meow only,21,False,24,Y Y Y,True,same,999,True,False,2026-12-10 11:21:59
+P0504,1,6,Meow only,22,False,24,Y Y Y,True,same,1081,True,False,2026-12-10 11:22:03
+P0504,1,6,Meow only,23,False,26,Y Y O,False,different,1498,True,False,2026-12-10 11:22:08
+P0504,1,6,Meow only,24,False,25,Y Y X,False,different,1045,True,False,2026-12-10 11:22:12
+P0504,1,6,Meow only,25,False,26,Y Y O,False,different,794,True,False,2026-12-10 11:22:16
+P0504,1,6,Meow only,26,False,24,Y Y Y,True,same,964,True,False,2026-12-10 11:22:20
+P0504,1,6,Meow only,27,False,24,Y Y Y,True,same,1006,True,False,2026-12-10 11:22:24
+P0504,1,6,Meow only,28,False,26,Y Y O,False,different,738,True,False,2026-12-10 11:22:28
+P0504,1,6,Meow only,29,False,25,Y Y X,False,different,808,True,False,2026-12-10 11:22:32
+P0504,1,6,Meow only,30,False,25,Y Y X,False,same,536,False,False,2026-12-10 11:22:35
+P0504,1,6,Meow only,31,False,26,Y Y O,False,same,1024,False,False,2026-12-10 11:22:39
+P0504,1,6,Meow only,32,False,26,Y Y O,False,different,533,True,False,2026-12-10 11:22:43
+P0504,1,6,Meow only,33,False,24,Y Y Y,True,same,1096,True,False,2026-12-10 11:22:47
+P0504,1,6,Meow only,34,False,25,Y Y X,False,different,929,True,False,2026-12-10 11:22:51
+P0504,1,6,Meow only,35,False,24,Y Y Y,True,same,893,True,False,2026-12-10 11:22:55
+P0504,1,6,Meow only,36,False,26,Y Y O,False,different,945,True,False,2026-12-10 11:22:59
+P0504,1,6,Meow only,37,False,24,Y Y Y,True,same,2777,True,False,2026-12-10 11:23:05
+P0504,1,6,Meow only,38,False,26,Y Y O,False,different,949,True,False,2026-12-10 11:23:09
+P0504,1,6,Meow only,39,False,24,Y Y Y,True,same,1009,True,False,2026-12-10 11:23:13
+P0504,1,6,Meow only,40,False,24,Y Y Y,True,same,1392,True,False,2026-12-10 11:23:18
+P0504,1,6,Meow only,41,False,24,Y Y Y,True,same,919,True,False,2026-12-10 11:23:22
+P0504,1,6,Meow only,42,False,24,Y Y Y,True,same,942,True,False,2026-12-10 11:23:26
+P0504,1,6,Meow only,43,False,24,Y Y Y,True,same,850,True,False,2026-12-10 11:23:30
+P0504,1,6,Meow only,44,False,26,Y Y O,False,different,1202,True,False,2026-12-10 11:23:34
+P0504,1,6,Meow only,45,False,24,Y Y Y,True,same,1177,True,False,2026-12-10 11:23:38
+P0504,1,6,Meow only,46,False,25,Y Y X,False,different,952,True,False,2026-12-10 11:23:42
+P0504,1,6,Meow only,47,False,25,Y Y X,False,different,840,True,False,2026-12-10 11:23:46
+P0504,1,6,Meow only,48,False,24,Y Y Y,True,same,999,True,False,2026-12-10 11:23:50
+P0504,1,6,Meow only,49,False,26,Y Y O,False,different,661,True,False,2026-12-10 11:23:54
+P0504,1,6,Meow only,50,False,26,Y Y O,False,different,550,True,False,2026-12-10 11:23:57
+P0504,1,6,Meow only,51,False,24,Y Y Y,True,different,466,False,False,2026-12-10 11:24:01
+P0504,1,6,Meow only,52,False,24,Y Y Y,True,same,930,True,False,2026-12-10 11:24:05
+P0504,1,6,Meow only,53,False,24,Y Y Y,True,same,1053,True,False,2026-12-10 11:24:09
+P0504,1,6,Meow only,54,False,24,Y Y Y,True,same,960,True,False,2026-12-10 11:24:13
+P0504,1,6,Meow only,55,False,24,Y Y Y,True,same,948,True,False,2026-12-10 11:24:17
+P0504,1,6,Meow only,56,False,25,Y Y X,False,different,871,True,False,2026-12-10 11:24:21
+P0504,1,6,Meow only,57,False,24,Y Y Y,True,same,833,True,False,2026-12-10 11:24:25
+P0504,1,6,Meow only,58,False,24,Y Y Y,True,same,969,True,False,2026-12-10 11:24:29
+P0504,1,6,Meow only,59,False,25,Y Y X,False,same,1067,False,False,2026-12-10 11:24:33
+P0504,1,6,Meow only,60,False,25,Y Y X,False,different,897,True,False,2026-12-10 11:24:37
+P0504,1,6,Meow only,61,False,24,Y Y Y,True,same,1418,True,False,2026-12-10 11:24:42
+P0504,1,6,Meow only,62,False,24,Y Y Y,True,same,1257,True,False,2026-12-10 11:24:46
+P0504,1,6,Meow only,63,False,24,Y Y Y,True,same,1234,True,False,2026-12-10 11:24:50
+P0504,1,6,Meow only,64,False,25,Y Y X,False,different,1152,True,False,2026-12-10 11:24:55
+P0504,1,6,Meow only,65,False,24,Y Y Y,True,same,1280,True,False,2026-12-10 11:24:59
+P0504,1,6,Meow only,66,False,24,Y Y Y,True,same,1152,True,False,2026-12-10 11:25:03
+P0504,2,5,Bark only,1,True,21,X X X,True,same,1007,True,False,2026-12-10 11:25:54
+P0504,2,5,Bark only,2,True,21,X X X,True,same,1088,True,False,2026-12-10 11:25:58
+P0504,2,5,Bark only,3,True,21,X X X,True,same,992,True,False,2026-12-10 11:26:02
+P0504,2,5,Bark only,4,True,21,X X X,True,same,1019,True,False,2026-12-10 11:26:06
+P0504,2,5,Bark only,5,True,21,X X X,True,same,1089,True,False,2026-12-10 11:26:11
+P0504,2,5,Bark only,6,True,21,X X X,True,same,1346,True,False,2026-12-10 11:26:15
+P0504,2,5,Bark only,7,True,21,X X X,True,same,1164,True,False,2026-12-10 11:26:19
+P0504,2,5,Bark only,8,True,21,X X X,True,same,1590,True,False,2026-12-10 11:26:24
+P0504,2,5,Bark only,9,True,21,X X X,True,same,1630,True,False,2026-12-10 11:26:29
+P0504,2,5,Bark only,10,True,21,X X X,True,same,998,True,False,2026-12-10 11:26:33
+P0504,2,5,Bark only,11,True,21,X X X,True,same,1767,True,False,2026-12-10 11:26:38
+P0504,2,5,Bark only,12,True,21,X X X,True,same,833,True,False,2026-12-10 11:26:42
+P0504,2,5,Bark only,13,True,21,X X X,True,same,999,True,False,2026-12-10 11:26:46
+P0504,2,5,Bark only,14,True,21,X X X,True,same,932,True,False,2026-12-10 11:26:50
+P0504,2,5,Bark only,15,True,21,X X X,True,same,1044,True,False,2026-12-10 11:26:54
+P0504,2,5,Bark only,16,True,21,X X X,True,same,1507,True,False,2026-12-10 11:26:58
+P0504,2,5,Bark only,17,True,21,X X X,True,same,1187,True,False,2026-12-10 11:27:03
+P0504,2,5,Bark only,18,True,21,X X X,True,same,1461,True,False,2026-12-10 11:27:07
+P0504,2,5,Bark only,19,True,21,X X X,True,same,1751,True,False,2026-12-10 11:27:12
+P0504,2,5,Bark only,20,True,21,X X X,True,same,891,True,False,2026-12-10 11:27:16
+P0504,2,5,Bark only,21,False,21,X X X,True,same,1031,True,False,2026-12-10 11:27:20
+P0504,2,5,Bark only,22,False,21,X X X,True,same,1401,True,False,2026-12-10 11:27:25
+P0504,2,5,Bark only,23,False,21,X X X,True,same,1161,True,False,2026-12-10 11:27:29
+P0504,2,5,Bark only,24,False,21,X X X,True,same,1383,True,False,2026-12-10 11:27:33
+P0504,2,5,Bark only,25,False,21,X X X,True,same,566,True,False,2026-12-10 11:27:37
+P0504,2,5,Bark only,26,False,21,X X X,True,same,998,True,False,2026-12-10 11:27:41
+P0504,2,5,Bark only,27,False,21,X X X,True,same,832,True,False,2026-12-10 11:27:45
+P0504,2,5,Bark only,28,False,21,X X X,True,same,1102,True,False,2026-12-10 11:27:49
+P0504,2,5,Bark only,29,False,21,X X X,True,same,1172,True,False,2026-12-10 11:27:53
+P0504,2,5,Bark only,30,False,22,X X Y,False,different,1400,True,False,2026-12-10 11:27:58
+P0504,2,5,Bark only,31,False,21,X X X,True,same,1045,True,False,2026-12-10 11:28:02
+P0504,2,5,Bark only,32,False,22,X X Y,False,different,866,True,False,2026-12-10 11:28:06
+P0504,2,5,Bark only,33,False,21,X X X,True,same,856,True,False,2026-12-10 11:28:10
+P0504,2,5,Bark only,34,False,22,X X Y,False,different,890,True,False,2026-12-10 11:28:14
+P0504,2,5,Bark only,35,False,22,X X Y,False,different,813,True,False,2026-12-10 11:28:18
+P0504,2,5,Bark only,36,False,21,X X X,True,same,884,True,False,2026-12-10 11:28:22
+P0504,2,5,Bark only,37,False,23,X X O,False,different,828,True,False,2026-12-10 11:28:26
+P0504,2,5,Bark only,38,False,22,X X Y,False,different,532,True,False,2026-12-10 11:28:29
+P0504,2,5,Bark only,39,False,23,X X O,False,different,735,True,False,2026-12-10 11:28:33
+P0504,2,5,Bark only,40,False,21,X X X,True,same,863,True,False,2026-12-10 11:28:37
+P0504,2,5,Bark only,41,False,21,X X X,True,same,956,True,False,2026-12-10 11:28:41
+P0504,2,5,Bark only,42,False,21,X X X,True,same,1144,True,False,2026-12-10 11:28:45
+P0504,2,5,Bark only,43,False,21,X X X,True,same,1467,True,False,2026-12-10 11:28:50
+P0504,2,5,Bark only,44,False,21,X X X,True,same,1285,True,False,2026-12-10 11:28:54
+P0504,2,5,Bark only,45,False,21,X X X,True,same,978,True,False,2026-12-10 11:28:58
+P0504,2,5,Bark only,46,False,22,X X Y,False,different,835,True,False,2026-12-10 11:29:02
+P0504,2,5,Bark only,47,False,23,X X O,False,different,846,True,False,2026-12-10 11:29:06
+P0504,2,5,Bark only,48,False,21,X X X,True,same,840,True,False,2026-12-10 11:29:10
+P0504,2,5,Bark only,49,False,23,X X O,False,different,586,True,False,2026-12-10 11:29:14
+P0504,2,5,Bark only,50,False,21,X X X,True,same,833,True,False,2026-12-10 11:29:18
+P0504,2,5,Bark only,51,False,21,X X X,True,different,482,False,False,2026-12-10 11:29:21
+P0504,2,5,Bark only,52,False,23,X X O,False,different,867,True,False,2026-12-10 11:29:25
+P0504,2,5,Bark only,53,False,23,X X O,False,same,779,False,False,2026-12-10 11:29:29
+P0504,2,5,Bark only,54,False,21,X X X,True,same,1148,True,False,2026-12-10 11:29:33
+P0504,2,5,Bark only,55,False,23,X X O,False,different,1201,True,False,2026-12-10 11:29:37
+P0504,2,5,Bark only,56,False,21,X X X,True,same,1482,True,False,2026-12-10 11:29:42
+P0504,2,5,Bark only,57,False,21,X X X,True,same,1607,True,False,2026-12-10 11:29:47
+P0504,2,5,Bark only,58,False,23,X X O,False,same,1173,False,False,2026-12-10 11:29:51
+P0504,2,5,Bark only,59,False,22,X X Y,False,different,845,True,False,2026-12-10 11:29:55
+P0504,2,5,Bark only,60,False,21,X X X,True,same,864,True,False,2026-12-10 11:29:59
+P0504,2,5,Bark only,61,False,22,X X Y,False,different,404,True,False,2026-12-10 11:30:02
+P0504,2,5,Bark only,62,False,22,X X Y,False,different,902,True,False,2026-12-10 11:30:06
+P0504,2,5,Bark only,63,False,23,X X O,False,same,503,False,False,2026-12-10 11:30:10
+P0504,2,5,Bark only,64,False,22,X X Y,False,different,1007,True,False,2026-12-10 11:30:14
+P0504,2,5,Bark only,65,False,23,X X O,False,different,966,True,False,2026-12-10 11:30:18
+P0504,2,5,Bark only,66,False,21,X X X,True,same,1060,True,False,2026-12-10 11:30:22
+P0504,3,2,Cat + meow,1,True,5,BY BY BY,True,same,526,True,False,2026-12-10 11:32:52
+P0504,3,2,Cat + meow,2,True,5,BY BY BY,True,same,770,True,False,2026-12-10 11:32:56
+P0504,3,2,Cat + meow,3,True,5,BY BY BY,True,same,528,True,False,2026-12-10 11:32:59
+P0504,3,2,Cat + meow,4,True,5,BY BY BY,True,same,736,True,False,2026-12-10 11:33:03
+P0504,3,2,Cat + meow,5,True,5,BY BY BY,True,same,477,True,False,2026-12-10 11:33:07
+P0504,3,2,Cat + meow,6,True,5,BY BY BY,True,same,789,True,False,2026-12-10 11:33:10
+P0504,3,2,Cat + meow,7,True,5,BY BY BY,True,same,568,True,False,2026-12-10 11:33:14
+P0504,3,2,Cat + meow,8,True,5,BY BY BY,True,same,875,True,False,2026-12-10 11:33:18
+P0504,3,2,Cat + meow,9,True,5,BY BY BY,True,same,1081,True,False,2026-12-10 11:33:22
+P0504,3,2,Cat + meow,10,True,5,BY BY BY,True,same,731,True,False,2026-12-10 11:33:26
+P0504,3,2,Cat + meow,11,True,5,BY BY BY,True,same,720,True,False,2026-12-10 11:33:30
+P0504,3,2,Cat + meow,12,True,5,BY BY BY,True,same,680,True,False,2026-12-10 11:33:34
+P0504,3,2,Cat + meow,13,True,5,BY BY BY,True,same,1277,True,False,2026-12-10 11:33:38
+P0504,3,2,Cat + meow,14,True,5,BY BY BY,True,same,1079,True,False,2026-12-10 11:33:42
+P0504,3,2,Cat + meow,15,True,5,BY BY BY,True,same,903,True,False,2026-12-10 11:33:46
+P0504,3,2,Cat + meow,16,True,5,BY BY BY,True,same,632,True,False,2026-12-10 11:33:50
+P0504,3,2,Cat + meow,17,True,5,BY BY BY,True,same,385,True,False,2026-12-10 11:33:53
+P0504,3,2,Cat + meow,18,True,5,BY BY BY,True,same,605,True,False,2026-12-10 11:33:57
+P0504,3,2,Cat + meow,19,True,5,BY BY BY,True,same,768,True,False,2026-12-10 11:34:01
+P0504,3,2,Cat + meow,20,True,5,BY BY BY,True,same,1092,True,False,2026-12-10 11:34:05
+P0504,3,2,Cat + meow,21,False,5,BY BY BY,True,same,1090,True,False,2026-12-10 11:34:09
+P0504,3,2,Cat + meow,22,False,5,BY BY BY,True,same,772,True,False,2026-12-10 11:34:13
+P0504,3,2,Cat + meow,23,False,5,BY BY BY,True,same,713,True,False,2026-12-10 11:34:17
+P0504,3,2,Cat + meow,24,False,5,BY BY BY,True,same,674,True,False,2026-12-10 11:34:20
+P0504,3,2,Cat + meow,25,False,6,BY BY BX,False,different,1089,True,False,2026-12-10 11:34:25
+P0504,3,2,Cat + meow,26,False,5,BY BY BY,True,same,929,True,False,2026-12-10 11:34:29
+P0504,3,2,Cat + meow,27,False,5,BY BY BY,True,same,834,True,False,2026-12-10 11:34:33
+P0504,3,2,Cat + meow,28,False,5,BY BY BY,True,same,830,True,False,2026-12-10 11:34:36
+P0504,3,2,Cat + meow,29,False,12,BY BY BO,False,different,1115,True,False,2026-12-10 11:34:41
+P0504,3,2,Cat + meow,30,False,5,BY BY BY,True,same,1203,True,False,2026-12-10 11:34:45
+P0504,3,2,Cat + meow,31,False,13,BY BY OY,False,different,1090,True,False,2026-12-10 11:34:49
+P0504,3,2,Cat + meow,32,False,5,BY BY BY,True,same,1220,True,False,2026-12-10 11:34:53
+P0504,3,2,Cat + meow,33,False,5,BY BY BY,True,same,1045,True,False,2026-12-10 11:34:58
+P0504,3,2,Cat + meow,34,False,5,BY BY BY,True,same,1050,True,False,2026-12-10 11:35:02
+P0504,3,2,Cat + meow,35,False,8,BY BY AX,False,different,810,True,False,2026-12-10 11:35:06
+P0504,3,2,Cat + meow,36,False,8,BY BY AX,False,different,772,True,False,2026-12-10 11:35:09
+P0504,3,2,Cat + meow,37,False,5,BY BY BY,True,same,904,True,False,2026-12-10 11:35:13
+P0504,3,2,Cat + meow,38,False,7,BY BY AY,False,different,978,True,False,2026-12-10 11:35:17
+P0504,3,2,Cat + meow,39,False,5,BY BY BY,True,same,839,True,False,2026-12-10 11:35:21
+P0504,3,2,Cat + meow,40,False,5,BY BY BY,True,same,1345,True,False,2026-12-10 11:35:26
+P0504,3,2,Cat + meow,41,False,5,BY BY BY,True,same,835,True,False,2026-12-10 11:35:30
+P0504,3,2,Cat + meow,42,False,5,BY BY BY,True,same,906,True,False,2026-12-10 11:35:34
+P0504,3,2,Cat + meow,43,False,6,BY BY BX,False,different,998,True,False,2026-12-10 11:35:38
+P0504,3,2,Cat + meow,44,False,5,BY BY BY,True,different,1049,False,False,2026-12-10 11:35:42
+P0504,3,2,Cat + meow,45,False,5,BY BY BY,True,same,1126,True,False,2026-12-10 11:35:46
+P0504,3,2,Cat + meow,46,False,5,BY BY BY,True,same,633,True,False,2026-12-10 11:35:50
+P0504,3,2,Cat + meow,47,False,5,BY BY BY,True,same,992,True,False,2026-12-10 11:35:54
+P0504,3,2,Cat + meow,48,False,5,BY BY BY,True,same,609,True,False,2026-12-10 11:35:58
+P0504,3,2,Cat + meow,49,False,13,BY BY OY,False,different,1106,True,False,2026-12-10 11:36:02
+P0504,3,2,Cat + meow,50,False,5,BY BY BY,True,same,2141,True,False,2026-12-10 11:36:07
+P0504,3,2,Cat + meow,51,False,14,BY BY OO,False,different,916,True,False,2026-12-10 11:36:11
+P0504,3,2,Cat + meow,52,False,5,BY BY BY,True,same,912,True,False,2026-12-10 11:36:15
+P0504,3,2,Cat + meow,53,False,5,BY BY BY,True,same,818,True,False,2026-12-10 11:36:19
+P0504,3,2,Cat + meow,54,False,13,BY BY OY,False,different,984,True,False,2026-12-10 11:36:23
+P0504,3,2,Cat + meow,55,False,5,BY BY BY,True,same,932,True,False,2026-12-10 11:36:27
+P0504,3,2,Cat + meow,56,False,5,BY BY BY,True,same,755,True,False,2026-12-10 11:36:31
+P0504,3,2,Cat + meow,57,False,5,BY BY BY,True,same,944,True,False,2026-12-10 11:36:35
+P0504,3,2,Cat + meow,58,False,6,BY BY BX,False,different,934,True,False,2026-12-10 11:36:39
+P0504,3,2,Cat + meow,59,False,5,BY BY BY,True,same,1214,True,False,2026-12-10 11:36:43
+P0504,3,2,Cat + meow,60,False,5,BY BY BY,True,same,1735,True,False,2026-12-10 11:36:48
+P0504,3,2,Cat + meow,61,False,5,BY BY BY,True,same,2307,True,False,2026-12-10 11:36:53
+P0504,3,2,Cat + meow,62,False,5,BY BY BY,True,different,7566,False,False,2026-12-10 11:37:04
+P0504,3,2,Cat + meow,63,False,8,BY BY AX,False,different,1214,True,False,2026-12-10 11:37:08
+P0504,3,2,Cat + meow,64,False,12,BY BY BO,False,different,1476,True,False,2026-12-10 11:37:13
+P0504,3,2,Cat + meow,65,False,5,BY BY BY,True,same,1037,True,False,2026-12-10 11:37:17
+P0504,3,2,Cat + meow,66,False,5,BY BY BY,True,same,1061,True,False,2026-12-10 11:37:21
+P0504,3,2,Cat + meow,67,False,5,BY BY BY,True,same,897,True,False,2026-12-10 11:37:25
+P0504,3,2,Cat + meow,68,False,5,BY BY BY,True,same,1058,True,False,2026-12-10 11:37:29
+P0504,3,2,Cat + meow,69,False,14,BY BY OO,False,different,843,True,False,2026-12-10 11:37:33
+P0504,3,2,Cat + meow,70,False,5,BY BY BY,True,same,772,True,False,2026-12-10 11:37:37
+P0504,3,2,Cat + meow,71,False,5,BY BY BY,True,same,1094,True,False,2026-12-10 11:37:41
+P0504,3,2,Cat + meow,72,False,5,BY BY BY,True,same,922,True,False,2026-12-10 11:37:45
+P0504,3,2,Cat + meow,73,False,5,BY BY BY,True,same,918,True,False,2026-12-10 11:37:49
+P0504,3,2,Cat + meow,74,False,12,BY BY BO,False,different,1191,True,False,2026-12-10 11:37:54
+P0504,3,2,Cat + meow,75,False,5,BY BY BY,True,different,1389,False,False,2026-12-10 11:37:58
+P0504,3,2,Cat + meow,76,False,8,BY BY AX,False,different,906,True,False,2026-12-10 11:38:02
+P0504,3,2,Cat + meow,77,False,5,BY BY BY,True,same,636,True,False,2026-12-10 11:38:06
+P0504,3,2,Cat + meow,78,False,5,BY BY BY,True,same,944,True,False,2026-12-10 11:38:10
+P0504,3,2,Cat + meow,79,False,8,BY BY AX,False,different,1104,True,False,2026-12-10 11:38:14
+P0504,3,2,Cat + meow,80,False,5,BY BY BY,True,same,2130,True,False,2026-12-10 11:38:19
+P0504,3,2,Cat + meow,81,False,6,BY BY BX,False,different,1604,True,False,2026-12-10 11:38:24
+P0504,3,2,Cat + meow,82,False,5,BY BY BY,True,same,1985,True,False,2026-12-10 11:38:29
+P0504,3,2,Cat + meow,83,False,13,BY BY OY,False,different,1055,True,False,2026-12-10 11:38:33
+P0504,3,2,Cat + meow,84,False,13,BY BY OY,False,different,922,True,False,2026-12-10 11:38:37
+P0504,3,2,Cat + meow,85,False,5,BY BY BY,True,same,2499,True,False,2026-12-10 11:38:43
+P0504,3,2,Cat + meow,86,False,5,BY BY BY,True,same,3492,True,False,2026-12-10 11:38:49
+P0504,3,2,Cat + meow,87,False,5,BY BY BY,True,same,919,True,False,2026-12-10 11:38:53
+P0504,3,2,Cat + meow,88,False,8,BY BY AX,False,different,904,True,False,2026-12-10 11:38:57
+P0504,3,2,Cat + meow,89,False,5,BY BY BY,True,same,863,True,False,2026-12-10 11:39:01
+P0504,3,2,Cat + meow,90,False,5,BY BY BY,True,same,846,True,False,2026-12-10 11:39:05
+P0504,3,2,Cat + meow,91,False,14,BY BY OO,False,different,1223,True,False,2026-12-10 11:39:09
+P0504,3,2,Cat + meow,92,False,6,BY BY BX,False,different,1724,True,False,2026-12-10 11:39:14
+P0504,3,2,Cat + meow,93,False,5,BY BY BY,True,same,1049,True,False,2026-12-10 11:39:18
+P0504,3,2,Cat + meow,94,False,5,BY BY BY,True,same,3525,True,False,2026-12-10 11:39:25
+P0504,3,2,Cat + meow,95,False,5,BY BY BY,True,same,1933,True,False,2026-12-10 11:39:30
+P0504,3,2,Cat + meow,96,False,7,BY BY AY,False,different,999,True,False,2026-12-10 11:39:34
+P0504,3,2,Cat + meow,97,False,5,BY BY BY,True,same,1100,True,False,2026-12-10 11:39:38
+P0504,3,2,Cat + meow,98,False,5,BY BY BY,True,same,2544,True,False,2026-12-10 11:39:44
+P0504,3,2,Cat + meow,99,False,5,BY BY BY,True,same,994,True,False,2026-12-10 11:39:48
+P0504,3,2,Cat + meow,100,False,12,BY BY BO,False,same,1574,False,False,2026-12-10 11:39:52
+P0504,3,2,Cat + meow,101,False,12,BY BY BO,False,different,952,True,False,2026-12-10 11:39:57
+P0504,3,2,Cat + meow,102,False,5,BY BY BY,True,same,438,True,False,2026-12-10 11:40:00
+P0504,3,2,Cat + meow,103,False,5,BY BY BY,True,same,2801,True,False,2026-12-10 11:40:06
+P0504,3,2,Cat + meow,104,False,7,BY BY AY,False,different,1072,True,False,2026-12-10 11:40:10
+P0504,3,2,Cat + meow,105,False,12,BY BY BO,False,same,1991,False,False,2026-12-10 11:40:15
+P0504,3,2,Cat + meow,106,False,5,BY BY BY,True,same,777,True,False,2026-12-10 11:40:19
+P0504,3,2,Cat + meow,107,False,5,BY BY BY,True,same,1379,True,False,2026-12-10 11:40:23
+P0504,3,2,Cat + meow,108,False,5,BY BY BY,True,same,937,True,False,2026-12-10 11:40:27
+P0504,3,2,Cat + meow,109,False,5,BY BY BY,True,same,1686,True,False,2026-12-10 11:40:32
+P0504,3,2,Cat + meow,110,False,5,BY BY BY,True,same,2052,True,False,2026-12-10 11:40:37
+P0504,3,2,Cat + meow,111,False,7,BY BY AY,False,different,608,True,False,2026-12-10 11:40:41
+P0504,3,2,Cat + meow,112,False,7,BY BY AY,False,different,776,True,False,2026-12-10 11:40:45
+P0504,3,2,Cat + meow,113,False,5,BY BY BY,True,same,1497,True,False,2026-12-10 11:40:49
+P0504,3,2,Cat + meow,114,False,5,BY BY BY,True,same,935,True,False,2026-12-10 11:40:53
+P0504,3,2,Cat + meow,115,False,5,BY BY BY,True,same,858,True,False,2026-12-10 11:40:57
+P0504,3,2,Cat + meow,116,False,5,BY BY BY,True,same,1578,True,False,2026-12-10 11:41:02
+P0504,3,2,Cat + meow,117,False,7,BY BY AY,False,different,915,True,False,2026-12-10 11:41:06
+P0504,3,2,Cat + meow,118,False,5,BY BY BY,True,different,1765,False,False,2026-12-10 11:41:11
+P0504,3,2,Cat + meow,119,False,14,BY BY OO,False,different,646,True,False,2026-12-10 11:41:15
+P0504,3,2,Cat + meow,120,False,5,BY BY BY,True,same,988,True,False,2026-12-10 11:41:19
+P0504,3,2,Cat + meow,121,False,12,BY BY BO,False,different,1055,True,False,2026-12-10 11:41:23
+P0504,3,2,Cat + meow,122,False,8,BY BY AX,False,different,770,True,False,2026-12-10 11:41:27
+P0504,3,2,Cat + meow,123,False,14,BY BY OO,False,different,915,True,False,2026-12-10 11:41:31
+P0504,3,2,Cat + meow,124,False,5,BY BY BY,True,different,3169,False,False,2026-12-10 11:41:37
+P0504,3,2,Cat + meow,125,False,5,BY BY BY,True,different,1594,False,False,2026-12-10 11:41:42
+P0504,3,2,Cat + meow,126,False,12,BY BY BO,False,same,2867,False,False,2026-12-10 11:41:48
+P0504,3,2,Cat + meow,127,False,5,BY BY BY,True,same,1768,True,False,2026-12-10 11:41:52
+P0504,3,2,Cat + meow,128,False,5,BY BY BY,True,same,2648,True,False,2026-12-10 11:41:58
+P0504,3,2,Cat + meow,129,False,5,BY BY BY,True,same,1121,True,False,2026-12-10 11:42:02
+P0504,3,2,Cat + meow,130,False,5,BY BY BY,True,different,5373,False,False,2026-12-10 11:42:11
+P0504,3,2,Cat + meow,131,False,5,BY BY BY,True,same,978,True,False,2026-12-10 11:42:15
+P0504,3,2,Cat + meow,132,False,5,BY BY BY,True,same,1349,True,False,2026-12-10 11:42:19
+P0504,3,2,Cat + meow,133,False,5,BY BY BY,True,same,1976,True,False,2026-12-10 11:42:24
+P0504,3,2,Cat + meow,134,False,5,BY BY BY,True,same,2146,True,False,2026-12-10 11:42:30
+P0504,3,2,Cat + meow,135,False,5,BY BY BY,True,same,1623,True,False,2026-12-10 11:42:34
+P0504,3,2,Cat + meow,136,False,5,BY BY BY,True,same,1331,True,False,2026-12-10 11:42:39
+P0504,3,2,Cat + meow,137,False,5,BY BY BY,True,same,639,True,False,2026-12-10 11:42:42
+P0504,3,2,Cat + meow,138,False,5,BY BY BY,True,same,661,True,False,2026-12-10 11:42:46
+P0504,3,2,Cat + meow,139,False,7,BY BY AY,False,different,663,True,False,2026-12-10 11:42:50
+P0504,3,2,Cat + meow,140,False,5,BY BY BY,True,same,870,True,False,2026-12-10 11:42:54
+P0504,3,2,Cat + meow,141,False,5,BY BY BY,True,same,1013,True,False,2026-12-10 11:42:58
+P0504,3,2,Cat + meow,142,False,5,BY BY BY,True,same,1061,True,False,2026-12-10 11:43:02
+P0504,3,2,Cat + meow,143,False,12,BY BY BO,False,different,1118,True,False,2026-12-10 11:43:06
+P0504,3,2,Cat + meow,144,False,13,BY BY OY,False,different,850,True,False,2026-12-10 11:43:10
+P0504,3,2,Cat + meow,145,False,8,BY BY AX,False,different,694,True,False,2026-12-10 11:43:14
+P0504,3,2,Cat + meow,146,False,7,BY BY AY,False,different,1199,True,False,2026-12-10 11:43:18
+P0504,3,2,Cat + meow,147,False,14,BY BY OO,False,different,774,True,False,2026-12-10 11:43:22
+P0504,3,2,Cat + meow,148,False,5,BY BY BY,True,same,862,True,False,2026-12-10 11:43:26
+P0504,3,2,Cat + meow,149,False,5,BY BY BY,True,same,1250,True,False,2026-12-10 11:43:30
+P0504,3,2,Cat + meow,150,False,14,BY BY OO,False,different,1024,True,False,2026-12-10 11:43:34
+P0504,3,2,Cat + meow,151,False,5,BY BY BY,True,same,1953,True,False,2026-12-10 11:43:39
+P0504,3,2,Cat + meow,152,False,14,BY BY OO,False,different,557,True,False,2026-12-10 11:43:43
+P0504,3,2,Cat + meow,153,False,6,BY BY BX,False,different,923,True,False,2026-12-10 11:43:47
+P0504,3,2,Cat + meow,154,False,5,BY BY BY,True,same,714,True,False,2026-12-10 11:43:51
+P0504,3,2,Cat + meow,155,False,14,BY BY OO,False,different,603,True,False,2026-12-10 11:43:55
+P0504,3,2,Cat + meow,156,False,14,BY BY OO,False,different,558,True,False,2026-12-10 11:43:58
+P0504,3,2,Cat + meow,157,False,5,BY BY BY,True,same,599,True,False,2026-12-10 11:44:02
+P0504,3,2,Cat + meow,158,False,5,BY BY BY,True,same,679,True,False,2026-12-10 11:44:06
+P0504,3,2,Cat + meow,159,False,7,BY BY AY,False,different,723,True,False,2026-12-10 11:44:09
+P0504,3,2,Cat + meow,160,False,8,BY BY AX,False,different,742,True,False,2026-12-10 11:44:13
+P0504,3,2,Cat + meow,161,False,5,BY BY BY,True,same,699,True,False,2026-12-10 11:44:17
+P0504,3,2,Cat + meow,162,False,5,BY BY BY,True,same,763,True,False,2026-12-10 11:44:21
+P0504,3,2,Cat + meow,163,False,13,BY BY OY,False,different,540,True,False,2026-12-10 11:44:25
+P0504,3,2,Cat + meow,164,False,5,BY BY BY,True,same,702,True,False,2026-12-10 11:44:28
+P0504,3,2,Cat + meow,165,False,8,BY BY AX,False,different,856,True,False,2026-12-10 11:44:32
+P0504,3,2,Cat + meow,166,False,5,BY BY BY,True,same,807,True,False,2026-12-10 11:44:36
+P0504,3,2,Cat + meow,167,False,13,BY BY OY,False,different,589,True,False,2026-12-10 11:44:40
+P0504,3,2,Cat + meow,168,False,7,BY BY AY,False,different,900,True,False,2026-12-10 11:44:44
+P0504,3,2,Cat + meow,169,False,5,BY BY BY,True,same,853,True,False,2026-12-10 11:44:48
+P0504,3,2,Cat + meow,170,False,5,BY BY BY,True,same,603,True,False,2026-12-10 11:44:51
+P0504,3,2,Cat + meow,171,False,5,BY BY BY,True,same,987,True,False,2026-12-10 11:44:55
+P0504,3,2,Cat + meow,172,False,5,BY BY BY,True,same,558,True,False,2026-12-10 11:44:59
+P0504,3,2,Cat + meow,173,False,13,BY BY OY,False,different,786,True,False,2026-12-10 11:45:03
+P0504,3,2,Cat + meow,174,False,5,BY BY BY,True,same,648,True,False,2026-12-10 11:45:07
+P0504,3,2,Cat + meow,175,False,5,BY BY BY,True,same,672,True,False,2026-12-10 11:45:10
+P0504,3,2,Cat + meow,176,False,5,BY BY BY,True,same,725,True,False,2026-12-10 11:45:14
+P0504,3,2,Cat + meow,177,False,5,BY BY BY,True,same,1080,True,False,2026-12-10 11:45:18
+P0504,3,2,Cat + meow,178,False,5,BY BY BY,True,same,657,True,False,2026-12-10 11:45:22
+P0504,3,2,Cat + meow,179,False,6,BY BY BX,False,different,1086,True,False,2026-12-10 11:45:26
+P0504,3,2,Cat + meow,180,False,5,BY BY BY,True,same,891,True,False,2026-12-10 11:45:30
+P0504,3,2,Cat + meow,181,False,5,BY BY BY,True,same,538,True,False,2026-12-10 11:45:34
+P0504,3,2,Cat + meow,182,False,5,BY BY BY,True,same,515,True,False,2026-12-10 11:45:38
+P0504,3,2,Cat + meow,183,False,5,BY BY BY,True,same,711,True,False,2026-12-10 11:45:41
+P0504,3,2,Cat + meow,184,False,12,BY BY BO,False,same,610,False,False,2026-12-10 11:45:45
+P0504,3,2,Cat + meow,185,False,5,BY BY BY,True,same,938,True,False,2026-12-10 11:45:49
+P0504,3,2,Cat + meow,186,False,5,BY BY BY,True,same,829,True,False,2026-12-10 11:45:53
+P0504,3,2,Cat + meow,187,False,6,BY BY BX,False,different,993,True,False,2026-12-10 11:45:57
+P0504,3,2,Cat + meow,188,False,5,BY BY BY,True,same,1508,True,False,2026-12-10 11:46:02
+P0504,3,2,Cat + meow,189,False,5,BY BY BY,True,same,742,True,False,2026-12-10 11:46:05
+P0504,3,2,Cat + meow,190,False,13,BY BY OY,False,different,1174,True,False,2026-12-10 11:46:10
+P0504,3,2,Cat + meow,191,False,5,BY BY BY,True,same,965,True,False,2026-12-10 11:46:14
+P0504,3,2,Cat + meow,192,False,5,BY BY BY,True,same,895,True,False,2026-12-10 11:46:18
+P0504,3,2,Cat + meow,193,False,5,BY BY BY,True,same,1060,True,False,2026-12-10 11:46:22
+P0504,3,2,Cat + meow,194,False,5,BY BY BY,True,same,844,True,False,2026-12-10 11:46:26
+P0504,3,2,Cat + meow,195,False,5,BY BY BY,True,same,892,True,False,2026-12-10 11:46:30
+P0504,3,2,Cat + meow,196,False,5,BY BY BY,True,same,1113,True,False,2026-12-10 11:46:34
+P0504,3,2,Cat + meow,197,False,6,BY BY BX,False,different,1078,True,False,2026-12-10 11:46:38
+P0504,3,2,Cat + meow,198,False,5,BY BY BY,True,same,1417,True,False,2026-12-10 11:46:43
+P0504,3,2,Cat + meow,199,False,5,BY BY BY,True,same,908,True,False,2026-12-10 11:46:47
+P0504,3,2,Cat + meow,200,False,6,BY BY BX,False,different,1010,True,False,2026-12-10 11:46:51
+P0504,4,4,Cat picture only,1,True,18,B B B,True,same,803,True,False,2026-12-10 11:50:40
+P0504,4,4,Cat picture only,2,True,18,B B B,True,same,458,True,False,2026-12-10 11:50:43
+P0504,4,4,Cat picture only,3,True,18,B B B,True,same,385,True,False,2026-12-10 11:50:47
+P0504,4,4,Cat picture only,4,True,18,B B B,True,same,165,True,False,2026-12-10 11:50:50
+P0504,4,4,Cat picture only,5,True,18,B B B,True,same,375,True,False,2026-12-10 11:50:53
+P0504,4,4,Cat picture only,6,True,18,B B B,True,same,627,True,False,2026-12-10 11:50:57
+P0504,4,4,Cat picture only,7,True,18,B B B,True,same,841,True,False,2026-12-10 11:51:01
+P0504,4,4,Cat picture only,8,True,18,B B B,True,same,551,True,False,2026-12-10 11:51:05
+P0504,4,4,Cat picture only,9,True,18,B B B,True,same,723,True,False,2026-12-10 11:51:08
+P0504,4,4,Cat picture only,10,True,18,B B B,True,same,486,True,False,2026-12-10 11:51:12
+P0504,4,4,Cat picture only,11,True,18,B B B,True,same,1021,True,False,2026-12-10 11:51:16
+P0504,4,4,Cat picture only,12,True,18,B B B,True,same,1146,True,False,2026-12-10 11:51:20
+P0504,4,4,Cat picture only,13,True,18,B B B,True,same,438,True,False,2026-12-10 11:51:24
+P0504,4,4,Cat picture only,14,True,18,B B B,True,same,763,True,False,2026-12-10 11:51:28
+P0504,4,4,Cat picture only,15,True,18,B B B,True,same,603,True,False,2026-12-10 11:51:31
+P0504,4,4,Cat picture only,16,True,18,B B B,True,same,1456,True,False,2026-12-10 11:51:36
+P0504,4,4,Cat picture only,17,True,18,B B B,True,same,1217,True,False,2026-12-10 11:51:40
+P0504,4,4,Cat picture only,18,True,18,B B B,True,same,641,True,False,2026-12-10 11:51:44
+P0504,4,4,Cat picture only,19,True,18,B B B,True,same,400,True,False,2026-12-10 11:51:47
+P0504,4,4,Cat picture only,20,True,18,B B B,True,same,1226,True,False,2026-12-10 11:51:51
+P0504,4,4,Cat picture only,21,False,18,B B B,True,same,1540,True,False,2026-12-10 11:51:56
+P0504,4,4,Cat picture only,22,False,18,B B B,True,same,430,True,False,2026-12-10 11:52:00
+P0504,4,4,Cat picture only,23,False,18,B B B,True,same,1254,True,False,2026-12-10 11:52:04
+P0504,4,4,Cat picture only,24,False,18,B B B,True,same,530,True,False,2026-12-10 11:52:07
+P0504,4,4,Cat picture only,25,False,18,B B B,True,same,549,True,False,2026-12-10 11:52:11
+P0504,4,4,Cat picture only,26,False,18,B B B,True,same,408,True,False,2026-12-10 11:52:15
+P0504,4,4,Cat picture only,27,False,18,B B B,True,same,434,True,False,2026-12-10 11:52:18
+P0504,4,4,Cat picture only,28,False,19,B B A,False,different,609,True,False,2026-12-10 11:52:22
+P0504,4,4,Cat picture only,29,False,19,B B A,False,different,1121,True,False,2026-12-10 11:52:26
+P0504,4,4,Cat picture only,30,False,18,B B B,True,same,513,True,False,2026-12-10 11:52:29
+P0504,4,4,Cat picture only,31,False,18,B B B,True,same,1435,True,False,2026-12-10 11:52:34
+P0504,4,4,Cat picture only,32,False,20,B B O,False,same,791,False,False,2026-12-10 11:52:38
+P0504,4,4,Cat picture only,33,False,18,B B B,True,same,582,True,False,2026-12-10 11:52:41
+P0504,4,4,Cat picture only,34,False,20,B B O,False,different,890,True,False,2026-12-10 11:52:45
+P0504,4,4,Cat picture only,35,False,18,B B B,True,same,770,True,False,2026-12-10 11:52:49
+P0504,4,4,Cat picture only,36,False,18,B B B,True,same,1635,True,False,2026-12-10 11:52:54
+P0504,4,4,Cat picture only,37,False,18,B B B,True,same,980,True,False,2026-12-10 11:52:58
+P0504,4,4,Cat picture only,38,False,18,B B B,True,same,1021,True,False,2026-12-10 11:53:02
+P0504,4,4,Cat picture only,39,False,18,B B B,True,same,557,True,False,2026-12-10 11:53:06
+P0504,4,4,Cat picture only,40,False,19,B B A,False,different,578,True,False,2026-12-10 11:53:09
+P0504,4,4,Cat picture only,41,False,18,B B B,True,same,452,True,False,2026-12-10 11:53:13
+P0504,4,4,Cat picture only,42,False,19,B B A,False,different,573,True,False,2026-12-10 11:53:16
+P0504,4,4,Cat picture only,43,False,19,B B A,False,different,415,True,False,2026-12-10 11:53:20
+P0504,4,4,Cat picture only,44,False,18,B B B,True,same,757,True,False,2026-12-10 11:53:24
+P0504,4,4,Cat picture only,45,False,20,B B O,False,same,568,False,False,2026-12-10 11:53:27
+P0504,4,4,Cat picture only,46,False,20,B B O,False,different,498,True,False,2026-12-10 11:53:31
+P0504,4,4,Cat picture only,47,False,19,B B A,False,different,593,True,False,2026-12-10 11:53:35
+P0504,4,4,Cat picture only,48,False,20,B B O,False,same,386,False,False,2026-12-10 11:53:38
+P0504,4,4,Cat picture only,49,False,20,B B O,False,different,551,True,False,2026-12-10 11:53:42
+P0504,4,4,Cat picture only,50,False,18,B B B,True,same,679,True,False,2026-12-10 11:53:45
+P0504,4,4,Cat picture only,51,False,20,B B O,False,different,451,True,False,2026-12-10 11:53:49
+P0504,4,4,Cat picture only,52,False,20,B B O,False,different,565,True,False,2026-12-10 11:53:53
+P0504,4,4,Cat picture only,53,False,18,B B B,True,same,579,True,False,2026-12-10 11:53:56
+P0504,4,4,Cat picture only,54,False,19,B B A,False,different,712,True,False,2026-12-10 11:54:00
+P0504,4,4,Cat picture only,55,False,18,B B B,True,same,466,True,False,2026-12-10 11:54:04
+P0504,4,4,Cat picture only,56,False,18,B B B,True,same,456,True,False,2026-12-10 11:54:07
+P0504,4,4,Cat picture only,57,False,19,B B A,False,different,522,True,False,2026-12-10 11:54:11
+P0504,4,4,Cat picture only,58,False,18,B B B,True,same,508,True,False,2026-12-10 11:54:14
+P0504,4,4,Cat picture only,59,False,18,B B B,True,same,468,True,False,2026-12-10 11:54:18
+P0504,4,4,Cat picture only,60,False,19,B B A,False,different,511,True,False,2026-12-10 11:54:21
+P0504,4,4,Cat picture only,61,False,18,B B B,True,same,515,True,False,2026-12-10 11:54:25
+P0504,4,4,Cat picture only,62,False,20,B B O,False,different,428,True,False,2026-12-10 11:54:28
+P0504,4,4,Cat picture only,63,False,18,B B B,True,same,496,True,False,2026-12-10 11:54:32
+P0504,4,4,Cat picture only,64,False,20,B B O,False,different,270,True,False,2026-12-10 11:54:35
+P0504,4,4,Cat picture only,65,False,18,B B B,True,same,591,True,False,2026-12-10 11:54:39
+P0504,4,4,Cat picture only,66,False,19,B B A,False,different,454,True,False,2026-12-10 11:54:42
+P0504,5,3,Dog picture only,1,True,15,A A A,True,same,249,True,False,2026-12-10 12:08:57
+P0504,5,3,Dog picture only,2,True,15,A A A,True,same,362,True,False,2026-12-10 12:09:00
+P0504,5,3,Dog picture only,3,True,15,A A A,True,same,371,True,False,2026-12-10 12:09:04
+P0504,5,3,Dog picture only,4,True,15,A A A,True,same,443,True,False,2026-12-10 12:09:07
+P0504,5,3,Dog picture only,5,True,15,A A A,True,same,284,True,False,2026-12-10 12:09:11
+P0504,5,3,Dog picture only,6,True,15,A A A,True,same,274,True,False,2026-12-10 12:09:14
+P0504,5,3,Dog picture only,7,True,15,A A A,True,same,83,True,False,2026-12-10 12:09:17
+P0504,5,3,Dog picture only,8,True,15,A A A,True,same,173,True,False,2026-12-10 12:09:20
+P0504,5,3,Dog picture only,9,True,15,A A A,True,same,716,True,False,2026-12-10 12:09:24
+P0504,5,3,Dog picture only,10,True,15,A A A,True,same,197,True,False,2026-12-10 12:09:28
+P0504,5,3,Dog picture only,11,True,15,A A A,True,same,174,True,False,2026-12-10 12:09:31
+P0504,5,3,Dog picture only,12,True,15,A A A,True,same,307,True,False,2026-12-10 12:09:34
+P0504,5,3,Dog picture only,13,True,15,A A A,True,same,309,True,False,2026-12-10 12:09:37
+P0504,5,3,Dog picture only,14,True,15,A A A,True,same,620,True,False,2026-12-10 12:09:41
+P0504,5,3,Dog picture only,15,True,15,A A A,True,same,1242,True,False,2026-12-10 12:09:45
+P0504,5,3,Dog picture only,16,True,15,A A A,True,same,315,True,False,2026-12-10 12:09:49
+P0504,5,3,Dog picture only,17,True,15,A A A,True,same,470,True,False,2026-12-10 12:09:52
+P0504,5,3,Dog picture only,18,True,15,A A A,True,same,258,True,False,2026-12-10 12:09:56
+P0504,5,3,Dog picture only,19,True,15,A A A,True,same,1011,True,False,2026-12-10 12:10:00
+P0504,5,3,Dog picture only,20,True,15,A A A,True,same,1008,True,False,2026-12-10 12:10:04
+P0504,5,3,Dog picture only,21,False,17,A A O,False,same,630,False,False,2026-12-10 12:10:08
+P0504,5,3,Dog picture only,22,False,15,A A A,True,same,567,True,False,2026-12-10 12:10:11
+P0504,5,3,Dog picture only,23,False,17,A A O,False,different,528,True,False,2026-12-10 12:10:15
+P0504,5,3,Dog picture only,24,False,16,A A B,False,different,833,True,False,2026-12-10 12:10:19
+P0504,5,3,Dog picture only,25,False,16,A A B,False,different,885,True,False,2026-12-10 12:10:23
+P0504,5,3,Dog picture only,26,False,16,A A B,False,different,524,True,False,2026-12-10 12:10:26
+P0504,5,3,Dog picture only,27,False,15,A A A,True,different,402,False,False,2026-12-10 12:10:30
+P0504,5,3,Dog picture only,28,False,16,A A B,False,same,553,False,False,2026-12-10 12:10:33
+P0504,5,3,Dog picture only,29,False,15,A A A,True,same,290,True,False,2026-12-10 12:10:37
+P0504,5,3,Dog picture only,30,False,15,A A A,True,same,457,True,False,2026-12-10 12:10:40
+P0504,5,3,Dog picture only,31,False,15,A A A,True,same,341,True,False,2026-12-10 12:10:44
+P0504,5,3,Dog picture only,32,False,15,A A A,True,same,340,True,False,2026-12-10 12:10:47
+P0504,5,3,Dog picture only,33,False,15,A A A,True,same,495,True,False,2026-12-10 12:10:51
+P0504,5,3,Dog picture only,34,False,15,A A A,True,same,386,True,False,2026-12-10 12:10:54
+P0504,5,3,Dog picture only,35,False,15,A A A,True,same,380,True,False,2026-12-10 12:10:57
+P0504,5,3,Dog picture only,36,False,16,A A B,False,different,604,True,False,2026-12-10 12:11:01
+P0504,5,3,Dog picture only,37,False,17,A A O,False,same,531,False,False,2026-12-10 12:11:05
+P0504,5,3,Dog picture only,38,False,15,A A A,True,same,562,True,False,2026-12-10 12:11:08
+P0504,5,3,Dog picture only,39,False,17,A A O,False,different,1166,True,False,2026-12-10 12:11:13
+P0504,5,3,Dog picture only,40,False,17,A A O,False,different,445,True,False,2026-12-10 12:11:16
+P0504,5,3,Dog picture only,41,False,15,A A A,True,same,894,True,False,2026-12-10 12:11:20
+P0504,5,3,Dog picture only,42,False,15,A A A,True,same,422,True,False,2026-12-10 12:11:24
+P0504,5,3,Dog picture only,43,False,15,A A A,True,same,665,True,False,2026-12-10 12:11:27
+P0504,5,3,Dog picture only,44,False,15,A A A,True,same,577,True,False,2026-12-10 12:11:31
+P0504,5,3,Dog picture only,45,False,17,A A O,False,different,450,True,False,2026-12-10 12:11:34
+P0504,5,3,Dog picture only,46,False,17,A A O,False,different,594,True,False,2026-12-10 12:11:38
+P0504,5,3,Dog picture only,47,False,17,A A O,False,different,599,True,False,2026-12-10 12:11:42
+P0504,5,3,Dog picture only,48,False,16,A A B,False,different,149,True,False,2026-12-10 12:11:45
+P0504,5,3,Dog picture only,49,False,15,A A A,True,same,142,True,False,2026-12-10 12:11:48
+P0504,5,3,Dog picture only,50,False,15,A A A,True,same,468,True,False,2026-12-10 12:11:52
+P0504,5,3,Dog picture only,51,False,15,A A A,True,different,554,False,False,2026-12-10 12:11:55
+P0504,5,3,Dog picture only,52,False,15,A A A,True,same,266,True,False,2026-12-10 12:11:59
+P0504,5,3,Dog picture only,53,False,16,A A B,False,different,483,True,False,2026-12-10 12:12:02
+P0504,5,3,Dog picture only,54,False,15,A A A,True,same,240,True,False,2026-12-10 12:12:05
+P0504,5,3,Dog picture only,55,False,15,A A A,True,same,505,True,False,2026-12-10 12:12:09
+P0504,5,3,Dog picture only,56,False,17,A A O,False,different,633,True,False,2026-12-10 12:12:13
+P0504,5,3,Dog picture only,57,False,15,A A A,True,same,429,True,False,2026-12-10 12:12:16
+P0504,5,3,Dog picture only,58,False,15,A A A,True,same,508,True,False,2026-12-10 12:12:20
+P0504,5,3,Dog picture only,59,False,15,A A A,True,different,465,False,False,2026-12-10 12:12:23
+P0504,5,3,Dog picture only,60,False,16,A A B,False,different,546,True,False,2026-12-10 12:12:27
+P0504,5,3,Dog picture only,61,False,17,A A O,False,different,631,True,False,2026-12-10 12:12:31
+P0504,5,3,Dog picture only,62,False,16,A A B,False,different,574,True,False,2026-12-10 12:12:34
+P0504,5,3,Dog picture only,63,False,15,A A A,True,same,275,True,False,2026-12-10 12:12:38
+P0504,5,3,Dog picture only,64,False,15,A A A,True,same,521,True,False,2026-12-10 12:12:41
+P0504,5,3,Dog picture only,65,False,15,A A A,True,same,599,True,False,2026-12-10 12:12:45
+P0504,5,3,Dog picture only,66,False,16,A A B,False,different,508,True,False,2026-12-10 12:12:48
+P0504,6,1,Dog + bark,1,True,1,AX AX AX,True,same,455,True,False,2026-12-10 12:13:05
+P0504,6,1,Dog + bark,2,True,1,AX AX AX,True,same,345,True,False,2026-12-10 12:13:09
+P0504,6,1,Dog + bark,3,True,1,AX AX AX,True,same,312,True,False,2026-12-10 12:13:12
+P0504,6,1,Dog + bark,4,True,1,AX AX AX,True,same,207,True,False,2026-12-10 12:13:15
+P0504,6,1,Dog + bark,5,True,1,AX AX AX,True,same,364,True,False,2026-12-10 12:13:19
+P0504,6,1,Dog + bark,6,True,1,AX AX AX,True,same,373,True,False,2026-12-10 12:13:22
+P0504,6,1,Dog + bark,7,True,1,AX AX AX,True,same,473,True,False,2026-12-10 12:13:26
+P0504,6,1,Dog + bark,8,True,1,AX AX AX,True,same,877,True,False,2026-12-10 12:13:30
+P0504,6,1,Dog + bark,9,True,1,AX AX AX,True,same,711,True,False,2026-12-10 12:13:33
+P0504,6,1,Dog + bark,10,True,1,AX AX AX,True,same,631,True,False,2026-12-10 12:13:37
+P0504,6,1,Dog + bark,11,True,1,AX AX AX,True,same,489,True,False,2026-12-10 12:13:41
+P0504,6,1,Dog + bark,12,True,1,AX AX AX,True,same,311,True,False,2026-12-10 12:13:44
+P0504,6,1,Dog + bark,13,True,1,AX AX AX,True,same,653,True,False,2026-12-10 12:13:48
+P0504,6,1,Dog + bark,14,True,1,AX AX AX,True,same,828,True,False,2026-12-10 12:13:52
+P0504,6,1,Dog + bark,15,True,1,AX AX AX,True,same,504,True,False,2026-12-10 12:13:55
+P0504,6,1,Dog + bark,16,True,1,AX AX AX,True,same,641,True,False,2026-12-10 12:13:59
+P0504,6,1,Dog + bark,17,True,1,AX AX AX,True,same,576,True,False,2026-12-10 12:14:03
+P0504,6,1,Dog + bark,18,True,1,AX AX AX,True,same,449,True,False,2026-12-10 12:14:06
+P0504,6,1,Dog + bark,19,True,1,AX AX AX,True,same,467,True,False,2026-12-10 12:14:10
+P0504,6,1,Dog + bark,20,True,1,AX AX AX,True,same,538,True,False,2026-12-10 12:14:13
+P0504,6,1,Dog + bark,21,False,4,AX AX BY,False,different,642,True,False,2026-12-10 12:14:17
+P0504,6,1,Dog + bark,22,False,1,AX AX AX,True,same,399,True,False,2026-12-10 12:14:21
+P0504,6,1,Dog + bark,23,False,2,AX AX AY,False,same,404,False,False,2026-12-10 12:14:24
+P0504,6,1,Dog + bark,24,False,1,AX AX AX,True,same,743,True,False,2026-12-10 12:14:28
+P0504,6,1,Dog + bark,25,False,1,AX AX AX,True,same,922,True,False,2026-12-10 12:14:32
+P0504,6,1,Dog + bark,26,False,1,AX AX AX,True,same,872,True,False,2026-12-10 12:14:36
+P0504,6,1,Dog + bark,27,False,10,AX AX OX,False,different,825,True,False,2026-12-10 12:14:40
+P0504,6,1,Dog + bark,28,False,9,AX AX AO,False,same,852,False,False,2026-12-10 12:14:44
+P0504,6,1,Dog + bark,29,False,11,AX AX OO,False,different,672,True,False,2026-12-10 12:14:47
+P0504,6,1,Dog + bark,30,False,1,AX AX AX,True,different,132,False,False,2026-12-10 12:14:51
+P0504,6,1,Dog + bark,31,False,1,AX AX AX,True,same,480,True,False,2026-12-10 12:14:54
+P0504,6,1,Dog + bark,32,False,1,AX AX AX,True,same,523,True,False,2026-12-10 12:14:58
+P0504,6,1,Dog + bark,33,False,1,AX AX AX,True,same,736,True,False,2026-12-10 12:15:02
+P0504,6,1,Dog + bark,34,False,1,AX AX AX,True,same,945,True,False,2026-12-10 12:15:06
+P0504,6,1,Dog + bark,35,False,1,AX AX AX,True,same,786,True,False,2026-12-10 12:15:10
+P0504,6,1,Dog + bark,36,False,1,AX AX AX,True,same,780,True,False,2026-12-10 12:15:13
+P0504,6,1,Dog + bark,37,False,1,AX AX AX,True,same,1035,True,False,2026-12-10 12:15:18
+P0504,6,1,Dog + bark,38,False,1,AX AX AX,True,same,1199,True,False,2026-12-10 12:15:22
+P0504,6,1,Dog + bark,39,False,1,AX AX AX,True,same,1876,True,False,2026-12-10 12:15:27
+P0504,6,1,Dog + bark,40,False,1,AX AX AX,True,same,671,True,False,2026-12-10 12:15:30
+P0504,6,1,Dog + bark,41,False,9,AX AX AO,False,different,1375,True,False,2026-12-10 12:15:35
+P0504,6,1,Dog + bark,42,False,3,AX AX BX,False,different,836,True,False,2026-12-10 12:15:39
+P0504,6,1,Dog + bark,43,False,1,AX AX AX,True,same,859,True,False,2026-12-10 12:15:43
+P0504,6,1,Dog + bark,44,False,10,AX AX OX,False,different,990,True,False,2026-12-10 12:15:47
+P0504,6,1,Dog + bark,45,False,3,AX AX BX,False,different,825,True,False,2026-12-10 12:15:51
+P0504,6,1,Dog + bark,46,False,10,AX AX OX,False,different,978,True,False,2026-12-10 12:15:55
+P0504,6,1,Dog + bark,47,False,9,AX AX AO,False,same,795,False,False,2026-12-10 12:15:59
+P0504,6,1,Dog + bark,48,False,3,AX AX BX,False,different,738,True,False,2026-12-10 12:16:03
+P0504,6,1,Dog + bark,49,False,1,AX AX AX,True,same,801,True,False,2026-12-10 12:16:06
+P0504,6,1,Dog + bark,50,False,1,AX AX AX,True,same,1241,True,False,2026-12-10 12:16:11
+P0504,6,1,Dog + bark,51,False,1,AX AX AX,True,same,1850,True,False,2026-12-10 12:16:16
+P0504,6,1,Dog + bark,52,False,11,AX AX OO,False,different,598,True,False,2026-12-10 12:16:19
+P0504,6,1,Dog + bark,53,False,1,AX AX AX,True,same,932,True,False,2026-12-10 12:16:23
+P0504,6,1,Dog + bark,54,False,1,AX AX AX,True,same,1326,True,False,2026-12-10 12:16:28
+P0504,6,1,Dog + bark,55,False,4,AX AX BY,False,different,1327,True,False,2026-12-10 12:16:32
+P0504,6,1,Dog + bark,56,False,4,AX AX BY,False,different,1512,True,False,2026-12-10 12:16:37
+P0504,6,1,Dog + bark,57,False,1,AX AX AX,True,same,593,True,False,2026-12-10 12:16:40
+P0504,6,1,Dog + bark,58,False,1,AX AX AX,True,same,738,True,False,2026-12-10 12:16:44
+P0504,6,1,Dog + bark,59,False,1,AX AX AX,True,same,1832,True,False,2026-12-10 12:16:49
+P0504,6,1,Dog + bark,60,False,1,AX AX AX,True,same,1899,True,False,2026-12-10 12:16:54
+P0504,6,1,Dog + bark,61,False,1,AX AX AX,True,different,1500,False,False,2026-12-10 12:16:59
+P0504,6,1,Dog + bark,62,False,1,AX AX AX,True,same,477,True,False,2026-12-10 12:17:02
+P0504,6,1,Dog + bark,63,False,1,AX AX AX,True,same,784,True,False,2026-12-10 12:17:06
+P0504,6,1,Dog + bark,64,False,2,AX AX AY,False,different,1680,True,False,2026-12-10 12:17:11
+P0504,6,1,Dog + bark,65,False,2,AX AX AY,False,different,1099,True,False,2026-12-10 12:17:15
+P0504,6,1,Dog + bark,66,False,1,AX AX AX,True,same,650,True,False,2026-12-10 12:17:19
+P0504,6,1,Dog + bark,67,False,1,AX AX AX,True,same,867,True,False,2026-12-10 12:17:23
+P0504,6,1,Dog + bark,68,False,1,AX AX AX,True,same,1330,True,False,2026-12-10 12:17:27
+P0504,6,1,Dog + bark,69,False,1,AX AX AX,True,same,1470,True,False,2026-12-10 12:17:32
+P0504,6,1,Dog + bark,70,False,11,AX AX OO,False,same,1626,False,False,2026-12-10 12:17:36
+P0504,6,1,Dog + bark,71,False,1,AX AX AX,True,same,857,True,False,2026-12-10 12:17:40
+P0504,6,1,Dog + bark,72,False,1,AX AX AX,True,same,1153,True,False,2026-12-10 12:17:45
+P0504,6,1,Dog + bark,73,False,1,AX AX AX,True,same,2174,True,False,2026-12-10 12:17:50
+P0504,6,1,Dog + bark,74,False,1,AX AX AX,True,same,1665,True,False,2026-12-10 12:17:55
+P0504,6,1,Dog + bark,75,False,1,AX AX AX,True,same,1626,True,False,2026-12-10 12:17:59
+P0504,6,1,Dog + bark,76,False,9,AX AX AO,False,same,617,False,False,2026-12-10 12:18:03
+P0504,6,1,Dog + bark,77,False,10,AX AX OX,False,different,513,True,False,2026-12-10 12:18:07
+P0504,6,1,Dog + bark,78,False,1,AX AX AX,True,different,864,False,False,2026-12-10 12:18:11
+P0504,6,1,Dog + bark,79,False,1,AX AX AX,True,same,859,True,False,2026-12-10 12:18:14
+P0504,6,1,Dog + bark,80,False,1,AX AX AX,True,same,842,True,False,2026-12-10 12:18:18
+P0504,6,1,Dog + bark,81,False,1,AX AX AX,True,same,834,True,False,2026-12-10 12:18:22
+P0504,6,1,Dog + bark,82,False,1,AX AX AX,True,same,991,True,False,2026-12-10 12:18:26
+P0504,6,1,Dog + bark,83,False,1,AX AX AX,True,same,829,True,False,2026-12-10 12:18:30
+P0504,6,1,Dog + bark,84,False,1,AX AX AX,True,same,852,True,False,2026-12-10 12:18:34
+P0504,6,1,Dog + bark,85,False,1,AX AX AX,True,same,821,True,False,2026-12-10 12:18:38
+P0504,6,1,Dog + bark,86,False,1,AX AX AX,True,same,1239,True,False,2026-12-10 12:18:42
+P0504,6,1,Dog + bark,87,False,11,AX AX OO,False,different,1085,True,False,2026-12-10 12:18:47
+P0504,6,1,Dog + bark,88,False,1,AX AX AX,True,same,819,True,False,2026-12-10 12:18:50
+P0504,6,1,Dog + bark,89,False,1,AX AX AX,True,same,1430,True,False,2026-12-10 12:18:55
+P0504,6,1,Dog + bark,90,False,1,AX AX AX,True,same,1123,True,False,2026-12-10 12:18:59
+P0504,6,1,Dog + bark,91,False,10,AX AX OX,False,different,519,True,False,2026-12-10 12:19:03
+P0504,6,1,Dog + bark,92,False,1,AX AX AX,True,same,1817,True,False,2026-12-10 12:19:08
+P0504,6,1,Dog + bark,93,False,1,AX AX AX,True,same,1123,True,False,2026-12-10 12:19:12
+P0504,6,1,Dog + bark,94,False,1,AX AX AX,True,same,841,True,False,2026-12-10 12:19:16
+P0504,6,1,Dog + bark,95,False,11,AX AX OO,False,different,778,True,False,2026-12-10 12:19:20
+P0504,6,1,Dog + bark,96,False,4,AX AX BY,False,different,796,True,False,2026-12-10 12:19:24
+P0504,6,1,Dog + bark,97,False,2,AX AX AY,False,different,1151,True,False,2026-12-10 12:19:28
+P0504,6,1,Dog + bark,98,False,11,AX AX OO,False,different,1229,True,False,2026-12-10 12:19:32
+P0504,6,1,Dog + bark,99,False,10,AX AX OX,False,different,1071,True,False,2026-12-10 12:19:36
+P0504,6,1,Dog + bark,100,False,10,AX AX OX,False,different,986,True,False,2026-12-10 12:19:40
+P0504,6,1,Dog + bark,101,False,1,AX AX AX,True,different,1637,False,False,2026-12-10 12:19:45
+P0504,6,1,Dog + bark,102,False,1,AX AX AX,True,same,455,True,False,2026-12-10 12:19:49
+P0504,6,1,Dog + bark,103,False,1,AX AX AX,True,same,834,True,False,2026-12-10 12:19:53
+P0504,6,1,Dog + bark,104,False,9,AX AX AO,False,different,1045,True,False,2026-12-10 12:19:57
+P0504,6,1,Dog + bark,105,False,2,AX AX AY,False,different,1225,True,False,2026-12-10 12:20:01
+P0504,6,1,Dog + bark,106,False,1,AX AX AX,True,same,969,True,False,2026-12-10 12:20:05
+P0504,6,1,Dog + bark,107,False,10,AX AX OX,False,different,1113,True,False,2026-12-10 12:20:09
+P0504,6,1,Dog + bark,108,False,1,AX AX AX,True,same,1693,True,False,2026-12-10 12:20:14
+P0504,6,1,Dog + bark,109,False,11,AX AX OO,False,different,911,True,False,2026-12-10 12:20:18
+P0504,6,1,Dog + bark,110,False,1,AX AX AX,True,same,1249,True,False,2026-12-10 12:20:22
+P0504,6,1,Dog + bark,111,False,2,AX AX AY,False,different,990,True,False,2026-12-10 12:20:26
+P0504,6,1,Dog + bark,112,False,1,AX AX AX,True,same,826,True,False,2026-12-10 12:20:30
+P0504,6,1,Dog + bark,113,False,1,AX AX AX,True,same,838,True,False,2026-12-10 12:20:34
+P0504,6,1,Dog + bark,114,False,10,AX AX OX,False,different,913,True,False,2026-12-10 12:20:38
+P0504,6,1,Dog + bark,115,False,1,AX AX AX,True,same,1506,True,False,2026-12-10 12:20:43
+P0504,6,1,Dog + bark,116,False,1,AX AX AX,True,same,943,True,False,2026-12-10 12:20:47
+P0504,6,1,Dog + bark,117,False,1,AX AX AX,True,same,1108,True,False,2026-12-10 12:20:51
+P0504,6,1,Dog + bark,118,False,1,AX AX AX,True,same,801,True,False,2026-12-10 12:20:55
+P0504,6,1,Dog + bark,119,False,1,AX AX AX,True,same,948,True,False,2026-12-10 12:20:59
+P0504,6,1,Dog + bark,120,False,4,AX AX BY,False,different,923,True,False,2026-12-10 12:21:03
+P0504,6,1,Dog + bark,121,False,1,AX AX AX,True,same,1001,True,False,2026-12-10 12:21:07
+P0504,6,1,Dog + bark,122,False,1,AX AX AX,True,same,805,True,False,2026-12-10 12:21:11
+P0504,6,1,Dog + bark,123,False,1,AX AX AX,True,same,841,True,False,2026-12-10 12:21:15
+P0504,6,1,Dog + bark,124,False,1,AX AX AX,True,same,816,True,False,2026-12-10 12:21:19
+P0504,6,1,Dog + bark,125,False,1,AX AX AX,True,same,1372,True,False,2026-12-10 12:21:23
+P0504,6,1,Dog + bark,126,False,1,AX AX AX,True,same,1546,True,False,2026-12-10 12:21:28
+P0504,6,1,Dog + bark,127,False,1,AX AX AX,True,same,482,True,False,2026-12-10 12:21:31
+P0504,6,1,Dog + bark,128,False,1,AX AX AX,True,same,473,True,False,2026-12-10 12:21:35
+P0504,6,1,Dog + bark,129,False,1,AX AX AX,True,same,641,True,False,2026-12-10 12:21:39
+P0504,6,1,Dog + bark,130,False,10,AX AX OX,False,same,498,False,False,2026-12-10 12:21:42
+P0504,6,1,Dog + bark,131,False,4,AX AX BY,False,different,613,True,False,2026-12-10 12:21:46
+P0504,6,1,Dog + bark,132,False,1,AX AX AX,True,same,734,True,False,2026-12-10 12:21:50
+P0504,6,1,Dog + bark,133,False,3,AX AX BX,False,different,852,True,False,2026-12-10 12:21:54
+P0504,6,1,Dog + bark,134,False,1,AX AX AX,True,same,404,True,False,2026-12-10 12:21:57
+P0504,6,1,Dog + bark,135,False,1,AX AX AX,True,same,417,True,False,2026-12-10 12:22:01
+P0504,6,1,Dog + bark,136,False,1,AX AX AX,True,same,521,True,False,2026-12-10 12:22:04
+P0504,6,1,Dog + bark,137,False,1,AX AX AX,True,same,1069,True,False,2026-12-10 12:22:08
+P0504,6,1,Dog + bark,138,False,2,AX AX AY,False,different,1006,True,False,2026-12-10 12:22:13
+P0504,6,1,Dog + bark,139,False,1,AX AX AX,True,different,1283,False,False,2026-12-10 12:22:17
+P0504,6,1,Dog + bark,140,False,1,AX AX AX,True,same,417,True,False,2026-12-10 12:22:20
+P0504,6,1,Dog + bark,141,False,1,AX AX AX,True,same,379,True,False,2026-12-10 12:22:24
+P0504,6,1,Dog + bark,142,False,1,AX AX AX,True,same,551,True,False,2026-12-10 12:22:27
+P0504,6,1,Dog + bark,143,False,1,AX AX AX,True,same,691,True,False,2026-12-10 12:22:31
+P0504,6,1,Dog + bark,144,False,1,AX AX AX,True,same,605,True,False,2026-12-10 12:22:35
+P0504,6,1,Dog + bark,145,False,4,AX AX BY,False,different,549,True,False,2026-12-10 12:22:39
+P0504,6,1,Dog + bark,146,False,1,AX AX AX,True,same,859,True,False,2026-12-10 12:22:43
+P0504,6,1,Dog + bark,147,False,3,AX AX BX,False,different,578,True,False,2026-12-10 12:22:46
+P0504,6,1,Dog + bark,148,False,1,AX AX AX,True,same,685,True,False,2026-12-10 12:22:50
+P0504,6,1,Dog + bark,149,False,3,AX AX BX,False,different,830,True,False,2026-12-10 12:22:54
+P0504,6,1,Dog + bark,150,False,1,AX AX AX,True,same,936,True,False,2026-12-10 12:22:58
+P0504,6,1,Dog + bark,151,False,9,AX AX AO,False,different,910,True,False,2026-12-10 12:23:02
+P0504,6,1,Dog + bark,152,False,1,AX AX AX,True,same,581,True,False,2026-12-10 12:23:06
+P0504,6,1,Dog + bark,153,False,1,AX AX AX,True,same,843,True,False,2026-12-10 12:23:09
+P0504,6,1,Dog + bark,154,False,1,AX AX AX,True,same,646,True,False,2026-12-10 12:23:13
+P0504,6,1,Dog + bark,155,False,9,AX AX AO,False,different,1001,True,False,2026-12-10 12:23:17
+P0504,6,1,Dog + bark,156,False,1,AX AX AX,True,same,723,True,False,2026-12-10 12:23:21
+P0504,6,1,Dog + bark,157,False,1,AX AX AX,True,same,853,True,False,2026-12-10 12:23:25
+P0504,6,1,Dog + bark,158,False,1,AX AX AX,True,same,497,True,False,2026-12-10 12:23:29
+P0504,6,1,Dog + bark,159,False,1,AX AX AX,True,same,929,True,False,2026-12-10 12:23:33
+P0504,6,1,Dog + bark,160,False,1,AX AX AX,True,same,740,True,False,2026-12-10 12:23:36
+P0504,6,1,Dog + bark,161,False,9,AX AX AO,False,different,1043,True,False,2026-12-10 12:23:41
+P0504,6,1,Dog + bark,162,False,1,AX AX AX,True,same,896,True,False,2026-12-10 12:23:45
+P0504,6,1,Dog + bark,163,False,3,AX AX BX,False,different,910,True,False,2026-12-10 12:23:49
+P0504,6,1,Dog + bark,164,False,4,AX AX BY,False,different,970,True,False,2026-12-10 12:23:53
+P0504,6,1,Dog + bark,165,False,4,AX AX BY,False,different,1601,True,False,2026-12-10 12:23:57
+P0504,6,1,Dog + bark,166,False,1,AX AX AX,True,same,811,True,False,2026-12-10 12:24:01
+P0504,6,1,Dog + bark,167,False,3,AX AX BX,False,different,769,True,False,2026-12-10 12:24:05
+P0504,6,1,Dog + bark,168,False,3,AX AX BX,False,different,789,True,False,2026-12-10 12:24:09
+P0504,6,1,Dog + bark,169,False,11,AX AX OO,False,same,597,False,False,2026-12-10 12:24:13
+P0504,6,1,Dog + bark,170,False,9,AX AX AO,False,same,614,False,False,2026-12-10 12:24:16
+P0504,6,1,Dog + bark,171,False,2,AX AX AY,False,different,907,True,False,2026-12-10 12:24:20
+P0504,6,1,Dog + bark,172,False,3,AX AX BX,False,different,642,True,False,2026-12-10 12:24:24
+P0504,6,1,Dog + bark,173,False,4,AX AX BY,False,different,645,True,False,2026-12-10 12:24:28
+P0504,6,1,Dog + bark,174,False,1,AX AX AX,True,same,656,True,False,2026-12-10 12:24:31
+P0504,6,1,Dog + bark,175,False,2,AX AX AY,False,different,938,True,False,2026-12-10 12:24:35
+P0504,6,1,Dog + bark,176,False,9,AX AX AO,False,different,1318,True,False,2026-12-10 12:24:40
+P0504,6,1,Dog + bark,177,False,1,AX AX AX,True,same,2065,True,False,2026-12-10 12:24:45
+P0504,6,1,Dog + bark,178,False,1,AX AX AX,True,same,773,True,False,2026-12-10 12:24:49
+P0504,6,1,Dog + bark,179,False,1,AX AX AX,True,same,571,True,False,2026-12-10 12:24:53
+P0504,6,1,Dog + bark,180,False,1,AX AX AX,True,same,527,True,False,2026-12-10 12:24:56
+P0504,6,1,Dog + bark,181,False,1,AX AX AX,True,same,429,True,False,2026-12-10 12:25:00
+P0504,6,1,Dog + bark,182,False,1,AX AX AX,True,same,695,True,False,2026-12-10 12:25:03
+P0504,6,1,Dog + bark,183,False,1,AX AX AX,True,same,425,True,False,2026-12-10 12:25:07
+P0504,6,1,Dog + bark,184,False,1,AX AX AX,True,same,578,True,False,2026-12-10 12:25:11
+P0504,6,1,Dog + bark,185,False,1,AX AX AX,True,same,686,True,False,2026-12-10 12:25:14
+P0504,6,1,Dog + bark,186,False,11,AX AX OO,False,different,1042,True,False,2026-12-10 12:25:18
+P0504,6,1,Dog + bark,187,False,1,AX AX AX,True,same,674,True,False,2026-12-10 12:25:22
+P0504,6,1,Dog + bark,188,False,1,AX AX AX,True,same,1133,True,False,2026-12-10 12:25:26
+P0504,6,1,Dog + bark,189,False,1,AX AX AX,True,same,2182,True,False,2026-12-10 12:25:32
+P0504,6,1,Dog + bark,190,False,1,AX AX AX,True,same,999,True,False,2026-12-10 12:25:36
+P0504,6,1,Dog + bark,191,False,1,AX AX AX,True,same,1355,True,False,2026-12-10 12:25:40
+P0504,6,1,Dog + bark,192,False,2,AX AX AY,False,different,921,True,False,2026-12-10 12:25:44
+P0504,6,1,Dog + bark,193,False,11,AX AX OO,False,different,942,True,False,2026-12-10 12:25:48
+P0504,6,1,Dog + bark,194,False,1,AX AX AX,True,same,691,True,False,2026-12-10 12:25:52
+P0504,6,1,Dog + bark,195,False,1,AX AX AX,True,same,833,True,False,2026-12-10 12:25:56
+P0504,6,1,Dog + bark,196,False,1,AX AX AX,True,same,918,True,False,2026-12-10 12:26:00
+P0504,6,1,Dog + bark,197,False,1,AX AX AX,True,same,962,True,False,2026-12-10 12:26:04
+P0504,6,1,Dog + bark,198,False,1,AX AX AX,True,same,978,True,False,2026-12-10 12:26:08
+P0504,6,1,Dog + bark,199,False,1,AX AX AX,True,same,676,True,False,2026-12-10 12:26:12
+P0504,6,1,Dog + bark,200,False,1,AX AX AX,True,same,877,True,False,2026-12-10 12:26:16
