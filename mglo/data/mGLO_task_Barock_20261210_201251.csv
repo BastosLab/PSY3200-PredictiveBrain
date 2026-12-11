@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+Barock,1,1,Dog + bark,1,True,1,AX AX AX,True,same,19093,True,False,2026-12-10 20:13:47
+Barock,1,1,Dog + bark,2,True,1,AX AX AX,True,different,18984,False,False,2026-12-10 20:14:09
+Barock,1,1,Dog + bark,3,True,1,AX AX AX,True,same,2971,True,False,2026-12-10 20:14:15
+Barock,1,1,Dog + bark,4,True,1,AX AX AX,True,same,2599,True,False,2026-12-10 20:14:21
+Barock,1,1,Dog + bark,5,True,1,AX AX AX,True,different,1642,False,False,2026-12-10 20:14:26
+Barock,1,1,Dog + bark,6,True,1,AX AX AX,True,different,2883,False,False,2026-12-10 20:14:32
+Barock,1,1,Dog + bark,7,True,1,AX AX AX,True,same,4963,True,False,2026-12-10 20:14:40
+Barock,1,1,Dog + bark,8,True,1,AX AX AX,True,different,2969,False,False,2026-12-10 20:14:47
+Barock,1,1,Dog + bark,9,True,1,AX AX AX,True,same,2959,True,False,2026-12-10 20:14:53
+Barock,1,1,Dog + bark,10,True,1,AX AX AX,True,same,2669,True,False,2026-12-10 20:14:59
+Barock,1,1,Dog + bark,11,True,1,AX AX AX,True,different,5951,False,False,2026-12-10 20:15:08
+Barock,1,1,Dog + bark,12,True,1,AX AX AX,True,different,2972,False,False,2026-12-10 20:15:14
+Barock,1,1,Dog + bark,13,True,1,AX AX AX,True,same,1975,True,False,2026-12-10 20:15:19
+Barock,1,1,Dog + bark,14,True,1,AX AX AX,True,different,2973,False,False,2026-12-10 20:15:25
+Barock,1,1,Dog + bark,15,True,1,AX AX AX,True,same,2970,True,False,2026-12-10 20:15:31
+Barock,1,1,Dog + bark,16,True,1,AX AX AX,True,same,6969,True,False,2026-12-10 20:15:41
+Barock,1,1,Dog + bark,17,True,1,AX AX AX,True,different,2404,False,False,2026-12-10 20:15:47
+Barock,1,1,Dog + bark,18,True,1,AX AX AX,True,same,13599,True,False,2026-12-10 20:16:04
+Barock,1,1,Dog + bark,19,True,1,AX AX AX,True,same,1968,True,False,2026-12-10 20:16:09
+Barock,1,1,Dog + bark,20,True,1,AX AX AX,True,different,2958,False,False,2026-12-10 20:16:15
+Barock,1,1,Dog + bark,21,False,1,AX AX AX,True,different,2965,False,False,2026-12-10 20:16:21
+Barock,1,1,Dog + bark,22,False,1,AX AX AX,True,same,4954,True,False,2026-12-10 20:16:29
+Barock,1,1,Dog + bark,23,False,1,AX AX AX,True,different,2973,False,False,2026-12-10 20:16:35
+Barock,1,1,Dog + bark,24,False,1,AX AX AX,True,same,2968,True,False,2026-12-10 20:16:41
+Barock,1,1,Dog + bark,25,False,1,AX AX AX,True,different,2968,False,False,2026-12-10 20:16:47
+Barock,1,1,Dog + bark,26,False,1,AX AX AX,True,different,6962,False,False,2026-12-10 20:16:57
+Barock,1,1,Dog + bark,27,False,1,AX AX AX,True,same,2955,True,False,2026-12-10 20:17:03
+Barock,1,1,Dog + bark,28,False,2,AX AX AY,False,same,2968,False,False,2026-12-10 20:17:09
+Barock,1,1,Dog + bark,29,False,10,AX AX OX,False,different,2164,True,False,2026-12-10 20:17:14
+Barock,1,1,Dog + bark,30,False,9,AX AX AO,False,same,2979,False,False,2026-12-10 20:17:20
+Barock,1,1,Dog + bark,31,False,1,AX AX AX,True,different,2968,False,False,2026-12-10 20:17:26
+Barock,1,1,Dog + bark,32,False,11,AX AX OO,False,same,5949,False,False,2026-12-10 20:17:35
+Barock,1,1,Dog + bark,33,False,1,AX AX AX,True,different,2992,False,False,2026-12-10 20:17:41
+Barock,1,1,Dog + bark,34,False,11,AX AX OO,False,same,16606,False,False,2026-12-10 20:18:01
+Barock,1,1,Dog + bark,35,False,4,AX AX BY,False,same,2823,False,False,2026-12-10 20:18:07
+Barock,1,1,Dog + bark,36,False,10,AX AX OX,False,different,1961,True,False,2026-12-10 20:18:12
+Barock,1,1,Dog + bark,37,False,9,AX AX AO,False,different,2943,True,False,2026-12-10 20:18:18
+Barock,1,1,Dog + bark,38,False,1,AX AX AX,True,same,4962,True,False,2026-12-10 20:18:26
+Barock,1,1,Dog + bark,39,False,3,AX AX BX,False,different,2947,True,False,2026-12-10 20:18:32
+Barock,1,1,Dog + bark,40,False,3,AX AX BX,False,different,2899,True,False,2026-12-10 20:18:38
+Barock,1,1,Dog + bark,41,False,1,AX AX AX,True,same,2958,True,False,2026-12-10 20:18:44
+Barock,1,1,Dog + bark,42,False,1,AX AX AX,True,same,5955,True,False,2026-12-10 20:18:53
+Barock,1,1,Dog + bark,43,False,1,AX AX AX,True,different,2957,False,False,2026-12-10 20:18:59
+Barock,1,1,Dog + bark,44,False,9,AX AX AO,False,same,1813,False,False,2026-12-10 20:19:04
+Barock,1,1,Dog + bark,45,False,1,AX AX AX,True,different,2934,False,False,2026-12-10 20:19:10
+Barock,1,1,Dog + bark,46,False,1,AX AX AX,True,same,2975,True,False,2026-12-10 20:19:16
+Barock,1,1,Dog + bark,47,False,1,AX AX AX,True,same,7003,True,False,2026-12-10 20:19:26
+Barock,1,1,Dog + bark,48,False,1,AX AX AX,True,different,2967,False,False,2026-12-10 20:19:32
+Barock,1,1,Dog + bark,49,False,1,AX AX AX,True,different,2182,False,False,2026-12-10 20:19:38
+Barock,1,1,Dog + bark,50,False,11,AX AX OO,False,same,12965,False,False,2026-12-10 20:19:55
+Barock,1,1,Dog + bark,51,False,1,AX AX AX,True,different,2074,False,False,2026-12-10 20:20:00
+Barock,1,1,Dog + bark,52,False,1,AX AX AX,True,same,2876,True,False,2026-12-10 20:20:06
+Barock,1,1,Dog + bark,53,False,10,AX AX OX,False,same,2961,False,False,2026-12-10 20:20:12
+Barock,1,1,Dog + bark,54,False,2,AX AX AY,False,different,5065,True,False,2026-12-10 20:20:20
+Barock,1,1,Dog + bark,55,False,1,AX AX AX,True,different,2973,False,False,2026-12-10 20:20:26
+Barock,1,1,Dog + bark,56,False,1,AX AX AX,True,same,2895,True,False,2026-12-10 20:20:32
+Barock,1,1,Dog + bark,57,False,11,AX AX OO,False,different,3016,True,False,2026-12-10 20:20:38
+Barock,1,1,Dog + bark,58,False,1,AX AX AX,True,same,5936,True,False,2026-12-10 20:20:47
+Barock,1,1,Dog + bark,59,False,1,AX AX AX,True,same,2988,True,False,2026-12-10 20:20:54
+Barock,1,1,Dog + bark,60,False,1,AX AX AX,True,different,2784,False,False,2026-12-10 20:21:00
+Barock,1,1,Dog + bark,61,False,10,AX AX OX,False,different,1966,True,False,2026-12-10 20:21:05
+Barock,1,1,Dog + bark,62,False,10,AX AX OX,False,same,3338,False,False,2026-12-10 20:21:11
+Barock,1,1,Dog + bark,63,False,4,AX AX BY,False,different,6958,True,False,2026-12-10 20:21:21
+Barock,1,1,Dog + bark,64,False,9,AX AX AO,False,same,2955,False,False,2026-12-10 20:21:27
+Barock,1,1,Dog + bark,65,False,11,AX AX OO,False,same,2964,False,False,2026-12-10 20:21:33
+Barock,1,1,Dog + bark,66,False,1,AX AX AX,True,different,13630,False,False,2026-12-10 20:21:50
+Barock,1,1,Dog + bark,67,False,1,AX AX AX,True,different,2959,False,False,2026-12-10 20:21:56
+Barock,1,1,Dog + bark,68,False,1,AX AX AX,True,same,1972,True,False,2026-12-10 20:22:01
+Barock,1,1,Dog + bark,69,False,11,AX AX OO,False,different,2974,True,False,2026-12-10 20:22:07
+Barock,1,1,Dog + bark,70,False,1,AX AX AX,True,same,5182,True,False,2026-12-10 20:22:15
+Barock,1,1,Dog + bark,71,False,4,AX AX BY,False,same,2977,False,False,2026-12-10 20:22:21
+Barock,1,1,Dog + bark,72,False,1,AX AX AX,True,different,2974,False,False,2026-12-10 20:22:27
+Barock,1,1,Dog + bark,73,False,2,AX AX AY,False,same,2965,False,False,2026-12-10 20:22:33
+Barock,1,1,Dog + bark,74,False,1,AX AX AX,True,different,5957,False,False,2026-12-10 20:22:42
+Barock,1,1,Dog + bark,75,False,1,AX AX AX,True,different,2953,False,False,2026-12-10 20:22:48
+Barock,1,1,Dog + bark,76,False,1,AX AX AX,True,same,2970,True,False,2026-12-10 20:22:54
+Barock,1,1,Dog + bark,77,False,1,AX AX AX,True,same,1963,True,False,2026-12-10 20:22:59
+Barock,1,1,Dog + bark,78,False,1,AX AX AX,True,different,2973,False,False,2026-12-10 20:23:05
+Barock,1,1,Dog + bark,79,False,1,AX AX AX,True,same,2972,True,False,2026-12-10 20:23:11
+Barock,1,1,Dog + bark,80,False,1,AX AX AX,True,different,6991,False,False,2026-12-10 20:23:22
+Barock,1,1,Dog + bark,81,False,1,AX AX AX,True,different,2955,False,False,2026-12-10 20:23:28
+Barock,1,1,Dog + bark,82,False,1,AX AX AX,True,same,12812,True,False,2026-12-10 20:23:43
+Barock,1,1,Dog + bark,83,False,9,AX AX AO,False,same,1958,False,False,2026-12-10 20:23:48
+Barock,1,1,Dog + bark,84,False,9,AX AX AO,False,different,2969,True,False,2026-12-10 20:23:54
+Barock,1,1,Dog + bark,85,False,4,AX AX BY,False,same,2962,False,False,2026-12-10 20:24:01
+Barock,1,1,Dog + bark,86,False,10,AX AX OX,False,different,4954,True,False,2026-12-10 20:24:09
+Barock,1,1,Dog + bark,87,False,1,AX AX AX,True,different,2974,False,False,2026-12-10 20:24:15
+Barock,1,1,Dog + bark,88,False,10,AX AX OX,False,same,2965,False,False,2026-12-10 20:24:21
+Barock,1,1,Dog + bark,89,False,1,AX AX AX,True,same,5958,True,False,2026-12-10 20:24:30
+Barock,1,1,Dog + bark,90,False,3,AX AX BX,False,different,2953,True,False,2026-12-10 20:24:36
+Barock,1,1,Dog + bark,91,False,1,AX AX AX,True,same,2969,True,False,2026-12-10 20:24:42
+Barock,1,1,Dog + bark,92,False,1,AX AX AX,True,different,1969,False,False,2026-12-10 20:24:47
+Barock,1,1,Dog + bark,93,False,9,AX AX AO,False,same,2963,False,False,2026-12-10 20:24:53
+Barock,1,1,Dog + bark,94,False,1,AX AX AX,True,same,2972,True,False,2026-12-10 20:24:59
+Barock,1,1,Dog + bark,95,False,1,AX AX AX,True,different,6987,False,False,2026-12-10 20:25:09
+Barock,1,1,Dog + bark,96,False,1,AX AX AX,True,same,2965,True,False,2026-12-10 20:25:15
+Barock,1,1,Dog + bark,97,False,1,AX AX AX,True,different,2955,False,False,2026-12-10 20:25:21
+Barock,1,1,Dog + bark,98,False,3,AX AX BX,False,different,13118,True,False,2026-12-10 20:25:37
+Barock,1,1,Dog + bark,99,False,3,AX AX BX,False,same,1968,False,False,2026-12-10 20:25:42
+Barock,1,1,Dog + bark,100,False,1,AX AX AX,True,same,2961,True,False,2026-12-10 20:25:48
+Barock,1,1,Dog + bark,101,False,1,AX AX AX,True,different,4968,False,False,2026-12-10 20:25:56
+Barock,1,1,Dog + bark,102,False,1,AX AX AX,True,different,2963,False,False,2026-12-10 20:26:02
+Barock,1,1,Dog + bark,103,False,3,AX AX BX,False,same,2960,False,False,2026-12-10 20:26:08
+Barock,1,1,Dog + bark,104,False,10,AX AX OX,False,same,2964,False,False,2026-12-10 20:26:14
+Barock,1,1,Dog + bark,105,False,1,AX AX AX,True,different,5982,False,False,2026-12-10 20:26:23
+Barock,1,1,Dog + bark,106,False,11,AX AX OO,False,same,2960,False,False,2026-12-10 20:26:29
+Barock,1,1,Dog + bark,107,False,1,AX AX AX,True,different,2954,False,False,2026-12-10 20:26:35
+Barock,1,1,Dog + bark,108,False,1,AX AX AX,True,different,1964,False,False,2026-12-10 20:26:40
+Barock,1,1,Dog + bark,109,False,1,AX AX AX,True,same,2963,True,False,2026-12-10 20:26:46
+Barock,1,1,Dog + bark,110,False,1,AX AX AX,True,same,2952,True,False,2026-12-10 20:26:52
+Barock,1,1,Dog + bark,111,False,2,AX AX AY,False,different,6964,True,False,2026-12-10 20:27:02
+Barock,1,1,Dog + bark,112,False,4,AX AX BY,False,same,2953,False,False,2026-12-10 20:27:08
+Barock,1,1,Dog + bark,113,False,2,AX AX AY,False,different,2955,True,False,2026-12-10 20:27:14
+Barock,1,1,Dog + bark,114,False,1,AX AX AX,True,same,16229,True,False,2026-12-10 20:27:34
+Barock,1,1,Dog + bark,115,False,1,AX AX AX,True,same,2959,True,False,2026-12-10 20:27:40
+Barock,1,1,Dog + bark,116,False,1,AX AX AX,True,different,1982,False,False,2026-12-10 20:27:45
+Barock,1,1,Dog + bark,117,False,1,AX AX AX,True,different,2964,False,False,2026-12-10 20:27:51
+Barock,1,1,Dog + bark,118,False,1,AX AX AX,True,same,4595,True,False,2026-12-10 20:27:59
+Barock,1,1,Dog + bark,119,False,9,AX AX AO,False,different,2971,True,False,2026-12-10 20:28:05
+Barock,1,1,Dog + bark,120,False,1,AX AX AX,True,same,2960,True,False,2026-12-10 20:28:11
+Barock,1,1,Dog + bark,121,False,1,AX AX AX,True,same,2976,True,False,2026-12-10 20:28:17
+Barock,1,1,Dog + bark,122,False,10,AX AX OX,False,different,5972,True,False,2026-12-10 20:28:26
+Barock,1,1,Dog + bark,123,False,1,AX AX AX,True,different,2958,False,False,2026-12-10 20:28:32
+Barock,1,1,Dog + bark,124,False,1,AX AX AX,True,same,2970,True,False,2026-12-10 20:28:38
+Barock,1,1,Dog + bark,125,False,1,AX AX AX,True,different,1959,False,False,2026-12-10 20:28:43
+Barock,1,1,Dog + bark,126,False,1,AX AX AX,True,different,5491385,False,True,2026-12-10 22:00:17
+Barock,1,1,Dog + bark,127,False,1,AX AX AX,True,same,2829,True,False,2026-12-10 22:00:24
+Barock,1,1,Dog + bark,128,False,1,AX AX AX,True,same,1755,True,False,2026-12-10 22:00:29
+Barock,1,1,Dog + bark,129,False,1,AX AX AX,True,different,2963,False,False,2026-12-10 22:00:35
+Barock,1,1,Dog + bark,130,False,11,AX AX OO,False,different,4868,True,False,2026-12-10 22:00:43
+Barock,1,1,Dog + bark,131,False,1,AX AX AX,True,same,2748,True,False,2026-12-10 22:00:49
+Barock,1,1,Dog + bark,132,False,1,AX AX AX,True,different,2924,False,False,2026-12-10 22:00:55
+Barock,1,1,Dog + bark,133,False,4,AX AX BY,False,same,5944,False,False,2026-12-10 22:01:04
+Barock,1,1,Dog + bark,134,False,2,AX AX AY,False,same,2945,False,False,2026-12-10 22:01:10
+Barock,1,1,Dog + bark,135,False,1,AX AX AX,True,different,2897,False,False,2026-12-10 22:01:16
+Barock,1,1,Dog + bark,136,False,1,AX AX AX,True,same,19170,True,False,2026-12-10 22:01:39
+Barock,1,1,Dog + bark,137,False,1,AX AX AX,True,different,2986,False,False,2026-12-10 22:01:45
+Barock,1,1,Dog + bark,138,False,1,AX AX AX,True,different,1973,False,False,2026-12-10 22:01:50
+Barock,1,1,Dog + bark,139,False,1,AX AX AX,True,same,2943,True,False,2026-12-10 22:01:56
+Barock,1,1,Dog + bark,140,False,3,AX AX BX,False,different,6974,True,False,2026-12-10 22:02:06
+Barock,1,1,Dog + bark,141,False,2,AX AX AY,False,same,2939,False,False,2026-12-10 22:02:12
+Barock,1,1,Dog + bark,142,False,1,AX AX AX,True,same,2955,True,False,2026-12-10 22:02:18
+Barock,1,1,Dog + bark,143,False,3,AX AX BX,False,different,2899,True,False,2026-12-10 22:02:24
+Barock,1,1,Dog + bark,144,False,1,AX AX AX,True,same,4870,True,False,2026-12-10 22:02:32
+Barock,1,1,Dog + bark,145,False,1,AX AX AX,True,different,2963,False,False,2026-12-10 22:02:38
+Barock,1,1,Dog + bark,146,False,1,AX AX AX,True,same,14268,True,False,2026-12-10 22:02:55
+Barock,1,1,Dog + bark,147,False,10,AX AX OX,False,different,2976,True,False,2026-12-10 22:03:01
+Barock,1,1,Dog + bark,148,False,1,AX AX AX,True,same,2949,True,False,2026-12-10 22:03:07
+Barock,1,1,Dog + bark,149,False,1,AX AX AX,True,same,1954,True,False,2026-12-10 22:03:13
+Barock,1,1,Dog + bark,150,False,1,AX AX AX,True,different,5972,False,False,2026-12-10 22:03:22
+Barock,1,1,Dog + bark,151,False,1,AX AX AX,True,different,2921,False,False,2026-12-10 22:03:28
+Barock,1,1,Dog + bark,152,False,1,AX AX AX,True,same,2968,True,False,2026-12-10 22:03:34
+Barock,1,1,Dog + bark,153,False,1,AX AX AX,True,different,2966,False,False,2026-12-10 22:03:40
+Barock,1,1,Dog + bark,154,False,1,AX AX AX,True,same,6968,True,False,2026-12-10 22:03:50
+Barock,1,1,Dog + bark,155,False,11,AX AX OO,False,same,2969,False,False,2026-12-10 22:03:56
+Barock,1,1,Dog + bark,156,False,1,AX AX AX,True,different,10681,False,False,2026-12-10 22:04:10
+Barock,1,1,Dog + bark,157,False,1,AX AX AX,True,same,2956,True,False,2026-12-10 22:04:16
+Barock,1,1,Dog + bark,158,False,1,AX AX AX,True,different,2789,False,False,2026-12-10 22:04:22
+Barock,1,1,Dog + bark,159,False,11,AX AX OO,False,different,4987,True,False,2026-12-10 22:04:30
+Barock,1,1,Dog + bark,160,False,1,AX AX AX,True,same,2925,True,False,2026-12-10 22:04:36
+Barock,1,1,Dog + bark,161,False,1,AX AX AX,True,same,2955,True,False,2026-12-10 22:04:42
+Barock,1,1,Dog + bark,162,False,1,AX AX AX,True,different,1972,False,False,2026-12-10 22:04:47
+Barock,1,1,Dog + bark,163,False,1,AX AX AX,True,same,6179,True,False,2026-12-10 22:04:56
+Barock,1,1,Dog + bark,164,False,1,AX AX AX,True,different,2956,False,False,2026-12-10 22:05:02
+Barock,1,1,Dog + bark,165,False,1,AX AX AX,True,same,2950,True,False,2026-12-10 22:05:08
+Barock,1,1,Dog + bark,166,False,1,AX AX AX,True,same,10151,True,False,2026-12-10 22:05:22
+Barock,1,1,Dog + bark,167,False,1,AX AX AX,True,same,2980,True,False,2026-12-10 22:05:28
+Barock,1,1,Dog + bark,168,False,1,AX AX AX,True,different,2958,False,False,2026-12-10 22:05:34
+Barock,1,1,Dog + bark,169,False,1,AX AX AX,True,different,622,False,False,2026-12-10 22:05:39
+Barock,1,1,Dog + bark,170,False,1,AX AX AX,True,same,4969,True,False,2026-12-10 22:05:47
+Barock,1,1,Dog + bark,171,False,9,AX AX AO,False,different,2968,True,False,2026-12-10 22:05:53
+Barock,1,1,Dog + bark,172,False,4,AX AX BY,False,same,2964,False,False,2026-12-10 22:05:59
+Barock,1,1,Dog + bark,173,False,1,AX AX AX,True,same,6969,True,False,2026-12-10 22:06:09
+Barock,1,1,Dog + bark,174,False,1,AX AX AX,True,different,2950,False,False,2026-12-10 22:06:15
+Barock,1,1,Dog + bark,175,False,1,AX AX AX,True,different,2963,False,False,2026-12-10 22:06:21
+Barock,1,1,Dog + bark,176,False,1,AX AX AX,True,same,10667,True,False,2026-12-10 22:06:35
+Barock,1,1,Dog + bark,177,False,9,AX AX AO,False,different,2983,True,False,2026-12-10 22:06:41
+Barock,1,1,Dog + bark,178,False,1,AX AX AX,True,same,2967,True,False,2026-12-10 22:06:47
+Barock,1,1,Dog + bark,179,False,1,AX AX AX,True,different,1954,False,False,2026-12-10 22:06:52
+Barock,1,1,Dog + bark,180,False,4,AX AX BY,False,different,5955,True,False,2026-12-10 22:07:01
+Barock,1,1,Dog + bark,181,False,1,AX AX AX,True,same,2994,True,False,2026-12-10 22:07:07
+Barock,1,1,Dog + bark,182,False,2,AX AX AY,False,same,2969,False,False,2026-12-10 22:07:13
+Barock,1,1,Dog + bark,183,False,1,AX AX AX,True,different,4964,False,False,2026-12-10 22:07:21
+Barock,1,1,Dog + bark,184,False,3,AX AX BX,False,same,2753,False,False,2026-12-10 22:07:27
+Barock,1,1,Dog + bark,185,False,1,AX AX AX,True,different,2967,False,False,2026-12-10 22:07:33
+Barock,1,1,Dog + bark,186,False,1,AX AX AX,True,same,10550,True,False,2026-12-10 22:07:47
+Barock,1,1,Dog + bark,187,False,4,AX AX BY,False,different,2575,True,False,2026-12-10 22:07:53
+Barock,1,1,Dog + bark,188,False,1,AX AX AX,True,different,2897,False,False,2026-12-10 22:07:59
+Barock,1,1,Dog + bark,189,False,1,AX AX AX,True,same,1815,True,False,2026-12-10 22:08:04
+Barock,1,1,Dog + bark,190,False,1,AX AX AX,True,same,6980,True,False,2026-12-10 22:08:14
+Barock,1,1,Dog + bark,191,False,1,AX AX AX,True,different,2955,False,False,2026-12-10 22:08:20
+Barock,1,1,Dog + bark,192,False,3,AX AX BX,False,same,2964,False,False,2026-12-10 22:08:26
+Barock,1,1,Dog + bark,193,False,1,AX AX AX,True,different,4958,False,False,2026-12-10 22:08:34
+Barock,1,1,Dog + bark,194,False,1,AX AX AX,True,different,2960,False,False,2026-12-10 22:08:40
+Barock,1,1,Dog + bark,195,False,1,AX AX AX,True,same,2954,True,False,2026-12-10 22:08:46
+Barock,1,1,Dog + bark,196,False,1,AX AX AX,True,different,10398,False,False,2026-12-10 22:09:00
+Barock,1,1,Dog + bark,197,False,2,AX AX AY,False,same,2961,False,False,2026-12-10 22:09:06
+Barock,1,1,Dog + bark,198,False,4,AX AX BY,False,same,2949,False,False,2026-12-10 22:09:12
+Barock,1,1,Dog + bark,199,False,2,AX AX AY,False,different,1957,True,False,2026-12-10 22:09:17
+Barock,1,1,Dog + bark,200,False,1,AX AX AX,True,same,4983,True,False,2026-12-10 22:09:25
+Barock,2,4,Cat picture only,1,True,18,B B B,True,same,14280,True,False,2026-12-10 22:10:02
+Barock,2,4,Cat picture only,2,True,18,B B B,True,different,2967,False,False,2026-12-10 22:10:09
+Barock,2,4,Cat picture only,3,True,18,B B B,True,different,1957,False,False,2026-12-10 22:10:14
+Barock,2,4,Cat picture only,4,True,18,B B B,True,same,2971,True,False,2026-12-10 22:10:20
+Barock,2,4,Cat picture only,5,True,18,B B B,True,same,5966,True,False,2026-12-10 22:10:29
+Barock,2,4,Cat picture only,6,True,18,B B B,True,different,2960,False,False,2026-12-10 22:10:35
+Barock,2,4,Cat picture only,7,True,18,B B B,True,same,2968,True,False,2026-12-10 22:10:41
+Barock,2,4,Cat picture only,8,True,18,B B B,True,different,2980,False,False,2026-12-10 22:10:47
+Barock,2,4,Cat picture only,9,True,18,B B B,True,different,6969,False,False,2026-12-10 22:10:57
+Barock,2,4,Cat picture only,10,True,18,B B B,True,same,2968,True,False,2026-12-10 22:11:03
+Barock,2,4,Cat picture only,11,True,18,B B B,True,different,10865,False,False,2026-12-10 22:11:17
+Barock,2,4,Cat picture only,12,True,18,B B B,True,same,2956,True,False,2026-12-10 22:11:23
+Barock,2,4,Cat picture only,13,True,18,B B B,True,same,2966,True,False,2026-12-10 22:11:29
+Barock,2,4,Cat picture only,14,True,18,B B B,True,different,1954,False,False,2026-12-10 22:11:34
+Barock,2,4,Cat picture only,15,True,18,B B B,True,different,4968,False,False,2026-12-10 22:11:42
+Barock,2,4,Cat picture only,16,True,18,B B B,True,same,2953,True,False,2026-12-10 22:11:48
+Barock,2,4,Cat picture only,17,True,18,B B B,True,different,2975,False,False,2026-12-10 22:11:54
+Barock,2,4,Cat picture only,18,True,18,B B B,True,same,5970,True,False,2026-12-10 22:12:03
+Barock,2,4,Cat picture only,19,True,18,B B B,True,same,2959,True,False,2026-12-10 22:12:09
+Barock,2,4,Cat picture only,20,True,18,B B B,True,different,2973,False,False,2026-12-10 22:12:15
+Barock,2,4,Cat picture only,21,False,20,B B O,False,same,13030,False,False,2026-12-10 22:12:31
+Barock,2,4,Cat picture only,22,False,19,B B A,False,different,2956,True,False,2026-12-10 22:12:37
+Barock,2,4,Cat picture only,23,False,18,B B B,True,different,2977,False,False,2026-12-10 22:12:43
+Barock,2,4,Cat picture only,24,False,18,B B B,True,same,1985,True,False,2026-12-10 22:12:48
+Barock,2,4,Cat picture only,25,False,18,B B B,True,same,5970,True,False,2026-12-10 22:12:57
+Barock,2,4,Cat picture only,26,False,18,B B B,True,different,2974,False,False,2026-12-10 22:13:03
+Barock,2,4,Cat picture only,27,False,18,B B B,True,same,2983,True,False,2026-12-10 22:13:09
+Barock,2,4,Cat picture only,28,False,18,B B B,True,different,4956,False,False,2026-12-10 22:13:17
+Barock,2,4,Cat picture only,29,False,19,B B A,False,different,2974,True,False,2026-12-10 22:13:23
+Barock,2,4,Cat picture only,30,False,20,B B O,False,same,2980,False,False,2026-12-10 22:13:29
+Barock,2,4,Cat picture only,31,False,18,B B B,True,different,10166,False,False,2026-12-10 22:13:42
+Barock,2,4,Cat picture only,32,False,20,B B O,False,same,2957,False,False,2026-12-10 22:13:48
+Barock,2,4,Cat picture only,33,False,18,B B B,True,same,1976,True,False,2026-12-10 22:13:54
+Barock,2,4,Cat picture only,34,False,18,B B B,True,different,2975,False,False,2026-12-10 22:14:00
+Barock,2,4,Cat picture only,35,False,19,B B A,False,different,6978,True,False,2026-12-10 22:14:10
+Barock,2,4,Cat picture only,36,False,18,B B B,True,same,2951,True,False,2026-12-10 22:14:16
+Barock,2,4,Cat picture only,37,False,18,B B B,True,different,2956,False,False,2026-12-10 22:14:22
+Barock,2,4,Cat picture only,38,False,19,B B A,False,same,2957,False,False,2026-12-10 22:14:28
+Barock,2,4,Cat picture only,39,False,19,B B A,False,same,4968,False,False,2026-12-10 22:14:36
+Barock,2,4,Cat picture only,40,False,19,B B A,False,different,2961,True,False,2026-12-10 22:14:42
+Barock,2,4,Cat picture only,41,False,18,B B B,True,same,9534,True,False,2026-12-10 22:14:54
+Barock,2,4,Cat picture only,42,False,18,B B B,True,different,2955,False,False,2026-12-10 22:15:00
+Barock,2,4,Cat picture only,43,False,18,B B B,True,different,3127,False,False,2026-12-10 22:15:07
+Barock,2,4,Cat picture only,44,False,20,B B O,False,same,1961,False,False,2026-12-10 22:15:12
+Barock,2,4,Cat picture only,45,False,18,B B B,True,same,5952,True,False,2026-12-10 22:15:21
+Barock,2,4,Cat picture only,46,False,18,B B B,True,different,2967,False,False,2026-12-10 22:15:27
+Barock,2,4,Cat picture only,47,False,18,B B B,True,same,2948,True,False,2026-12-10 22:15:33
+Barock,2,4,Cat picture only,48,False,20,B B O,False,different,2960,True,False,2026-12-10 22:15:39
+Barock,2,4,Cat picture only,49,False,18,B B B,True,different,6974,False,False,2026-12-10 22:15:49
+Barock,2,4,Cat picture only,50,False,18,B B B,True,same,2960,True,False,2026-12-10 22:15:55
+Barock,2,4,Cat picture only,51,False,18,B B B,True,different,9397,False,False,2026-12-10 22:16:07
+Barock,2,4,Cat picture only,52,False,20,B B O,False,same,2958,False,False,2026-12-10 22:16:13
+Barock,2,4,Cat picture only,53,False,19,B B A,False,same,2972,False,False,2026-12-10 22:16:19
+Barock,2,4,Cat picture only,54,False,19,B B A,False,different,1979,True,False,2026-12-10 22:16:24
+Barock,2,4,Cat picture only,55,False,20,B B O,False,different,4954,True,False,2026-12-10 22:16:32
+Barock,2,4,Cat picture only,56,False,19,B B A,False,same,2965,False,False,2026-12-10 22:16:38
+Barock,2,4,Cat picture only,57,False,18,B B B,True,different,2943,False,False,2026-12-10 22:16:44
+Barock,2,4,Cat picture only,58,False,18,B B B,True,same,5955,True,False,2026-12-10 22:16:53
+Barock,2,4,Cat picture only,59,False,18,B B B,True,same,2971,True,False,2026-12-10 22:16:59
+Barock,2,4,Cat picture only,60,False,19,B B A,False,different,2963,True,False,2026-12-10 22:17:05
+Barock,2,4,Cat picture only,61,False,20,B B O,False,same,7747,False,False,2026-12-10 22:17:16
+Barock,2,4,Cat picture only,62,False,20,B B O,False,different,2958,True,False,2026-12-10 22:17:22
+Barock,2,4,Cat picture only,63,False,18,B B B,True,same,2981,True,False,2026-12-10 22:17:28
+Barock,2,4,Cat picture only,64,False,20,B B O,False,different,1966,True,False,2026-12-10 22:17:33
+Barock,2,4,Cat picture only,65,False,18,B B B,True,different,5958,False,False,2026-12-10 22:17:42
+Barock,2,4,Cat picture only,66,False,18,B B B,True,same,2968,True,False,2026-12-10 22:17:48
+Barock,3,3,Dog picture only,1,True,15,A A A,True,different,12584,False,False,2026-12-10 22:18:23
+Barock,3,3,Dog picture only,2,True,15,A A A,True,same,2959,True,False,2026-12-10 22:18:29
+Barock,3,3,Dog picture only,3,True,15,A A A,True,same,1966,True,False,2026-12-10 22:18:34
+Barock,3,3,Dog picture only,4,True,15,A A A,True,different,2948,False,False,2026-12-10 22:18:40
+Barock,3,3,Dog picture only,5,True,15,A A A,True,different,4965,False,False,2026-12-10 22:18:48
+Barock,3,3,Dog picture only,6,True,15,A A A,True,same,2958,True,False,2026-12-10 22:18:54
+Barock,3,3,Dog picture only,7,True,15,A A A,True,different,2969,False,False,2026-12-10 22:19:00
+Barock,3,3,Dog picture only,8,True,15,A A A,True,same,5968,True,False,2026-12-10 22:19:09
+Barock,3,3,Dog picture only,9,True,15,A A A,True,different,2965,False,False,2026-12-10 22:19:15
+Barock,3,3,Dog picture only,10,True,15,A A A,True,same,2953,True,False,2026-12-10 22:19:21
+Barock,3,3,Dog picture only,11,True,15,A A A,True,same,9512,True,False,2026-12-10 22:19:34
+Barock,3,3,Dog picture only,12,True,15,A A A,True,different,2975,False,False,2026-12-10 22:19:40
+Barock,3,3,Dog picture only,13,True,15,A A A,True,different,2981,False,False,2026-12-10 22:19:46
+Barock,3,3,Dog picture only,14,True,15,A A A,True,same,1958,True,False,2026-12-10 22:19:51
+Barock,3,3,Dog picture only,15,True,15,A A A,True,same,6963,True,False,2026-12-10 22:20:01
+Barock,3,3,Dog picture only,16,True,15,A A A,True,different,3162,False,False,2026-12-10 22:20:07
+Barock,3,3,Dog picture only,17,True,15,A A A,True,same,2955,True,False,2026-12-10 22:20:13
+Barock,3,3,Dog picture only,18,True,15,A A A,True,different,4979,False,False,2026-12-10 22:20:21
+Barock,3,3,Dog picture only,19,True,15,A A A,True,different,2971,False,False,2026-12-10 22:20:27
+Barock,3,3,Dog picture only,20,True,15,A A A,True,same,2962,True,False,2026-12-10 22:20:33
+Barock,3,3,Dog picture only,21,False,15,A A A,True,different,9481,False,False,2026-12-10 22:20:46
+Barock,3,3,Dog picture only,22,False,15,A A A,True,same,2973,True,False,2026-12-10 22:20:52
+Barock,3,3,Dog picture only,23,False,16,A A B,False,different,1958,True,False,2026-12-10 22:20:57
+Barock,3,3,Dog picture only,24,False,15,A A A,True,different,2965,False,False,2026-12-10 22:21:03
+Barock,3,3,Dog picture only,25,False,16,A A B,False,same,5964,False,False,2026-12-10 22:21:12
+Barock,3,3,Dog picture only,26,False,16,A A B,False,same,2955,False,False,2026-12-10 22:21:18
+Barock,3,3,Dog picture only,27,False,15,A A A,True,different,2967,False,False,2026-12-10 22:21:24
+Barock,3,3,Dog picture only,28,False,15,A A A,True,same,3140,True,False,2026-12-10 22:21:30
+Barock,3,3,Dog picture only,29,False,17,A A O,False,different,4966,True,False,2026-12-10 22:21:38
+Barock,3,3,Dog picture only,30,False,15,A A A,True,same,2951,True,False,2026-12-10 22:21:44
+Barock,3,3,Dog picture only,31,False,15,A A A,True,same,10546,True,False,2026-12-10 22:21:58
+Barock,3,3,Dog picture only,32,False,15,A A A,True,different,2953,False,False,2026-12-10 22:22:04
+Barock,3,3,Dog picture only,33,False,15,A A A,True,different,2974,False,False,2026-12-10 22:22:10
+Barock,3,3,Dog picture only,34,False,15,A A A,True,same,1982,True,False,2026-12-10 22:22:15
+Barock,3,3,Dog picture only,35,False,15,A A A,True,same,5962,True,False,2026-12-10 22:22:24
+Barock,3,3,Dog picture only,36,False,17,A A O,False,different,3009,True,False,2026-12-10 22:22:30
+Barock,3,3,Dog picture only,37,False,15,A A A,True,same,2980,True,False,2026-12-10 22:22:36
+Barock,3,3,Dog picture only,38,False,15,A A A,True,different,6950,False,False,2026-12-10 22:22:46
+Barock,3,3,Dog picture only,39,False,17,A A O,False,different,2973,True,False,2026-12-10 22:22:52
+Barock,3,3,Dog picture only,40,False,17,A A O,False,same,2977,False,False,2026-12-10 22:22:58
+Barock,3,3,Dog picture only,41,False,15,A A A,True,different,9349,False,False,2026-12-10 22:23:10
+Barock,3,3,Dog picture only,42,False,15,A A A,True,same,2963,True,False,2026-12-10 22:23:17
+Barock,3,3,Dog picture only,43,False,15,A A A,True,same,2954,True,False,2026-12-10 22:23:23
+Barock,3,3,Dog picture only,44,False,16,A A B,False,different,1959,True,False,2026-12-10 22:23:28
+Barock,3,3,Dog picture only,45,False,17,A A O,False,different,4960,True,False,2026-12-10 22:23:36
+Barock,3,3,Dog picture only,46,False,16,A A B,False,same,2955,False,False,2026-12-10 22:23:42
+Barock,3,3,Dog picture only,47,False,15,A A A,True,different,2965,False,False,2026-12-10 22:23:48
+Barock,3,3,Dog picture only,48,False,16,A A B,False,same,5960,False,False,2026-12-10 22:23:57
+Barock,3,3,Dog picture only,49,False,17,A A O,False,same,2946,False,False,2026-12-10 22:24:03
+Barock,3,3,Dog picture only,50,False,15,A A A,True,different,2962,False,False,2026-12-10 22:24:09
+Barock,3,3,Dog picture only,51,False,15,A A A,True,same,9383,True,False,2026-12-10 22:24:21
+Barock,3,3,Dog picture only,52,False,15,A A A,True,different,2952,False,False,2026-12-10 22:24:27
+Barock,3,3,Dog picture only,53,False,17,A A O,False,different,1945,True,False,2026-12-10 22:24:32
+Barock,3,3,Dog picture only,54,False,15,A A A,True,same,2942,True,False,2026-12-10 22:24:38
+Barock,3,3,Dog picture only,55,False,16,A A B,False,same,6967,False,False,2026-12-10 22:24:48
+Barock,3,3,Dog picture only,56,False,15,A A A,True,different,2967,False,False,2026-12-10 22:24:54
+Barock,3,3,Dog picture only,57,False,16,A A B,False,same,2952,False,False,2026-12-10 22:25:00
+Barock,3,3,Dog picture only,58,False,15,A A A,True,different,2966,False,False,2026-12-10 22:25:06
+Barock,3,3,Dog picture only,59,False,15,A A A,True,same,5153,True,False,2026-12-10 22:25:15
+Barock,3,3,Dog picture only,60,False,17,A A O,False,different,2966,True,False,2026-12-10 22:25:21
+Barock,3,3,Dog picture only,61,False,17,A A O,False,same,7800,False,False,2026-12-10 22:25:31
+Barock,3,3,Dog picture only,62,False,16,A A B,False,same,2956,False,False,2026-12-10 22:25:37
+Barock,3,3,Dog picture only,63,False,15,A A A,True,different,2975,False,False,2026-12-10 22:25:43
+Barock,3,3,Dog picture only,64,False,15,A A A,True,same,1972,True,False,2026-12-10 22:25:49
+Barock,3,3,Dog picture only,65,False,16,A A B,False,different,5966,True,False,2026-12-10 22:25:58
+Barock,3,3,Dog picture only,66,False,17,A A O,False,different,2956,True,False,2026-12-10 22:26:04
+Barock,4,6,Meow only,1,True,24,Y Y Y,True,same,12535,True,False,2026-12-10 22:26:39
+Barock,4,6,Meow only,2,True,24,Y Y Y,True,different,2951,False,False,2026-12-10 22:26:45
+Barock,4,6,Meow only,3,True,24,Y Y Y,True,different,1961,False,False,2026-12-10 22:26:50
+Barock,4,6,Meow only,4,True,24,Y Y Y,True,same,2952,True,False,2026-12-10 22:26:56
+Barock,4,6,Meow only,5,True,24,Y Y Y,True,different,5956,False,False,2026-12-10 22:27:05
+Barock,4,6,Meow only,6,True,24,Y Y Y,True,same,2982,True,False,2026-12-10 22:27:11
+Barock,4,6,Meow only,7,True,24,Y Y Y,True,same,2956,True,False,2026-12-10 22:27:17
+Barock,4,6,Meow only,8,True,24,Y Y Y,True,different,2978,False,False,2026-12-10 22:27:23
+Barock,4,6,Meow only,9,True,24,Y Y Y,True,same,4978,True,False,2026-12-10 22:27:31
+Barock,4,6,Meow only,10,True,24,Y Y Y,True,different,2954,False,False,2026-12-10 22:27:37
+Barock,4,6,Meow only,11,True,24,Y Y Y,True,same,9969,True,False,2026-12-10 22:27:50
+Barock,4,6,Meow only,12,True,24,Y Y Y,True,same,2969,True,False,2026-12-10 22:27:56
+Barock,4,6,Meow only,13,True,24,Y Y Y,True,different,2963,False,False,2026-12-10 22:28:03
+Barock,4,6,Meow only,14,True,24,Y Y Y,True,different,1962,False,False,2026-12-10 22:28:08
+Barock,4,6,Meow only,15,True,24,Y Y Y,True,same,6954,True,False,2026-12-10 22:28:18
+Barock,4,6,Meow only,16,True,24,Y Y Y,True,different,2954,False,False,2026-12-10 22:28:24
+Barock,4,6,Meow only,17,True,24,Y Y Y,True,same,2953,True,False,2026-12-10 22:28:30
+Barock,4,6,Meow only,18,True,24,Y Y Y,True,same,4953,True,False,2026-12-10 22:28:38
+Barock,4,6,Meow only,19,True,24,Y Y Y,True,different,2956,False,False,2026-12-10 22:28:44
+Barock,4,6,Meow only,20,True,24,Y Y Y,True,different,2972,False,False,2026-12-10 22:28:50
+Barock,4,6,Meow only,21,False,25,Y Y X,False,same,9495,False,False,2026-12-10 22:29:02
+Barock,4,6,Meow only,22,False,25,Y Y X,False,different,2953,True,False,2026-12-10 22:29:08
+Barock,4,6,Meow only,23,False,25,Y Y X,False,same,2959,False,False,2026-12-10 22:29:14
+Barock,4,6,Meow only,24,False,26,Y Y O,False,different,1953,True,False,2026-12-10 22:29:19
+Barock,4,6,Meow only,25,False,26,Y Y O,False,different,5964,True,False,2026-12-10 22:29:28
+Barock,4,6,Meow only,26,False,24,Y Y Y,True,same,2954,True,False,2026-12-10 22:29:34
+Barock,4,6,Meow only,27,False,26,Y Y O,False,same,2958,False,False,2026-12-10 22:29:40
+Barock,4,6,Meow only,28,False,25,Y Y X,False,different,2968,True,False,2026-12-10 22:29:46
+Barock,4,6,Meow only,29,False,24,Y Y Y,True,same,6962,True,False,2026-12-10 22:29:56
+Barock,4,6,Meow only,30,False,24,Y Y Y,True,different,2963,False,False,2026-12-10 22:30:02
+Barock,4,6,Meow only,31,False,25,Y Y X,False,same,10920,False,False,2026-12-10 22:30:16
+Barock,4,6,Meow only,32,False,26,Y Y O,False,same,2956,False,False,2026-12-10 22:30:22
+Barock,4,6,Meow only,33,False,26,Y Y O,False,different,2967,True,False,2026-12-10 22:30:28
+Barock,4,6,Meow only,34,False,24,Y Y Y,True,same,1972,True,False,2026-12-10 22:30:34
+Barock,4,6,Meow only,35,False,24,Y Y Y,True,different,4956,False,False,2026-12-10 22:30:42
+Barock,4,6,Meow only,36,False,24,Y Y Y,True,different,2973,False,False,2026-12-10 22:30:48
+Barock,4,6,Meow only,37,False,24,Y Y Y,True,same,2972,True,False,2026-12-10 22:30:54
+Barock,4,6,Meow only,38,False,24,Y Y Y,True,same,5950,True,False,2026-12-10 22:31:03
+Barock,4,6,Meow only,39,False,25,Y Y X,False,different,2971,True,False,2026-12-10 22:31:09
+Barock,4,6,Meow only,40,False,25,Y Y X,False,same,2973,False,False,2026-12-10 22:31:15
+Barock,4,6,Meow only,41,False,26,Y Y O,False,different,9351,True,False,2026-12-10 22:31:27
+Barock,4,6,Meow only,42,False,24,Y Y Y,True,different,2970,False,False,2026-12-10 22:31:33
+Barock,4,6,Meow only,43,False,24,Y Y Y,True,same,1962,True,False,2026-12-10 22:31:38
+Barock,4,6,Meow only,44,False,24,Y Y Y,True,different,2956,False,False,2026-12-10 22:31:44
+Barock,4,6,Meow only,45,False,25,Y Y X,False,same,6965,False,False,2026-12-10 22:31:54
+Barock,4,6,Meow only,46,False,24,Y Y Y,True,same,2952,True,False,2026-12-10 22:32:00
+Barock,4,6,Meow only,47,False,26,Y Y O,False,different,2962,True,False,2026-12-10 22:32:06
+Barock,4,6,Meow only,48,False,24,Y Y Y,True,same,2977,True,False,2026-12-10 22:32:12
+Barock,4,6,Meow only,49,False,24,Y Y Y,True,different,4956,False,False,2026-12-10 22:32:20
+Barock,4,6,Meow only,50,False,24,Y Y Y,True,different,2951,False,False,2026-12-10 22:32:26
+Barock,4,6,Meow only,51,False,24,Y Y Y,True,same,10449,True,False,2026-12-10 22:32:40
+Barock,4,6,Meow only,52,False,24,Y Y Y,True,different,2957,False,False,2026-12-10 22:32:46
+Barock,4,6,Meow only,53,False,25,Y Y X,False,different,5969,True,False,2026-12-10 22:32:55
+Barock,4,6,Meow only,54,False,24,Y Y Y,True,same,2969,True,False,2026-12-10 22:33:01
+Barock,4,6,Meow only,55,False,24,Y Y Y,True,same,1955,True,False,2026-12-10 22:33:06
+Barock,4,6,Meow only,56,False,24,Y Y Y,True,different,2966,False,False,2026-12-10 22:33:12
+Barock,4,6,Meow only,57,False,24,Y Y Y,True,same,4956,True,False,2026-12-10 22:33:20
+Barock,4,6,Meow only,58,False,25,Y Y X,False,different,2981,True,False,2026-12-10 22:33:26
+Barock,4,6,Meow only,59,False,24,Y Y Y,True,different,2961,False,False,2026-12-10 22:33:32
+Barock,4,6,Meow only,60,False,24,Y Y Y,True,same,1958,True,False,2026-12-10 22:33:37
+Barock,4,6,Meow only,61,False,24,Y Y Y,True,different,7914,False,False,2026-12-10 22:33:48
+Barock,4,6,Meow only,62,False,26,Y Y O,False,same,2986,False,False,2026-12-10 22:33:54
+Barock,4,6,Meow only,63,False,26,Y Y O,False,same,4961,False,False,2026-12-10 22:34:02
+Barock,4,6,Meow only,64,False,24,Y Y Y,True,different,2949,False,False,2026-12-10 22:34:08
+Barock,4,6,Meow only,65,False,26,Y Y O,False,different,1965,True,False,2026-12-10 22:34:13
+Barock,4,6,Meow only,66,False,24,Y Y Y,True,same,6968,True,False,2026-12-10 22:34:23
+Barock,5,5,Bark only,1,True,21,X X X,True,same,12388,True,False,2026-12-10 22:34:56
+Barock,5,5,Bark only,2,True,21,X X X,True,different,2953,False,False,2026-12-10 22:35:02
+Barock,5,5,Bark only,3,True,21,X X X,True,different,2967,False,False,2026-12-10 22:35:08
+Barock,5,5,Bark only,4,True,21,X X X,True,same,4968,True,False,2026-12-10 22:35:16
+Barock,5,5,Bark only,5,True,21,X X X,True,different,2185,False,False,2026-12-10 22:35:21
+Barock,5,5,Bark only,6,True,21,X X X,True,same,2956,True,False,2026-12-10 22:35:27
+Barock,5,5,Bark only,7,True,21,X X X,True,same,5970,True,False,2026-12-10 22:35:36
+Barock,5,5,Bark only,8,True,21,X X X,True,different,2967,False,False,2026-12-10 22:35:42
+Barock,5,5,Bark only,9,True,21,X X X,True,same,2962,True,False,2026-12-10 22:35:48
+Barock,5,5,Bark only,10,True,21,X X X,True,different,9146,False,False,2026-12-10 22:36:00
+Barock,5,5,Bark only,11,True,21,X X X,True,same,2955,True,False,2026-12-10 22:36:06
+Barock,5,5,Bark only,12,True,21,X X X,True,different,2952,False,False,2026-12-10 22:36:12
+Barock,5,5,Bark only,13,True,21,X X X,True,different,1962,False,False,2026-12-10 22:36:17
+Barock,5,5,Bark only,14,True,21,X X X,True,same,4965,True,False,2026-12-10 22:36:25
+Barock,5,5,Bark only,15,True,21,X X X,True,same,2957,True,False,2026-12-10 22:36:31
+Barock,5,5,Bark only,16,True,21,X X X,True,different,2991,False,False,2026-12-10 22:36:37
+Barock,5,5,Bark only,17,True,21,X X X,True,different,6974,False,False,2026-12-10 22:36:48
+Barock,5,5,Bark only,18,True,21,X X X,True,same,2972,True,False,2026-12-10 22:36:54
+Barock,5,5,Bark only,19,True,21,X X X,True,different,2965,False,False,2026-12-10 22:37:00
+Barock,5,5,Bark only,20,True,21,X X X,True,same,9517,True,False,2026-12-10 22:37:12
+Barock,5,5,Bark only,21,False,21,X X X,True,same,2958,True,False,2026-12-10 22:37:18
+Barock,5,5,Bark only,22,False,23,X X O,False,different,5966,True,False,2026-12-10 22:37:27
+Barock,5,5,Bark only,23,False,23,X X O,False,same,2973,False,False,2026-12-10 22:37:33
+Barock,5,5,Bark only,24,False,21,X X X,True,different,1971,False,False,2026-12-10 22:37:38
+Barock,5,5,Bark only,25,False,23,X X O,False,different,2984,True,False,2026-12-10 22:37:44
+Barock,5,5,Bark only,26,False,21,X X X,True,same,4973,True,False,2026-12-10 22:37:52
+Barock,5,5,Bark only,27,False,21,X X X,True,different,2972,False,False,2026-12-10 22:37:58
+Barock,5,5,Bark only,28,False,21,X X X,True,same,2970,True,False,2026-12-10 22:38:04
+Barock,5,5,Bark only,29,False,22,X X Y,False,same,1968,False,False,2026-12-10 22:38:09
+Barock,5,5,Bark only,30,False,23,X X O,False,different,10302,True,False,2026-12-10 22:38:23
+Barock,5,5,Bark only,31,False,21,X X X,True,same,2972,True,False,2026-12-10 22:38:29
+Barock,5,5,Bark only,32,False,23,X X O,False,different,4983,True,False,2026-12-10 22:38:37
+Barock,5,5,Bark only,33,False,23,X X O,False,different,2964,True,False,2026-12-10 22:38:43
+Barock,5,5,Bark only,34,False,23,X X O,False,same,1956,False,False,2026-12-10 22:38:48
+Barock,5,5,Bark only,35,False,21,X X X,True,same,2970,True,False,2026-12-10 22:38:54
+Barock,5,5,Bark only,36,False,22,X X Y,False,different,6982,True,False,2026-12-10 22:39:04
+Barock,5,5,Bark only,37,False,21,X X X,True,same,2957,True,False,2026-12-10 22:39:10
+Barock,5,5,Bark only,38,False,21,X X X,True,different,2974,False,False,2026-12-10 22:39:16
+Barock,5,5,Bark only,39,False,21,X X X,True,different,1973,False,False,2026-12-10 22:39:21
+Barock,5,5,Bark only,40,False,22,X X Y,False,same,9151,False,False,2026-12-10 22:39:33
+Barock,5,5,Bark only,41,False,22,X X Y,False,different,2968,True,False,2026-12-10 22:39:39
+Barock,5,5,Bark only,42,False,21,X X X,True,same,5966,True,False,2026-12-10 22:39:48
+Barock,5,5,Bark only,43,False,21,X X X,True,same,2958,True,False,2026-12-10 22:39:54
+Barock,5,5,Bark only,44,False,21,X X X,True,different,2971,False,False,2026-12-10 22:40:00
+Barock,5,5,Bark only,45,False,22,X X Y,False,same,1971,False,False,2026-12-10 22:40:05
+Barock,5,5,Bark only,46,False,21,X X X,True,different,4968,False,False,2026-12-10 22:40:13
+Barock,5,5,Bark only,47,False,22,X X Y,False,different,2944,True,False,2026-12-10 22:40:19
+Barock,5,5,Bark only,48,False,21,X X X,True,same,3162,True,False,2026-12-10 22:40:26
+Barock,5,5,Bark only,49,False,21,X X X,True,different,1954,False,False,2026-12-10 22:40:31
+Barock,5,5,Bark only,50,False,21,X X X,True,different,9414,False,False,2026-12-10 22:40:43
+Barock,5,5,Bark only,51,False,21,X X X,True,same,2953,True,False,2026-12-10 22:40:49
+Barock,5,5,Bark only,52,False,21,X X X,True,same,2976,True,False,2026-12-10 22:40:55
+Barock,5,5,Bark only,53,False,22,X X Y,False,different,4960,True,False,2026-12-10 22:41:03
+Barock,5,5,Bark only,54,False,21,X X X,True,same,1949,True,False,2026-12-10 22:41:08
+Barock,5,5,Bark only,55,False,21,X X X,True,different,2965,False,False,2026-12-10 22:41:14
+Barock,5,5,Bark only,56,False,23,X X O,False,different,5966,True,False,2026-12-10 22:41:23
+Barock,5,5,Bark only,57,False,21,X X X,True,same,2957,True,False,2026-12-10 22:41:29
+Barock,5,5,Bark only,58,False,21,X X X,True,same,2969,True,False,2026-12-10 22:41:35
+Barock,5,5,Bark only,59,False,22,X X Y,False,different,1967,True,False,2026-12-10 22:41:40
+Barock,5,5,Bark only,60,False,21,X X X,True,same,8282,True,False,2026-12-10 22:41:52
+Barock,5,5,Bark only,61,False,21,X X X,True,different,2970,False,False,2026-12-10 22:41:58
+Barock,5,5,Bark only,62,False,22,X X Y,False,different,4959,True,False,2026-12-10 22:42:06
+Barock,5,5,Bark only,63,False,22,X X Y,False,same,2954,False,False,2026-12-10 22:42:12
+Barock,5,5,Bark only,64,False,21,X X X,True,same,1952,True,False,2026-12-10 22:42:17
+Barock,5,5,Bark only,65,False,23,X X O,False,different,2965,True,False,2026-12-10 22:42:23
+Barock,5,5,Bark only,66,False,23,X X O,False,different,6952,True,False,2026-12-10 22:42:33
+Barock,6,2,Cat + meow,1,True,5,BY BY BY,True,different,12296,False,False,2026-12-10 22:43:00
+Barock,6,2,Cat + meow,2,True,5,BY BY BY,True,same,2955,True,False,2026-12-10 22:43:06
+Barock,6,2,Cat + meow,3,True,5,BY BY BY,True,same,2968,True,False,2026-12-10 22:43:12
+Barock,6,2,Cat + meow,4,True,5,BY BY BY,True,different,5957,False,False,2026-12-10 22:43:21
+Barock,6,2,Cat + meow,5,True,5,BY BY BY,True,same,1970,True,False,2026-12-10 22:43:26
+Barock,6,2,Cat + meow,6,True,5,BY BY BY,True,different,2965,False,False,2026-12-10 22:43:32
+Barock,6,2,Cat + meow,7,True,5,BY BY BY,True,different,2956,False,False,2026-12-10 22:43:39
+Barock,6,2,Cat + meow,8,True,5,BY BY BY,True,same,4981,True,False,2026-12-10 22:43:47
+Barock,6,2,Cat + meow,9,True,5,BY BY BY,True,same,2970,True,False,2026-12-10 22:43:53
+Barock,6,2,Cat + meow,10,True,5,BY BY BY,True,different,9268,False,False,2026-12-10 22:44:05
+Barock,6,2,Cat + meow,11,True,5,BY BY BY,True,same,2971,True,False,2026-12-10 22:44:11
+Barock,6,2,Cat + meow,12,True,5,BY BY BY,True,different,2975,False,False,2026-12-10 22:44:17
+Barock,6,2,Cat + meow,13,True,5,BY BY BY,True,different,1976,False,False,2026-12-10 22:44:22
+Barock,6,2,Cat + meow,14,True,5,BY BY BY,True,same,6951,True,False,2026-12-10 22:44:32
+Barock,6,2,Cat + meow,15,True,5,BY BY BY,True,different,2965,False,False,2026-12-10 22:44:38
+Barock,6,2,Cat + meow,16,True,5,BY BY BY,True,same,2954,True,False,2026-12-10 22:44:44
+Barock,6,2,Cat + meow,17,True,5,BY BY BY,True,same,4972,True,False,2026-12-10 22:44:52
+Barock,6,2,Cat + meow,18,True,5,BY BY BY,True,different,2968,False,False,2026-12-10 22:44:58
+Barock,6,2,Cat + meow,19,True,5,BY BY BY,True,different,1964,False,False,2026-12-10 22:45:03
+Barock,6,2,Cat + meow,20,True,5,BY BY BY,True,same,9448,True,False,2026-12-10 22:45:16
+Barock,6,2,Cat + meow,21,False,12,BY BY BO,False,different,2957,True,False,2026-12-10 22:45:22
+Barock,6,2,Cat + meow,22,False,5,BY BY BY,True,same,6175,True,False,2026-12-10 22:45:31
+Barock,6,2,Cat + meow,23,False,5,BY BY BY,True,different,2956,False,False,2026-12-10 22:45:37
+Barock,6,2,Cat + meow,24,False,5,BY BY BY,True,same,1974,True,False,2026-12-10 22:45:42
+Barock,6,2,Cat + meow,25,False,5,BY BY BY,True,same,2976,True,False,2026-12-10 22:45:48
+Barock,6,2,Cat + meow,26,False,5,BY BY BY,True,different,2970,False,False,2026-12-10 22:45:54
+Barock,6,2,Cat + meow,27,False,5,BY BY BY,True,different,4965,False,False,2026-12-10 22:46:02
+Barock,6,2,Cat + meow,28,False,7,BY BY AY,False,same,2965,False,False,2026-12-10 22:46:08
+Barock,6,2,Cat + meow,29,False,5,BY BY BY,True,different,1953,False,False,2026-12-10 22:46:13
+Barock,6,2,Cat + meow,30,False,5,BY BY BY,True,same,8956,True,False,2026-12-10 22:46:25
+Barock,6,2,Cat + meow,31,False,5,BY BY BY,True,same,2981,True,False,2026-12-10 22:46:31
+Barock,6,2,Cat + meow,32,False,5,BY BY BY,True,different,2957,False,False,2026-12-10 22:46:37
+Barock,6,2,Cat + meow,33,False,5,BY BY BY,True,different,5970,False,False,2026-12-10 22:46:46
+Barock,6,2,Cat + meow,34,False,5,BY BY BY,True,same,1953,True,False,2026-12-10 22:46:51
+Barock,6,2,Cat + meow,35,False,12,BY BY BO,False,different,2954,True,False,2026-12-10 22:46:57
+Barock,6,2,Cat + meow,36,False,5,BY BY BY,True,same,2968,True,False,2026-12-10 22:47:03
+Barock,6,2,Cat + meow,37,False,13,BY BY OY,False,different,4956,True,False,2026-12-10 22:47:11
+Barock,6,2,Cat + meow,38,False,5,BY BY BY,True,same,2974,True,False,2026-12-10 22:47:17
+Barock,6,2,Cat + meow,39,False,5,BY BY BY,True,same,1975,True,False,2026-12-10 22:47:22
+Barock,6,2,Cat + meow,40,False,5,BY BY BY,True,different,9637,False,False,2026-12-10 22:47:35
+Barock,6,2,Cat + meow,41,False,5,BY BY BY,True,different,2978,False,False,2026-12-10 22:47:41
+Barock,6,2,Cat + meow,42,False,8,BY BY AX,False,same,2962,False,False,2026-12-10 22:47:47
+Barock,6,2,Cat + meow,43,False,12,BY BY BO,False,different,1955,True,False,2026-12-10 22:47:52
+Barock,6,2,Cat + meow,44,False,5,BY BY BY,True,same,4970,True,False,2026-12-10 22:48:00
+Barock,6,2,Cat + meow,45,False,14,BY BY OO,False,same,2970,False,False,2026-12-10 22:48:06
+Barock,6,2,Cat + meow,46,False,6,BY BY BX,False,different,5955,True,False,2026-12-10 22:48:15
+Barock,6,2,Cat + meow,47,False,5,BY BY BY,True,same,2973,True,False,2026-12-10 22:48:21
+Barock,6,2,Cat + meow,48,False,14,BY BY OO,False,different,1973,True,False,2026-12-10 22:48:26
+Barock,6,2,Cat + meow,49,False,6,BY BY BX,False,different,2976,True,False,2026-12-10 22:48:32
+Barock,6,2,Cat + meow,50,False,7,BY BY AY,False,same,10486,False,False,2026-12-10 22:48:46
+Barock,6,2,Cat + meow,51,False,5,BY BY BY,True,different,2970,False,False,2026-12-10 22:48:52
+Barock,6,2,Cat + meow,52,False,5,BY BY BY,True,same,4970,True,False,2026-12-10 22:49:00
+Barock,6,2,Cat + meow,53,False,5,BY BY BY,True,same,2971,True,False,2026-12-10 22:49:06
+Barock,6,2,Cat + meow,54,False,14,BY BY OO,False,different,1971,True,False,2026-12-10 22:49:11
+Barock,6,2,Cat + meow,55,False,6,BY BY BX,False,different,2969,True,False,2026-12-10 22:49:17
+Barock,6,2,Cat + meow,56,False,5,BY BY BY,True,same,6975,True,False,2026-12-10 22:49:27
+Barock,6,2,Cat + meow,57,False,5,BY BY BY,True,different,2986,False,False,2026-12-10 22:49:33
+Barock,6,2,Cat + meow,58,False,5,BY BY BY,True,same,2962,True,False,2026-12-10 22:49:39
+Barock,6,2,Cat + meow,59,False,5,BY BY BY,True,same,1957,True,False,2026-12-10 22:49:44
+Barock,6,2,Cat + meow,60,False,5,BY BY BY,True,different,9260,False,False,2026-12-10 22:49:57
+Barock,6,2,Cat + meow,61,False,5,BY BY BY,True,same,2951,True,False,2026-12-10 22:50:03
+Barock,6,2,Cat + meow,62,False,5,BY BY BY,True,different,2972,False,False,2026-12-10 22:50:09
+Barock,6,2,Cat + meow,63,False,8,BY BY AX,False,different,5970,True,False,2026-12-10 22:50:18
+Barock,6,2,Cat + meow,64,False,5,BY BY BY,True,same,1964,True,False,2026-12-10 22:50:23
+Barock,6,2,Cat + meow,65,False,14,BY BY OO,False,same,2954,False,False,2026-12-10 22:50:29
+Barock,6,2,Cat + meow,66,False,5,BY BY BY,True,different,3170,False,False,2026-12-10 22:50:35
+Barock,6,2,Cat + meow,67,False,12,BY BY BO,False,same,4965,False,False,2026-12-10 22:50:43
+Barock,6,2,Cat + meow,68,False,5,BY BY BY,True,different,2971,False,False,2026-12-10 22:50:49
+Barock,6,2,Cat + meow,69,False,5,BY BY BY,True,different,1966,False,False,2026-12-10 22:50:54
+Barock,6,2,Cat + meow,70,False,13,BY BY OY,False,same,9168,False,False,2026-12-10 22:51:06
+Barock,6,2,Cat + meow,71,False,5,BY BY BY,True,same,2967,True,False,2026-12-10 22:51:12
+Barock,6,2,Cat + meow,72,False,12,BY BY BO,False,different,4964,True,False,2026-12-10 22:51:20
+Barock,6,2,Cat + meow,73,False,5,BY BY BY,True,same,2944,True,False,2026-12-10 22:51:26
+Barock,6,2,Cat + meow,74,False,5,BY BY BY,True,different,1963,False,False,2026-12-10 22:51:31
+Barock,6,2,Cat + meow,75,False,5,BY BY BY,True,different,2944,False,False,2026-12-10 22:51:37
+Barock,6,2,Cat + meow,76,False,5,BY BY BY,True,same,2977,True,False,2026-12-10 22:51:43
+Barock,6,2,Cat + meow,77,False,5,BY BY BY,True,same,5949,True,False,2026-12-10 22:51:52
+Barock,6,2,Cat + meow,78,False,6,BY BY BX,False,different,2956,True,False,2026-12-10 22:51:58
+Barock,6,2,Cat + meow,79,False,5,BY BY BY,True,same,1973,True,False,2026-12-10 22:52:03
+Barock,6,2,Cat + meow,80,False,5,BY BY BY,True,different,9235,False,False,2026-12-10 22:52:16
+Barock,6,2,Cat + meow,81,False,7,BY BY AY,False,different,2969,True,False,2026-12-10 22:52:22
+Barock,6,2,Cat + meow,82,False,6,BY BY BX,False,same,2969,False,False,2026-12-10 22:52:28
+Barock,6,2,Cat + meow,83,False,5,BY BY BY,True,same,4974,True,False,2026-12-10 22:52:36
+Barock,6,2,Cat + meow,84,False,7,BY BY AY,False,different,1971,True,False,2026-12-10 22:52:41
+Barock,6,2,Cat + meow,85,False,8,BY BY AX,False,same,2973,False,False,2026-12-10 22:52:47
+Barock,6,2,Cat + meow,86,False,5,BY BY BY,True,different,6974,False,False,2026-12-10 22:52:57
+Barock,6,2,Cat + meow,87,False,6,BY BY BX,False,different,2963,True,False,2026-12-10 22:53:03
+Barock,6,2,Cat + meow,88,False,5,BY BY BY,True,same,2963,True,False,2026-12-10 22:53:09
+Barock,6,2,Cat + meow,89,False,5,BY BY BY,True,different,1957,False,False,2026-12-10 22:53:14
+Barock,6,2,Cat + meow,90,False,5,BY BY BY,True,same,9594,True,False,2026-12-10 22:53:27
+Barock,6,2,Cat + meow,91,False,13,BY BY OY,False,different,2962,True,False,2026-12-10 22:53:33
+Barock,6,2,Cat + meow,92,False,14,BY BY OO,False,different,4967,True,False,2026-12-10 22:53:41
+Barock,6,2,Cat + meow,93,False,5,BY BY BY,True,same,2956,True,False,2026-12-10 22:53:47
+Barock,6,2,Cat + meow,94,False,5,BY BY BY,True,same,1978,True,False,2026-12-10 22:53:52
+Barock,6,2,Cat + meow,95,False,5,BY BY BY,True,different,2956,False,False,2026-12-10 22:53:58
+Barock,6,2,Cat + meow,96,False,5,BY BY BY,True,same,5978,True,False,2026-12-10 22:54:07
+Barock,6,2,Cat + meow,97,False,5,BY BY BY,True,different,2960,False,False,2026-12-10 22:54:13
+Barock,6,2,Cat + meow,98,False,5,BY BY BY,True,different,2978,False,False,2026-12-10 22:54:19
+Barock,6,2,Cat + meow,99,False,5,BY BY BY,True,same,1950,True,False,2026-12-10 22:54:24
+Barock,6,2,Cat + meow,100,False,5,BY BY BY,True,different,9934,False,False,2026-12-10 22:54:37
+Barock,6,2,Cat + meow,101,False,5,BY BY BY,True,same,2972,True,False,2026-12-10 22:54:43
+Barock,6,2,Cat + meow,102,False,5,BY BY BY,True,same,2982,True,False,2026-12-10 22:54:49
+Barock,6,2,Cat + meow,103,False,5,BY BY BY,True,different,5973,False,False,2026-12-10 22:54:58
+Barock,6,2,Cat + meow,104,False,5,BY BY BY,True,different,1971,False,False,2026-12-10 22:55:03
+Barock,6,2,Cat + meow,105,False,5,BY BY BY,True,same,2983,True,False,2026-12-10 22:55:09
+Barock,6,2,Cat + meow,106,False,12,BY BY BO,False,different,4964,True,False,2026-12-10 22:55:17
+Barock,6,2,Cat + meow,107,False,5,BY BY BY,True,same,2963,True,False,2026-12-10 22:55:23
+Barock,6,2,Cat + meow,108,False,6,BY BY BX,False,different,2972,True,False,2026-12-10 22:55:29
+Barock,6,2,Cat + meow,109,False,5,BY BY BY,True,same,1957,True,False,2026-12-10 22:55:34
+Barock,6,2,Cat + meow,110,False,14,BY BY OO,False,different,9336,True,False,2026-12-10 22:55:47
+Barock,6,2,Cat + meow,111,False,5,BY BY BY,True,different,2965,False,False,2026-12-10 22:55:53
+Barock,6,2,Cat + meow,112,False,5,BY BY BY,True,same,2952,True,False,2026-12-10 22:55:59
+Barock,6,2,Cat + meow,113,False,5,BY BY BY,True,same,1955,True,False,2026-12-10 22:56:04
+Barock,6,2,Cat + meow,114,False,13,BY BY OY,False,different,4970,True,False,2026-12-10 22:56:12
+Barock,6,2,Cat + meow,115,False,5,BY BY BY,True,same,2961,True,False,2026-12-10 22:56:18
+Barock,6,2,Cat + meow,116,False,8,BY BY AX,False,different,5980,True,False,2026-12-10 22:56:27
+Barock,6,2,Cat + meow,117,False,5,BY BY BY,True,same,2948,True,False,2026-12-10 22:56:33
+Barock,6,2,Cat + meow,118,False,8,BY BY AX,False,different,1965,True,False,2026-12-10 22:56:38
+Barock,6,2,Cat + meow,119,False,7,BY BY AY,False,different,2955,True,False,2026-12-10 22:56:44
+Barock,6,2,Cat + meow,120,False,5,BY BY BY,True,same,9378,True,False,2026-12-10 22:56:56
+Barock,6,2,Cat + meow,121,False,7,BY BY AY,False,different,2971,True,False,2026-12-10 22:57:02
+Barock,6,2,Cat + meow,122,False,5,BY BY BY,True,same,4963,True,False,2026-12-10 22:57:10
+Barock,6,2,Cat + meow,123,False,5,BY BY BY,True,different,2970,False,False,2026-12-10 22:57:16
+Barock,6,2,Cat + meow,124,False,5,BY BY BY,True,different,1983,False,False,2026-12-10 22:57:21
+Barock,6,2,Cat + meow,125,False,5,BY BY BY,True,same,2964,True,False,2026-12-10 22:57:27
+Barock,6,2,Cat + meow,126,False,8,BY BY AX,False,same,6965,False,False,2026-12-10 22:57:37
+Barock,6,2,Cat + meow,127,False,5,BY BY BY,True,different,2972,False,False,2026-12-10 22:57:43
+Barock,6,2,Cat + meow,128,False,5,BY BY BY,True,same,2981,True,False,2026-12-10 22:57:50
+Barock,6,2,Cat + meow,129,False,5,BY BY BY,True,different,1964,False,False,2026-12-10 22:57:55
+Barock,6,2,Cat + meow,130,False,5,BY BY BY,True,same,9214,True,False,2026-12-10 22:58:07
+Barock,6,2,Cat + meow,131,False,12,BY BY BO,False,same,2968,False,False,2026-12-10 22:58:13
+Barock,6,2,Cat + meow,132,False,6,BY BY BX,False,different,2969,True,False,2026-12-10 22:58:19
+Barock,6,2,Cat + meow,133,False,13,BY BY OY,False,different,4987,True,False,2026-12-10 22:58:27
+Barock,6,2,Cat + meow,134,False,5,BY BY BY,True,same,1968,True,False,2026-12-10 22:58:32
+Barock,6,2,Cat + meow,135,False,5,BY BY BY,True,different,2959,False,False,2026-12-10 22:58:38
+Barock,6,2,Cat + meow,136,False,8,BY BY AX,False,same,2953,False,False,2026-12-10 22:58:44
+Barock,6,2,Cat + meow,137,False,5,BY BY BY,True,different,5967,False,False,2026-12-10 22:58:53
+Barock,6,2,Cat + meow,138,False,5,BY BY BY,True,different,2971,False,False,2026-12-10 22:58:59
+Barock,6,2,Cat + meow,139,False,12,BY BY BO,False,same,1974,False,False,2026-12-10 22:59:04
+Barock,6,2,Cat + meow,140,False,5,BY BY BY,True,different,9329,False,False,2026-12-10 22:59:17
+Barock,6,2,Cat + meow,141,False,5,BY BY BY,True,same,2965,True,False,2026-12-10 22:59:23
+Barock,6,2,Cat + meow,142,False,7,BY BY AY,False,same,2953,False,False,2026-12-10 22:59:29
+Barock,6,2,Cat + meow,143,False,5,BY BY BY,True,different,4970,False,False,2026-12-10 22:59:37
+Barock,6,2,Cat + meow,144,False,5,BY BY BY,True,different,1967,False,False,2026-12-10 22:59:42
+Barock,6,2,Cat + meow,145,False,5,BY BY BY,True,same,2955,True,False,2026-12-10 22:59:48
+Barock,6,2,Cat + meow,146,False,5,BY BY BY,True,different,6968,False,False,2026-12-10 22:59:58
+Barock,6,2,Cat + meow,147,False,7,BY BY AY,False,same,2970,False,False,2026-12-10 23:00:04
+Barock,6,2,Cat + meow,148,False,5,BY BY BY,True,different,2961,False,False,2026-12-10 23:00:10
+Barock,6,2,Cat + meow,149,False,5,BY BY BY,True,different,1967,False,False,2026-12-10 23:00:15
+Barock,6,2,Cat + meow,150,False,5,BY BY BY,True,same,9799,True,False,2026-12-10 23:00:28
+Barock,6,2,Cat + meow,151,False,5,BY BY BY,True,different,2964,False,False,2026-12-10 23:00:34
+Barock,6,2,Cat + meow,152,False,5,BY BY BY,True,same,5103,True,False,2026-12-10 23:00:42
+Barock,6,2,Cat + meow,153,False,5,BY BY BY,True,same,2965,True,False,2026-12-10 23:00:48
+Barock,6,2,Cat + meow,154,False,5,BY BY BY,True,different,1982,False,False,2026-12-10 23:00:53
+Barock,6,2,Cat + meow,155,False,14,BY BY OO,False,different,2955,True,False,2026-12-10 23:00:59
+Barock,6,2,Cat + meow,156,False,5,BY BY BY,True,same,5967,True,False,2026-12-10 23:01:08
+Barock,6,2,Cat + meow,157,False,5,BY BY BY,True,different,2971,False,False,2026-12-10 23:01:14
+Barock,6,2,Cat + meow,158,False,7,BY BY AY,False,same,2965,False,False,2026-12-10 23:01:20
+Barock,6,2,Cat + meow,159,False,13,BY BY OY,False,same,1954,False,False,2026-12-10 23:01:25
+Barock,6,2,Cat + meow,160,False,8,BY BY AX,False,different,9782,True,False,2026-12-10 23:01:38
+Barock,6,2,Cat + meow,161,False,5,BY BY BY,True,same,2963,True,False,2026-12-10 23:01:44
+Barock,6,2,Cat + meow,162,False,5,BY BY BY,True,different,2954,False,False,2026-12-10 23:01:50
+Barock,6,2,Cat + meow,163,False,5,BY BY BY,True,different,4968,False,False,2026-12-10 23:01:58
+Barock,6,2,Cat + meow,164,False,5,BY BY BY,True,same,1978,True,False,2026-12-10 23:02:03
+Barock,6,2,Cat + meow,165,False,7,BY BY AY,False,same,2955,False,False,2026-12-10 23:02:09
+Barock,6,2,Cat + meow,166,False,5,BY BY BY,True,different,2965,False,False,2026-12-10 23:02:15
+Barock,6,2,Cat + meow,167,False,8,BY BY AX,False,same,6965,False,False,2026-12-10 23:02:25
+Barock,6,2,Cat + meow,168,False,5,BY BY BY,True,different,2957,False,False,2026-12-10 23:02:31
+Barock,6,2,Cat + meow,169,False,12,BY BY BO,False,different,1962,True,False,2026-12-10 23:02:36
+Barock,6,2,Cat + meow,170,False,5,BY BY BY,True,same,9307,True,False,2026-12-10 23:02:48
+Barock,6,2,Cat + meow,171,False,13,BY BY OY,False,different,2980,True,False,2026-12-10 23:02:55
+Barock,6,2,Cat + meow,172,False,6,BY BY BX,False,same,2948,False,False,2026-12-10 23:03:01
+Barock,6,2,Cat + meow,173,False,5,BY BY BY,True,same,5977,True,False,2026-12-10 23:03:10
+Barock,6,2,Cat + meow,174,False,5,BY BY BY,True,different,1955,False,False,2026-12-10 23:03:15
+Barock,6,2,Cat + meow,175,False,5,BY BY BY,True,different,2950,False,False,2026-12-10 23:03:21
+Barock,6,2,Cat + meow,176,False,5,BY BY BY,True,same,4965,True,False,2026-12-10 23:03:29
+Barock,6,2,Cat + meow,177,False,5,BY BY BY,True,different,2959,False,False,2026-12-10 23:03:35
+Barock,6,2,Cat + meow,178,False,14,BY BY OO,False,same,2952,False,False,2026-12-10 23:03:41
+Barock,6,2,Cat + meow,179,False,13,BY BY OY,False,different,1967,True,False,2026-12-10 23:03:46
+Barock,6,2,Cat + meow,180,False,5,BY BY BY,True,different,9252,False,False,2026-12-10 23:03:58
+Barock,6,2,Cat + meow,181,False,13,BY BY OY,False,same,2956,False,False,2026-12-10 23:04:04
+Barock,6,2,Cat + meow,182,False,5,BY BY BY,True,same,4968,True,False,2026-12-10 23:04:12
+Barock,6,2,Cat + meow,183,False,5,BY BY BY,True,different,2956,False,False,2026-12-10 23:04:18
+Barock,6,2,Cat + meow,184,False,14,BY BY OO,False,different,1966,True,False,2026-12-10 23:04:23
+Barock,6,2,Cat + meow,185,False,5,BY BY BY,True,same,2969,True,False,2026-12-10 23:04:29
+Barock,6,2,Cat + meow,186,False,5,BY BY BY,True,different,5955,False,False,2026-12-10 23:04:38
+Barock,6,2,Cat + meow,187,False,12,BY BY BO,False,same,2976,False,False,2026-12-10 23:04:44
+Barock,6,2,Cat + meow,188,False,14,BY BY OO,False,same,2976,False,False,2026-12-10 23:04:50
+Barock,6,2,Cat + meow,189,False,5,BY BY BY,True,different,1967,False,False,2026-12-10 23:04:55
+Barock,6,2,Cat + meow,190,False,5,BY BY BY,True,same,9695,True,False,2026-12-10 23:05:08
+Barock,6,2,Cat + meow,191,False,5,BY BY BY,True,different,2964,False,False,2026-12-10 23:05:14
+Barock,6,2,Cat + meow,192,False,5,BY BY BY,True,different,2952,False,False,2026-12-10 23:05:20
+Barock,6,2,Cat + meow,193,False,6,BY BY BX,False,same,4969,False,False,2026-12-10 23:05:28
+Barock,6,2,Cat + meow,194,False,5,BY BY BY,True,same,1999,True,False,2026-12-10 23:05:33
+Barock,6,2,Cat + meow,195,False,5,BY BY BY,True,different,2968,False,False,2026-12-10 23:05:39
+Barock,6,2,Cat + meow,196,False,5,BY BY BY,True,same,6144,True,False,2026-12-10 23:05:48
+Barock,6,2,Cat + meow,197,False,8,BY BY AX,False,different,2956,True,False,2026-12-10 23:05:54
+Barock,6,2,Cat + meow,198,False,13,BY BY OY,False,different,2964,True,False,2026-12-10 23:06:01
+Barock,6,2,Cat + meow,199,False,5,BY BY BY,True,same,1969,True,False,2026-12-10 23:06:06
+Barock,6,2,Cat + meow,200,False,5,BY BY BY,True,different,3962,False,False,2026-12-10 23:06:13
