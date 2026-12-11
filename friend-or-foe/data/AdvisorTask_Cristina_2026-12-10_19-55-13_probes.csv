@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+Cristina,2026-12-10,practice,volatile,practice,40,18,50.0,20.0,20,10,2026-12-10T19:56:33
+Cristina,2026-12-10,1,stable,friend,46,50,80.0,0.0,55,10,2026-12-10T19:58:54
+Cristina,2026-12-10,2,volatile,foe,19,72,20.0,80.0,55,10,2026-12-10T20:01:05
+Cristina,2026-12-10,3,stable,friend,39,86,80.0,80.0,55,10,2026-12-10T20:03:19
+Cristina,2026-12-10,4,stable,foe,42,45,20.0,80.0,55,10,2026-12-10T20:05:34
+Cristina,2026-12-10,5,volatile,friend,64,44,80.0,20.0,55,10,2026-12-10T20:08:01
+Cristina,2026-12-10,6,volatile,foe,40,37,20.0,90.0,55,10,2026-12-10T20:10:37
+Cristina,2026-12-10,7,volatile,friend,64,29,80.0,30.0,55,10,2026-12-10T20:13:01
+Cristina,2026-12-10,8,stable,foe,41,36,20.0,90.0,55,10,2026-12-10T20:15:22
