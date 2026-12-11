@@ -1,0 +1,665 @@
+participant,block_order,block,block_name,trial,habituation,condition,sequence,standard,response,rt_ms_from_stim3,correct,focus_lost,date
+GEHO,1,2,Cat + meow,1,True,5,BY BY BY,True,same,622,True,False,2026-12-10 21:16:36
+GEHO,1,2,Cat + meow,2,True,5,BY BY BY,True,same,569,True,False,2026-12-10 21:16:39
+GEHO,1,2,Cat + meow,3,True,5,BY BY BY,True,same,748,True,False,2026-12-10 21:16:43
+GEHO,1,2,Cat + meow,4,True,5,BY BY BY,True,same,652,True,False,2026-12-10 21:16:47
+GEHO,1,2,Cat + meow,5,True,5,BY BY BY,True,same,611,True,False,2026-12-10 21:16:51
+GEHO,1,2,Cat + meow,6,True,5,BY BY BY,True,same,655,True,False,2026-12-10 21:16:54
+GEHO,1,2,Cat + meow,7,True,5,BY BY BY,True,same,604,True,False,2026-12-10 21:16:58
+GEHO,1,2,Cat + meow,8,True,5,BY BY BY,True,same,1003,True,False,2026-12-10 21:17:02
+GEHO,1,2,Cat + meow,9,True,5,BY BY BY,True,same,645,True,False,2026-12-10 21:17:06
+GEHO,1,2,Cat + meow,10,True,5,BY BY BY,True,same,2145,True,False,2026-12-10 21:17:11
+GEHO,1,2,Cat + meow,11,True,5,BY BY BY,True,same,947,True,False,2026-12-10 21:17:15
+GEHO,1,2,Cat + meow,12,True,5,BY BY BY,True,same,949,True,False,2026-12-10 21:17:19
+GEHO,1,2,Cat + meow,13,True,5,BY BY BY,True,same,677,True,False,2026-12-10 21:17:23
+GEHO,1,2,Cat + meow,14,True,5,BY BY BY,True,same,660,True,False,2026-12-10 21:17:26
+GEHO,1,2,Cat + meow,15,True,5,BY BY BY,True,same,1312,True,False,2026-12-10 21:17:31
+GEHO,1,2,Cat + meow,16,True,5,BY BY BY,True,same,610,True,False,2026-12-10 21:17:35
+GEHO,1,2,Cat + meow,17,True,5,BY BY BY,True,same,652,True,False,2026-12-10 21:17:38
+GEHO,1,2,Cat + meow,18,True,5,BY BY BY,True,same,644,True,False,2026-12-10 21:17:42
+GEHO,1,2,Cat + meow,19,True,5,BY BY BY,True,same,713,True,False,2026-12-10 21:17:46
+GEHO,1,2,Cat + meow,20,True,5,BY BY BY,True,same,598,True,False,2026-12-10 21:17:49
+GEHO,1,2,Cat + meow,21,False,6,BY BY BX,False,different,1530,True,False,2026-12-10 21:17:54
+GEHO,1,2,Cat + meow,22,False,5,BY BY BY,True,same,994,True,False,2026-12-10 21:17:58
+GEHO,1,2,Cat + meow,23,False,5,BY BY BY,True,different,1293,False,False,2026-12-10 21:18:02
+GEHO,1,2,Cat + meow,24,False,5,BY BY BY,True,same,634,True,False,2026-12-10 21:18:06
+GEHO,1,2,Cat + meow,25,False,5,BY BY BY,True,same,1449,True,False,2026-12-10 21:18:11
+GEHO,1,2,Cat + meow,26,False,5,BY BY BY,True,same,816,True,False,2026-12-10 21:18:15
+GEHO,1,2,Cat + meow,27,False,5,BY BY BY,True,same,594,True,False,2026-12-10 21:18:18
+GEHO,1,2,Cat + meow,28,False,14,BY BY OO,False,different,979,True,False,2026-12-10 21:18:22
+GEHO,1,2,Cat + meow,29,False,14,BY BY OO,False,different,568,True,False,2026-12-10 21:18:26
+GEHO,1,2,Cat + meow,30,False,5,BY BY BY,True,same,643,True,False,2026-12-10 21:18:30
+GEHO,1,2,Cat + meow,31,False,5,BY BY BY,True,same,844,True,False,2026-12-10 21:18:34
+GEHO,1,2,Cat + meow,32,False,5,BY BY BY,True,same,937,True,False,2026-12-10 21:18:38
+GEHO,1,2,Cat + meow,33,False,5,BY BY BY,True,same,604,True,False,2026-12-10 21:18:41
+GEHO,1,2,Cat + meow,34,False,5,BY BY BY,True,same,689,True,False,2026-12-10 21:18:45
+GEHO,1,2,Cat + meow,35,False,5,BY BY BY,True,same,554,True,False,2026-12-10 21:18:49
+GEHO,1,2,Cat + meow,36,False,13,BY BY OY,False,different,1210,True,False,2026-12-10 21:18:53
+GEHO,1,2,Cat + meow,37,False,14,BY BY OO,False,different,526,True,False,2026-12-10 21:18:56
+GEHO,1,2,Cat + meow,38,False,5,BY BY BY,True,same,687,True,False,2026-12-10 21:19:00
+GEHO,1,2,Cat + meow,39,False,5,BY BY BY,True,same,1316,True,False,2026-12-10 21:19:05
+GEHO,1,2,Cat + meow,40,False,5,BY BY BY,True,same,5712,True,False,2026-12-10 21:19:13
+GEHO,1,2,Cat + meow,41,False,5,BY BY BY,True,same,1344,True,False,2026-12-10 21:19:18
+GEHO,1,2,Cat + meow,42,False,5,BY BY BY,True,same,482,True,False,2026-12-10 21:19:21
+GEHO,1,2,Cat + meow,43,False,5,BY BY BY,True,same,610,True,False,2026-12-10 21:19:25
+GEHO,1,2,Cat + meow,44,False,5,BY BY BY,True,same,861,True,False,2026-12-10 21:19:29
+GEHO,1,2,Cat + meow,45,False,5,BY BY BY,True,same,609,True,False,2026-12-10 21:19:33
+GEHO,1,2,Cat + meow,46,False,5,BY BY BY,True,same,552,True,False,2026-12-10 21:19:36
+GEHO,1,2,Cat + meow,47,False,5,BY BY BY,True,same,594,True,False,2026-12-10 21:19:40
+GEHO,1,2,Cat + meow,48,False,7,BY BY AY,False,different,948,True,False,2026-12-10 21:19:44
+GEHO,1,2,Cat + meow,49,False,5,BY BY BY,True,same,620,True,False,2026-12-10 21:19:48
+GEHO,1,2,Cat + meow,50,False,5,BY BY BY,True,same,677,True,False,2026-12-10 21:19:51
+GEHO,1,2,Cat + meow,51,False,5,BY BY BY,True,same,2577,True,False,2026-12-10 21:19:57
+GEHO,1,2,Cat + meow,52,False,6,BY BY BX,False,different,810,True,False,2026-12-10 21:20:01
+GEHO,1,2,Cat + meow,53,False,12,BY BY BO,False,different,2130,True,False,2026-12-10 21:20:06
+GEHO,1,2,Cat + meow,54,False,12,BY BY BO,False,different,1228,True,False,2026-12-10 21:20:10
+GEHO,1,2,Cat + meow,55,False,8,BY BY AX,False,different,1061,True,False,2026-12-10 21:20:14
+GEHO,1,2,Cat + meow,56,False,14,BY BY OO,False,different,860,True,False,2026-12-10 21:20:18
+GEHO,1,2,Cat + meow,57,False,5,BY BY BY,True,same,798,True,False,2026-12-10 21:20:22
+GEHO,1,2,Cat + meow,58,False,8,BY BY AX,False,different,732,True,False,2026-12-10 21:20:26
+GEHO,1,2,Cat + meow,59,False,14,BY BY OO,False,different,804,True,False,2026-12-10 21:20:30
+GEHO,1,2,Cat + meow,60,False,5,BY BY BY,True,same,676,True,False,2026-12-10 21:20:34
+GEHO,1,2,Cat + meow,61,False,8,BY BY AX,False,different,645,True,False,2026-12-10 21:20:37
+GEHO,1,2,Cat + meow,62,False,13,BY BY OY,False,different,764,True,False,2026-12-10 21:20:41
+GEHO,1,2,Cat + meow,63,False,5,BY BY BY,True,same,1184,True,False,2026-12-10 21:20:45
+GEHO,1,2,Cat + meow,64,False,7,BY BY AY,False,different,1126,True,False,2026-12-10 21:20:50
+GEHO,1,2,Cat + meow,65,False,5,BY BY BY,True,same,1112,True,False,2026-12-10 21:20:54
+GEHO,1,2,Cat + meow,66,False,5,BY BY BY,True,same,1311,True,False,2026-12-10 21:20:58
+GEHO,1,2,Cat + meow,67,False,5,BY BY BY,True,same,1085,True,False,2026-12-10 21:21:02
+GEHO,1,2,Cat + meow,68,False,5,BY BY BY,True,same,826,True,False,2026-12-10 21:21:06
+GEHO,1,2,Cat + meow,69,False,5,BY BY BY,True,same,791,True,False,2026-12-10 21:21:10
+GEHO,1,2,Cat + meow,70,False,13,BY BY OY,False,different,4461,True,False,2026-12-10 21:21:18
+GEHO,1,2,Cat + meow,71,False,13,BY BY OY,False,same,1547,False,False,2026-12-10 21:21:22
+GEHO,1,2,Cat + meow,72,False,5,BY BY BY,True,same,1061,True,False,2026-12-10 21:21:26
+GEHO,1,2,Cat + meow,73,False,12,BY BY BO,False,different,1296,True,False,2026-12-10 21:21:31
+GEHO,1,2,Cat + meow,74,False,5,BY BY BY,True,same,1279,True,False,2026-12-10 21:21:35
+GEHO,1,2,Cat + meow,75,False,14,BY BY OO,False,different,1305,True,False,2026-12-10 21:21:39
+GEHO,1,2,Cat + meow,76,False,13,BY BY OY,False,different,894,True,False,2026-12-10 21:21:43
+GEHO,1,2,Cat + meow,77,False,6,BY BY BX,False,different,813,True,False,2026-12-10 21:21:47
+GEHO,1,2,Cat + meow,78,False,5,BY BY BY,True,same,677,True,False,2026-12-10 21:21:51
+GEHO,1,2,Cat + meow,79,False,5,BY BY BY,True,same,627,True,False,2026-12-10 21:21:55
+GEHO,1,2,Cat + meow,80,False,5,BY BY BY,True,same,629,True,False,2026-12-10 21:21:58
+GEHO,1,2,Cat + meow,81,False,6,BY BY BX,False,different,426,True,False,2026-12-10 21:22:02
+GEHO,1,2,Cat + meow,82,False,5,BY BY BY,True,same,683,True,False,2026-12-10 21:22:06
+GEHO,1,2,Cat + meow,83,False,5,BY BY BY,True,same,593,True,False,2026-12-10 21:22:09
+GEHO,1,2,Cat + meow,84,False,5,BY BY BY,True,same,488,True,False,2026-12-10 21:22:13
+GEHO,1,2,Cat + meow,85,False,5,BY BY BY,True,same,702,True,False,2026-12-10 21:22:17
+GEHO,1,2,Cat + meow,86,False,5,BY BY BY,True,same,582,True,False,2026-12-10 21:22:20
+GEHO,1,2,Cat + meow,87,False,5,BY BY BY,True,same,476,True,False,2026-12-10 21:22:24
+GEHO,1,2,Cat + meow,88,False,8,BY BY AX,False,different,670,True,False,2026-12-10 21:22:27
+GEHO,1,2,Cat + meow,89,False,5,BY BY BY,True,same,703,True,False,2026-12-10 21:22:31
+GEHO,1,2,Cat + meow,90,False,5,BY BY BY,True,same,2602,True,False,2026-12-10 21:22:37
+GEHO,1,2,Cat + meow,91,False,14,BY BY OO,False,different,833,True,False,2026-12-10 21:22:41
+GEHO,1,2,Cat + meow,92,False,5,BY BY BY,True,same,2760,True,False,2026-12-10 21:22:47
+GEHO,1,2,Cat + meow,93,False,5,BY BY BY,True,same,1180,True,False,2026-12-10 21:22:51
+GEHO,1,2,Cat + meow,94,False,12,BY BY BO,False,different,510,True,False,2026-12-10 21:22:54
+GEHO,1,2,Cat + meow,95,False,5,BY BY BY,True,same,649,True,False,2026-12-10 21:22:58
+GEHO,1,2,Cat + meow,96,False,5,BY BY BY,True,same,577,True,False,2026-12-10 21:23:02
+GEHO,1,2,Cat + meow,97,False,5,BY BY BY,True,same,543,True,False,2026-12-10 21:23:05
+GEHO,1,2,Cat + meow,98,False,5,BY BY BY,True,same,966,True,False,2026-12-10 21:23:09
+GEHO,1,2,Cat + meow,99,False,5,BY BY BY,True,same,1046,True,False,2026-12-10 21:23:14
+GEHO,1,2,Cat + meow,100,False,5,BY BY BY,True,same,449,True,False,2026-12-10 21:23:17
+GEHO,1,2,Cat + meow,101,False,12,BY BY BO,False,different,862,True,False,2026-12-10 21:23:21
+GEHO,1,2,Cat + meow,102,False,5,BY BY BY,True,same,594,True,False,2026-12-10 21:23:25
+GEHO,1,2,Cat + meow,103,False,5,BY BY BY,True,same,370,True,False,2026-12-10 21:23:28
+GEHO,1,2,Cat + meow,104,False,12,BY BY BO,False,different,566,True,False,2026-12-10 21:23:32
+GEHO,1,2,Cat + meow,105,False,5,BY BY BY,True,same,660,True,False,2026-12-10 21:23:35
+GEHO,1,2,Cat + meow,106,False,12,BY BY BO,False,different,400,True,False,2026-12-10 21:23:39
+GEHO,1,2,Cat + meow,107,False,5,BY BY BY,True,same,1078,True,False,2026-12-10 21:23:43
+GEHO,1,2,Cat + meow,108,False,5,BY BY BY,True,same,1385,True,False,2026-12-10 21:23:48
+GEHO,1,2,Cat + meow,109,False,5,BY BY BY,True,same,714,True,False,2026-12-10 21:23:51
+GEHO,1,2,Cat + meow,110,False,7,BY BY AY,False,different,2546,True,False,2026-12-10 21:23:57
+GEHO,1,2,Cat + meow,111,False,6,BY BY BX,False,different,1384,True,False,2026-12-10 21:24:01
+GEHO,1,2,Cat + meow,112,False,13,BY BY OY,False,different,700,True,False,2026-12-10 21:24:05
+GEHO,1,2,Cat + meow,113,False,5,BY BY BY,True,same,493,True,False,2026-12-10 21:24:09
+GEHO,1,2,Cat + meow,114,False,5,BY BY BY,True,same,2518,True,False,2026-12-10 21:24:14
+GEHO,1,2,Cat + meow,115,False,5,BY BY BY,True,same,627,True,False,2026-12-10 21:24:18
+GEHO,1,2,Cat + meow,116,False,6,BY BY BX,False,different,1151,True,False,2026-12-10 21:24:22
+GEHO,1,2,Cat + meow,117,False,5,BY BY BY,True,same,650,True,False,2026-12-10 21:24:26
+GEHO,1,2,Cat + meow,118,False,12,BY BY BO,False,different,894,True,False,2026-12-10 21:24:30
+GEHO,1,2,Cat + meow,119,False,5,BY BY BY,True,same,364,True,False,2026-12-10 21:24:33
+GEHO,1,2,Cat + meow,120,False,5,BY BY BY,True,same,570,True,False,2026-12-10 21:24:37
+GEHO,1,2,Cat + meow,121,False,5,BY BY BY,True,same,1301,True,False,2026-12-10 21:24:41
+GEHO,1,2,Cat + meow,122,False,5,BY BY BY,True,same,659,True,False,2026-12-10 21:24:45
+GEHO,1,2,Cat + meow,123,False,5,BY BY BY,True,same,311,True,False,2026-12-10 21:24:48
+GEHO,1,2,Cat + meow,124,False,5,BY BY BY,True,same,3797,True,False,2026-12-10 21:24:55
+GEHO,1,2,Cat + meow,125,False,14,BY BY OO,False,different,830,True,False,2026-12-10 21:24:59
+GEHO,1,2,Cat + meow,126,False,8,BY BY AX,False,different,910,True,False,2026-12-10 21:25:03
+GEHO,1,2,Cat + meow,127,False,8,BY BY AX,False,same,792,False,False,2026-12-10 21:25:07
+GEHO,1,2,Cat + meow,128,False,5,BY BY BY,True,same,1425,True,False,2026-12-10 21:25:12
+GEHO,1,2,Cat + meow,129,False,5,BY BY BY,True,same,1571,True,False,2026-12-10 21:25:16
+GEHO,1,2,Cat + meow,130,False,5,BY BY BY,True,same,400,True,False,2026-12-10 21:25:20
+GEHO,1,2,Cat + meow,131,False,5,BY BY BY,True,same,479,True,False,2026-12-10 21:25:23
+GEHO,1,2,Cat + meow,132,False,12,BY BY BO,False,same,328,False,False,2026-12-10 21:25:27
+GEHO,1,2,Cat + meow,133,False,5,BY BY BY,True,different,730,False,False,2026-12-10 21:25:30
+GEHO,1,2,Cat + meow,134,False,5,BY BY BY,True,same,1435,True,False,2026-12-10 21:25:35
+GEHO,1,2,Cat + meow,135,False,8,BY BY AX,False,different,1618,True,False,2026-12-10 21:25:40
+GEHO,1,2,Cat + meow,136,False,14,BY BY OO,False,different,848,True,False,2026-12-10 21:25:43
+GEHO,1,2,Cat + meow,137,False,5,BY BY BY,True,different,261,False,False,2026-12-10 21:25:47
+GEHO,1,2,Cat + meow,138,False,13,BY BY OY,False,different,985,True,False,2026-12-10 21:25:51
+GEHO,1,2,Cat + meow,139,False,5,BY BY BY,True,same,1184,True,False,2026-12-10 21:25:55
+GEHO,1,2,Cat + meow,140,False,5,BY BY BY,True,same,695,True,False,2026-12-10 21:25:59
+GEHO,1,2,Cat + meow,141,False,5,BY BY BY,True,same,560,True,False,2026-12-10 21:26:02
+GEHO,1,2,Cat + meow,142,False,5,BY BY BY,True,same,659,True,False,2026-12-10 21:26:06
+GEHO,1,2,Cat + meow,143,False,6,BY BY BX,False,different,811,True,False,2026-12-10 21:26:10
+GEHO,1,2,Cat + meow,144,False,5,BY BY BY,True,same,954,True,False,2026-12-10 21:26:14
+GEHO,1,2,Cat + meow,145,False,5,BY BY BY,True,same,1527,True,False,2026-12-10 21:26:19
+GEHO,1,2,Cat + meow,146,False,5,BY BY BY,True,same,1109,True,False,2026-12-10 21:26:23
+GEHO,1,2,Cat + meow,147,False,5,BY BY BY,True,different,579,False,False,2026-12-10 21:26:26
+GEHO,1,2,Cat + meow,148,False,5,BY BY BY,True,different,5359,False,False,2026-12-10 21:26:35
+GEHO,1,2,Cat + meow,149,False,5,BY BY BY,True,same,1626,True,False,2026-12-10 21:26:40
+GEHO,1,2,Cat + meow,150,False,5,BY BY BY,True,same,1193,True,False,2026-12-10 21:26:44
+GEHO,1,2,Cat + meow,151,False,5,BY BY BY,True,same,435,True,False,2026-12-10 21:26:47
+GEHO,1,2,Cat + meow,152,False,5,BY BY BY,True,same,2379,True,False,2026-12-10 21:26:53
+GEHO,1,2,Cat + meow,153,False,5,BY BY BY,True,same,3585,True,False,2026-12-10 21:26:59
+GEHO,1,2,Cat + meow,154,False,8,BY BY AX,False,different,670,True,False,2026-12-10 21:27:03
+GEHO,1,2,Cat + meow,155,False,5,BY BY BY,True,same,1177,True,False,2026-12-10 21:27:07
+GEHO,1,2,Cat + meow,156,False,5,BY BY BY,True,same,1161,True,False,2026-12-10 21:27:12
+GEHO,1,2,Cat + meow,157,False,5,BY BY BY,True,same,568,True,False,2026-12-10 21:27:15
+GEHO,1,2,Cat + meow,158,False,5,BY BY BY,True,different,2326,False,False,2026-12-10 21:27:21
+GEHO,1,2,Cat + meow,159,False,5,BY BY BY,True,same,1654,True,False,2026-12-10 21:27:25
+GEHO,1,2,Cat + meow,160,False,5,BY BY BY,True,same,654,True,False,2026-12-10 21:27:29
+GEHO,1,2,Cat + meow,161,False,5,BY BY BY,True,same,534,True,False,2026-12-10 21:27:33
+GEHO,1,2,Cat + meow,162,False,5,BY BY BY,True,same,526,True,False,2026-12-10 21:27:36
+GEHO,1,2,Cat + meow,163,False,5,BY BY BY,True,same,545,True,False,2026-12-10 21:27:40
+GEHO,1,2,Cat + meow,164,False,5,BY BY BY,True,same,1510,True,False,2026-12-10 21:27:45
+GEHO,1,2,Cat + meow,165,False,5,BY BY BY,True,same,6370,True,False,2026-12-10 21:27:54
+GEHO,1,2,Cat + meow,166,False,12,BY BY BO,False,different,2486,True,False,2026-12-10 21:28:00
+GEHO,1,2,Cat + meow,167,False,13,BY BY OY,False,same,1985,False,False,2026-12-10 21:28:05
+GEHO,1,2,Cat + meow,168,False,5,BY BY BY,True,same,1411,True,False,2026-12-10 21:28:09
+GEHO,1,2,Cat + meow,169,False,7,BY BY AY,False,different,878,True,False,2026-12-10 21:28:13
+GEHO,1,2,Cat + meow,170,False,5,BY BY BY,True,different,5217,False,False,2026-12-10 21:28:21
+GEHO,1,2,Cat + meow,171,False,5,BY BY BY,True,same,734,True,False,2026-12-10 21:28:25
+GEHO,1,2,Cat + meow,172,False,5,BY BY BY,True,same,611,True,False,2026-12-10 21:28:29
+GEHO,1,2,Cat + meow,173,False,5,BY BY BY,True,same,459,True,False,2026-12-10 21:28:32
+GEHO,1,2,Cat + meow,174,False,5,BY BY BY,True,same,718,True,False,2026-12-10 21:28:36
+GEHO,1,2,Cat + meow,175,False,6,BY BY BX,False,different,551,True,False,2026-12-10 21:28:40
+GEHO,1,2,Cat + meow,176,False,5,BY BY BY,True,same,729,True,False,2026-12-10 21:28:43
+GEHO,1,2,Cat + meow,177,False,5,BY BY BY,True,same,630,True,False,2026-12-10 21:28:47
+GEHO,1,2,Cat + meow,178,False,5,BY BY BY,True,same,527,True,False,2026-12-10 21:28:51
+GEHO,1,2,Cat + meow,179,False,5,BY BY BY,True,same,845,True,False,2026-12-10 21:28:55
+GEHO,1,2,Cat + meow,180,False,5,BY BY BY,True,different,5646,False,False,2026-12-10 21:29:03
+GEHO,1,2,Cat + meow,181,False,5,BY BY BY,True,same,761,True,False,2026-12-10 21:29:07
+GEHO,1,2,Cat + meow,182,False,5,BY BY BY,True,same,564,True,False,2026-12-10 21:29:11
+GEHO,1,2,Cat + meow,183,False,5,BY BY BY,True,same,479,True,False,2026-12-10 21:29:14
+GEHO,1,2,Cat + meow,184,False,5,BY BY BY,True,same,453,True,False,2026-12-10 21:29:18
+GEHO,1,2,Cat + meow,185,False,7,BY BY AY,False,different,579,True,False,2026-12-10 21:29:22
+GEHO,1,2,Cat + meow,186,False,7,BY BY AY,False,different,567,True,False,2026-12-10 21:29:25
+GEHO,1,2,Cat + meow,187,False,13,BY BY OY,False,different,627,True,False,2026-12-10 21:29:29
+GEHO,1,2,Cat + meow,188,False,6,BY BY BX,False,different,497,True,False,2026-12-10 21:29:32
+GEHO,1,2,Cat + meow,189,False,7,BY BY AY,False,different,563,True,False,2026-12-10 21:29:36
+GEHO,1,2,Cat + meow,190,False,8,BY BY AX,False,different,2043,True,False,2026-12-10 21:29:41
+GEHO,1,2,Cat + meow,191,False,5,BY BY BY,True,same,381,True,False,2026-12-10 21:29:45
+GEHO,1,2,Cat + meow,192,False,5,BY BY BY,True,same,637,True,False,2026-12-10 21:29:48
+GEHO,1,2,Cat + meow,193,False,14,BY BY OO,False,different,594,True,False,2026-12-10 21:29:52
+GEHO,1,2,Cat + meow,194,False,7,BY BY AY,False,different,467,True,False,2026-12-10 21:29:56
+GEHO,1,2,Cat + meow,195,False,6,BY BY BX,False,different,832,True,False,2026-12-10 21:29:59
+GEHO,1,2,Cat + meow,196,False,7,BY BY AY,False,different,4906,True,False,2026-12-10 21:30:07
+GEHO,1,2,Cat + meow,197,False,7,BY BY AY,False,same,4288,False,False,2026-12-10 21:30:15
+GEHO,1,2,Cat + meow,198,False,13,BY BY OY,False,different,497,True,False,2026-12-10 21:30:18
+GEHO,1,2,Cat + meow,199,False,5,BY BY BY,True,same,438,True,False,2026-12-10 21:30:22
+GEHO,1,2,Cat + meow,200,False,8,BY BY AX,False,different,583,True,False,2026-12-10 21:30:26
+GEHO,2,1,Dog + bark,1,True,1,AX AX AX,True,same,606,True,False,2026-12-10 21:30:58
+GEHO,2,1,Dog + bark,2,True,1,AX AX AX,True,same,450,True,False,2026-12-10 21:31:02
+GEHO,2,1,Dog + bark,3,True,1,AX AX AX,True,same,531,True,False,2026-12-10 21:31:06
+GEHO,2,1,Dog + bark,4,True,1,AX AX AX,True,same,405,True,False,2026-12-10 21:31:09
+GEHO,2,1,Dog + bark,5,True,1,AX AX AX,True,same,294,True,False,2026-12-10 21:31:12
+GEHO,2,1,Dog + bark,6,True,1,AX AX AX,True,same,367,True,False,2026-12-10 21:31:16
+GEHO,2,1,Dog + bark,7,True,1,AX AX AX,True,same,409,True,False,2026-12-10 21:31:19
+GEHO,2,1,Dog + bark,8,True,1,AX AX AX,True,same,407,True,False,2026-12-10 21:31:23
+GEHO,2,1,Dog + bark,9,True,1,AX AX AX,True,same,342,True,False,2026-12-10 21:31:26
+GEHO,2,1,Dog + bark,10,True,1,AX AX AX,True,same,867,True,False,2026-12-10 21:31:30
+GEHO,2,1,Dog + bark,11,True,1,AX AX AX,True,same,2176,True,False,2026-12-10 21:31:35
+GEHO,2,1,Dog + bark,12,True,1,AX AX AX,True,same,1106,True,False,2026-12-10 21:31:40
+GEHO,2,1,Dog + bark,13,True,1,AX AX AX,True,same,560,True,False,2026-12-10 21:31:43
+GEHO,2,1,Dog + bark,14,True,1,AX AX AX,True,same,1331,True,False,2026-12-10 21:31:48
+GEHO,2,1,Dog + bark,15,True,1,AX AX AX,True,same,582,True,False,2026-12-10 21:31:51
+GEHO,2,1,Dog + bark,16,True,1,AX AX AX,True,same,4954,True,False,2026-12-10 21:31:59
+GEHO,2,1,Dog + bark,17,True,1,AX AX AX,True,same,504,True,False,2026-12-10 21:32:03
+GEHO,2,1,Dog + bark,18,True,1,AX AX AX,True,same,325,True,False,2026-12-10 21:32:06
+GEHO,2,1,Dog + bark,19,True,1,AX AX AX,True,same,10363,True,False,2026-12-10 21:32:20
+GEHO,2,1,Dog + bark,20,True,1,AX AX AX,True,same,576,True,False,2026-12-10 21:32:23
+GEHO,2,1,Dog + bark,21,False,1,AX AX AX,True,same,461,True,False,2026-12-10 21:32:27
+GEHO,2,1,Dog + bark,22,False,1,AX AX AX,True,same,351,True,False,2026-12-10 21:32:30
+GEHO,2,1,Dog + bark,23,False,3,AX AX BX,False,different,680,True,False,2026-12-10 21:32:34
+GEHO,2,1,Dog + bark,24,False,10,AX AX OX,False,same,729,False,False,2026-12-10 21:32:38
+GEHO,2,1,Dog + bark,25,False,9,AX AX AO,False,different,498,True,False,2026-12-10 21:32:41
+GEHO,2,1,Dog + bark,26,False,2,AX AX AY,False,different,683,True,False,2026-12-10 21:32:45
+GEHO,2,1,Dog + bark,27,False,1,AX AX AX,True,same,1026,True,False,2026-12-10 21:32:49
+GEHO,2,1,Dog + bark,28,False,1,AX AX AX,True,same,2381,True,False,2026-12-10 21:32:55
+GEHO,2,1,Dog + bark,29,False,10,AX AX OX,False,same,5609,False,False,2026-12-10 21:33:03
+GEHO,2,1,Dog + bark,30,False,1,AX AX AX,True,same,513,True,False,2026-12-10 21:33:07
+GEHO,2,1,Dog + bark,31,False,1,AX AX AX,True,same,10904,True,False,2026-12-10 21:33:21
+GEHO,2,1,Dog + bark,32,False,9,AX AX AO,False,different,410,True,False,2026-12-10 21:33:24
+GEHO,2,1,Dog + bark,33,False,4,AX AX BY,False,different,634,True,False,2026-12-10 21:33:28
+GEHO,2,1,Dog + bark,34,False,1,AX AX AX,True,same,960,True,False,2026-12-10 21:33:32
+GEHO,2,1,Dog + bark,35,False,1,AX AX AX,True,same,1503,True,False,2026-12-10 21:33:37
+GEHO,2,1,Dog + bark,36,False,1,AX AX AX,True,same,1302,True,False,2026-12-10 21:33:41
+GEHO,2,1,Dog + bark,37,False,1,AX AX AX,True,same,1147,True,False,2026-12-10 21:33:45
+GEHO,2,1,Dog + bark,38,False,1,AX AX AX,True,same,8793,True,False,2026-12-10 21:33:57
+GEHO,2,1,Dog + bark,39,False,4,AX AX BY,False,different,909,True,False,2026-12-10 21:34:01
+GEHO,2,1,Dog + bark,40,False,1,AX AX AX,True,same,15226,True,False,2026-12-10 21:34:19
+GEHO,2,1,Dog + bark,41,False,2,AX AX AY,False,different,775,True,False,2026-12-10 21:34:23
+GEHO,2,1,Dog + bark,42,False,1,AX AX AX,True,same,665,True,False,2026-12-10 21:34:27
+GEHO,2,1,Dog + bark,43,False,1,AX AX AX,True,same,942,True,False,2026-12-10 21:34:31
+GEHO,2,1,Dog + bark,44,False,1,AX AX AX,True,same,4570,True,False,2026-12-10 21:34:39
+GEHO,2,1,Dog + bark,45,False,1,AX AX AX,True,same,894,True,False,2026-12-10 21:34:43
+GEHO,2,1,Dog + bark,46,False,10,AX AX OX,False,same,14393,False,False,2026-12-10 21:35:00
+GEHO,2,1,Dog + bark,47,False,1,AX AX AX,True,same,710,True,False,2026-12-10 21:35:04
+GEHO,2,1,Dog + bark,48,False,1,AX AX AX,True,same,1436,True,False,2026-12-10 21:35:08
+GEHO,2,1,Dog + bark,49,False,1,AX AX AX,True,same,1825,True,False,2026-12-10 21:35:13
+GEHO,2,1,Dog + bark,50,False,1,AX AX AX,True,same,1601,True,False,2026-12-10 21:35:18
+GEHO,2,1,Dog + bark,51,False,1,AX AX AX,True,different,1011,False,False,2026-12-10 21:35:22
+GEHO,2,1,Dog + bark,52,False,4,AX AX BY,False,different,16498,True,False,2026-12-10 21:35:42
+GEHO,2,1,Dog + bark,53,False,4,AX AX BY,False,different,3413,True,False,2026-12-10 21:35:48
+GEHO,2,1,Dog + bark,54,False,11,AX AX OO,False,different,5048,True,False,2026-12-10 21:35:56
+GEHO,2,1,Dog + bark,55,False,4,AX AX BY,False,different,10227,True,False,2026-12-10 21:36:10
+GEHO,2,1,Dog + bark,56,False,1,AX AX AX,True,different,1527,False,False,2026-12-10 21:36:14
+GEHO,2,1,Dog + bark,57,False,1,AX AX AX,True,same,3062,True,False,2026-12-10 21:36:20
+GEHO,2,1,Dog + bark,58,False,1,AX AX AX,True,same,745,True,False,2026-12-10 21:36:24
+GEHO,2,1,Dog + bark,59,False,10,AX AX OX,False,different,958,True,False,2026-12-10 21:36:28
+GEHO,2,1,Dog + bark,60,False,1,AX AX AX,True,same,27175,True,False,2026-12-10 21:36:58
+GEHO,2,1,Dog + bark,61,False,1,AX AX AX,True,same,643,True,False,2026-12-10 21:37:02
+GEHO,2,1,Dog + bark,62,False,1,AX AX AX,True,same,581,True,False,2026-12-10 21:37:06
+GEHO,2,1,Dog + bark,63,False,1,AX AX AX,True,same,402,True,False,2026-12-10 21:37:09
+GEHO,2,1,Dog + bark,64,False,4,AX AX BY,False,different,401,True,False,2026-12-10 21:37:13
+GEHO,2,1,Dog + bark,65,False,1,AX AX AX,True,different,814,False,False,2026-12-10 21:37:17
+GEHO,2,1,Dog + bark,66,False,1,AX AX AX,True,same,787,True,False,2026-12-10 21:37:20
+GEHO,2,1,Dog + bark,67,False,1,AX AX AX,True,same,726,True,False,2026-12-10 21:37:24
+GEHO,2,1,Dog + bark,68,False,1,AX AX AX,True,same,281,True,False,2026-12-10 21:37:28
+GEHO,2,1,Dog + bark,69,False,11,AX AX OO,False,different,446,True,False,2026-12-10 21:37:31
+GEHO,2,1,Dog + bark,70,False,4,AX AX BY,False,same,2162,False,False,2026-12-10 21:37:36
+GEHO,2,1,Dog + bark,71,False,11,AX AX OO,False,different,498,True,False,2026-12-10 21:37:40
+GEHO,2,1,Dog + bark,72,False,3,AX AX BX,False,different,12615,True,False,2026-12-10 21:37:56
+GEHO,2,1,Dog + bark,73,False,10,AX AX OX,False,different,866,True,False,2026-12-10 21:37:59
+GEHO,2,1,Dog + bark,74,False,1,AX AX AX,True,same,753,True,False,2026-12-10 21:38:03
+GEHO,2,1,Dog + bark,75,False,11,AX AX OO,False,same,13825,False,False,2026-12-10 21:38:20
+GEHO,2,1,Dog + bark,76,False,1,AX AX AX,True,different,376,False,False,2026-12-10 21:38:24
+GEHO,2,1,Dog + bark,77,False,1,AX AX AX,True,same,569,True,False,2026-12-10 21:38:27
+GEHO,2,1,Dog + bark,78,False,2,AX AX AY,False,different,595,True,False,2026-12-10 21:38:31
+GEHO,2,1,Dog + bark,79,False,1,AX AX AX,True,same,502,True,False,2026-12-10 21:38:34
+GEHO,2,1,Dog + bark,80,False,11,AX AX OO,False,different,984,True,False,2026-12-10 21:38:39
+GEHO,2,1,Dog + bark,81,False,1,AX AX AX,True,different,2232,False,False,2026-12-10 21:38:44
+GEHO,2,1,Dog + bark,82,False,1,AX AX AX,True,same,1031,True,False,2026-12-10 21:38:48
+GEHO,2,1,Dog + bark,83,False,1,AX AX AX,True,same,1016,True,False,2026-12-10 21:38:52
+GEHO,2,1,Dog + bark,84,False,2,AX AX AY,False,different,735,True,False,2026-12-10 21:38:56
+GEHO,2,1,Dog + bark,85,False,1,AX AX AX,True,same,1414,True,False,2026-12-10 21:39:00
+GEHO,2,1,Dog + bark,86,False,1,AX AX AX,True,same,1096,True,False,2026-12-10 21:39:04
+GEHO,2,1,Dog + bark,87,False,1,AX AX AX,True,same,776,True,False,2026-12-10 21:39:08
+GEHO,2,1,Dog + bark,88,False,1,AX AX AX,True,same,469,True,False,2026-12-10 21:39:12
+GEHO,2,1,Dog + bark,89,False,1,AX AX AX,True,same,1095,True,False,2026-12-10 21:39:16
+GEHO,2,1,Dog + bark,90,False,1,AX AX AX,True,same,677,True,False,2026-12-10 21:39:20
+GEHO,2,1,Dog + bark,91,False,1,AX AX AX,True,same,493,True,False,2026-12-10 21:39:23
+GEHO,2,1,Dog + bark,92,False,1,AX AX AX,True,same,613,True,False,2026-12-10 21:39:27
+GEHO,2,1,Dog + bark,93,False,10,AX AX OX,False,different,445,True,False,2026-12-10 21:39:31
+GEHO,2,1,Dog + bark,94,False,1,AX AX AX,True,different,827,False,False,2026-12-10 21:39:34
+GEHO,2,1,Dog + bark,95,False,1,AX AX AX,True,same,514,True,False,2026-12-10 21:39:38
+GEHO,2,1,Dog + bark,96,False,1,AX AX AX,True,same,845,True,False,2026-12-10 21:39:42
+GEHO,2,1,Dog + bark,97,False,1,AX AX AX,True,same,1246,True,False,2026-12-10 21:39:46
+GEHO,2,1,Dog + bark,98,False,1,AX AX AX,True,same,910,True,False,2026-12-10 21:39:50
+GEHO,2,1,Dog + bark,99,False,1,AX AX AX,True,different,826,False,False,2026-12-10 21:39:54
+GEHO,2,1,Dog + bark,100,False,3,AX AX BX,False,same,3414,False,False,2026-12-10 21:40:01
+GEHO,2,1,Dog + bark,101,False,1,AX AX AX,True,same,3123,True,False,2026-12-10 21:40:07
+GEHO,2,1,Dog + bark,102,False,9,AX AX AO,False,same,3278,False,False,2026-12-10 21:40:13
+GEHO,2,1,Dog + bark,103,False,3,AX AX BX,False,different,2075,True,False,2026-12-10 21:40:18
+GEHO,2,1,Dog + bark,104,False,1,AX AX AX,True,same,598,True,False,2026-12-10 21:40:22
+GEHO,2,1,Dog + bark,105,False,1,AX AX AX,True,same,386,True,False,2026-12-10 21:40:25
+GEHO,2,1,Dog + bark,106,False,1,AX AX AX,True,same,766,True,False,2026-12-10 21:40:29
+GEHO,2,1,Dog + bark,107,False,1,AX AX AX,True,same,652,True,False,2026-12-10 21:40:33
+GEHO,2,1,Dog + bark,108,False,1,AX AX AX,True,same,1134,True,False,2026-12-10 21:40:37
+GEHO,2,1,Dog + bark,109,False,2,AX AX AY,False,different,1947,True,False,2026-12-10 21:40:42
+GEHO,2,1,Dog + bark,110,False,1,AX AX AX,True,same,4243,True,False,2026-12-10 21:40:49
+GEHO,2,1,Dog + bark,111,False,1,AX AX AX,True,same,11963,True,False,2026-12-10 21:41:04
+GEHO,2,1,Dog + bark,112,False,1,AX AX AX,True,same,430,True,False,2026-12-10 21:41:08
+GEHO,2,1,Dog + bark,113,False,1,AX AX AX,True,same,661,True,False,2026-12-10 21:41:12
+GEHO,2,1,Dog + bark,114,False,9,AX AX AO,False,different,676,True,False,2026-12-10 21:41:15
+GEHO,2,1,Dog + bark,115,False,1,AX AX AX,True,same,667,True,False,2026-12-10 21:41:19
+GEHO,2,1,Dog + bark,116,False,9,AX AX AO,False,different,626,True,False,2026-12-10 21:41:23
+GEHO,2,1,Dog + bark,117,False,1,AX AX AX,True,different,888,False,False,2026-12-10 21:41:27
+GEHO,2,1,Dog + bark,118,False,9,AX AX AO,False,different,1084,True,False,2026-12-10 21:41:31
+GEHO,2,1,Dog + bark,119,False,2,AX AX AY,False,different,759,True,False,2026-12-10 21:41:35
+GEHO,2,1,Dog + bark,120,False,10,AX AX OX,False,different,1014,True,False,2026-12-10 21:41:39
+GEHO,2,1,Dog + bark,121,False,3,AX AX BX,False,different,1197,True,False,2026-12-10 21:41:43
+GEHO,2,1,Dog + bark,122,False,1,AX AX AX,True,same,1230,True,False,2026-12-10 21:41:47
+GEHO,2,1,Dog + bark,123,False,10,AX AX OX,False,different,2704,True,False,2026-12-10 21:41:53
+GEHO,2,1,Dog + bark,124,False,1,AX AX AX,True,different,2013,False,False,2026-12-10 21:41:58
+GEHO,2,1,Dog + bark,125,False,1,AX AX AX,True,different,3413,False,False,2026-12-10 21:42:05
+GEHO,2,1,Dog + bark,126,False,3,AX AX BX,False,same,3866,False,False,2026-12-10 21:42:12
+GEHO,2,1,Dog + bark,127,False,1,AX AX AX,True,different,713,False,False,2026-12-10 21:42:16
+GEHO,2,1,Dog + bark,128,False,1,AX AX AX,True,different,544,False,False,2026-12-10 21:42:19
+GEHO,2,1,Dog + bark,129,False,4,AX AX BY,False,different,1787,True,False,2026-12-10 21:42:24
+GEHO,2,1,Dog + bark,130,False,1,AX AX AX,True,different,929,False,False,2026-12-10 21:42:28
+GEHO,2,1,Dog + bark,131,False,10,AX AX OX,False,same,650,False,False,2026-12-10 21:42:32
+GEHO,2,1,Dog + bark,132,False,11,AX AX OO,False,same,815,False,False,2026-12-10 21:42:36
+GEHO,2,1,Dog + bark,133,False,1,AX AX AX,True,different,2348,False,False,2026-12-10 21:42:41
+GEHO,2,1,Dog + bark,134,False,1,AX AX AX,True,different,4362,False,False,2026-12-10 21:42:48
+GEHO,2,1,Dog + bark,135,False,2,AX AX AY,False,different,1250,True,False,2026-12-10 21:42:53
+GEHO,2,1,Dog + bark,136,False,1,AX AX AX,True,same,1612,True,False,2026-12-10 21:42:57
+GEHO,2,1,Dog + bark,137,False,1,AX AX AX,True,different,709,False,False,2026-12-10 21:43:01
+GEHO,2,1,Dog + bark,138,False,11,AX AX OO,False,different,2533,True,False,2026-12-10 21:43:07
+GEHO,2,1,Dog + bark,139,False,1,AX AX AX,True,same,568,True,False,2026-12-10 21:43:10
+GEHO,2,1,Dog + bark,140,False,1,AX AX AX,True,same,748,True,False,2026-12-10 21:43:14
+GEHO,2,1,Dog + bark,141,False,9,AX AX AO,False,different,2943,True,False,2026-12-10 21:43:20
+GEHO,2,1,Dog + bark,142,False,1,AX AX AX,True,same,882,True,False,2026-12-10 21:43:24
+GEHO,2,1,Dog + bark,143,False,1,AX AX AX,True,same,209,True,False,2026-12-10 21:43:28
+GEHO,2,1,Dog + bark,144,False,1,AX AX AX,True,different,11843,False,False,2026-12-10 21:43:42
+GEHO,2,1,Dog + bark,145,False,2,AX AX AY,False,same,834,False,False,2026-12-10 21:43:46
+GEHO,2,1,Dog + bark,146,False,11,AX AX OO,False,different,13736,True,False,2026-12-10 21:44:03
+GEHO,2,1,Dog + bark,147,False,1,AX AX AX,True,same,1842,True,False,2026-12-10 21:44:08
+GEHO,2,1,Dog + bark,148,False,1,AX AX AX,True,different,3446,False,False,2026-12-10 21:44:15
+GEHO,2,1,Dog + bark,149,False,1,AX AX AX,True,same,1527,True,False,2026-12-10 21:44:19
+GEHO,2,1,Dog + bark,150,False,1,AX AX AX,True,same,639,True,False,2026-12-10 21:44:23
+GEHO,2,1,Dog + bark,151,False,1,AX AX AX,True,same,547,True,False,2026-12-10 21:44:26
+GEHO,2,1,Dog + bark,152,False,1,AX AX AX,True,same,1794,True,False,2026-12-10 21:44:31
+GEHO,2,1,Dog + bark,153,False,1,AX AX AX,True,different,1165,False,False,2026-12-10 21:44:36
+GEHO,2,1,Dog + bark,154,False,1,AX AX AX,True,same,1441,True,False,2026-12-10 21:44:40
+GEHO,2,1,Dog + bark,155,False,1,AX AX AX,True,different,1125,False,False,2026-12-10 21:44:44
+GEHO,2,1,Dog + bark,156,False,1,AX AX AX,True,same,699,True,False,2026-12-10 21:44:48
+GEHO,2,1,Dog + bark,157,False,1,AX AX AX,True,same,1433,True,False,2026-12-10 21:44:53
+GEHO,2,1,Dog + bark,158,False,1,AX AX AX,True,same,594,True,False,2026-12-10 21:44:56
+GEHO,2,1,Dog + bark,159,False,3,AX AX BX,False,different,743,True,False,2026-12-10 21:45:00
+GEHO,2,1,Dog + bark,160,False,1,AX AX AX,True,same,1643,True,False,2026-12-10 21:45:05
+GEHO,2,1,Dog + bark,161,False,1,AX AX AX,True,same,593,True,False,2026-12-10 21:45:08
+GEHO,2,1,Dog + bark,162,False,1,AX AX AX,True,same,464,True,False,2026-12-10 21:45:12
+GEHO,2,1,Dog + bark,163,False,1,AX AX AX,True,same,1084,True,False,2026-12-10 21:45:16
+GEHO,2,1,Dog + bark,164,False,2,AX AX AY,False,different,559,True,False,2026-12-10 21:45:20
+GEHO,2,1,Dog + bark,165,False,1,AX AX AX,True,same,1817,True,False,2026-12-10 21:45:25
+GEHO,2,1,Dog + bark,166,False,1,AX AX AX,True,same,492,True,False,2026-12-10 21:45:28
+GEHO,2,1,Dog + bark,167,False,1,AX AX AX,True,same,369,True,False,2026-12-10 21:45:32
+GEHO,2,1,Dog + bark,168,False,1,AX AX AX,True,different,2576,False,False,2026-12-10 21:45:37
+GEHO,2,1,Dog + bark,169,False,4,AX AX BY,False,different,590,True,False,2026-12-10 21:45:41
+GEHO,2,1,Dog + bark,170,False,1,AX AX AX,True,same,675,True,False,2026-12-10 21:45:45
+GEHO,2,1,Dog + bark,171,False,1,AX AX AX,True,same,1293,True,False,2026-12-10 21:45:49
+GEHO,2,1,Dog + bark,172,False,1,AX AX AX,True,same,1568,True,False,2026-12-10 21:45:54
+GEHO,2,1,Dog + bark,173,False,1,AX AX AX,True,same,1665,True,False,2026-12-10 21:45:58
+GEHO,2,1,Dog + bark,174,False,2,AX AX AY,False,same,1030,False,False,2026-12-10 21:46:03
+GEHO,2,1,Dog + bark,175,False,1,AX AX AX,True,same,5209,True,False,2026-12-10 21:46:11
+GEHO,2,1,Dog + bark,176,False,1,AX AX AX,True,same,616,True,False,2026-12-10 21:46:14
+GEHO,2,1,Dog + bark,177,False,10,AX AX OX,False,same,1359,False,False,2026-12-10 21:46:19
+GEHO,2,1,Dog + bark,178,False,1,AX AX AX,True,same,1501,True,False,2026-12-10 21:46:23
+GEHO,2,1,Dog + bark,179,False,1,AX AX AX,True,same,1446,True,False,2026-12-10 21:46:28
+GEHO,2,1,Dog + bark,180,False,1,AX AX AX,True,different,5743,False,False,2026-12-10 21:46:37
+GEHO,2,1,Dog + bark,181,False,11,AX AX OO,False,same,3997,False,False,2026-12-10 21:46:44
+GEHO,2,1,Dog + bark,182,False,1,AX AX AX,True,same,6231,True,False,2026-12-10 21:46:53
+GEHO,2,1,Dog + bark,183,False,4,AX AX BY,False,different,582,True,False,2026-12-10 21:46:57
+GEHO,2,1,Dog + bark,184,False,1,AX AX AX,True,same,460,True,False,2026-12-10 21:47:00
+GEHO,2,1,Dog + bark,185,False,1,AX AX AX,True,same,624,True,False,2026-12-10 21:47:04
+GEHO,2,1,Dog + bark,186,False,3,AX AX BX,False,different,461,True,False,2026-12-10 21:47:08
+GEHO,2,1,Dog + bark,187,False,1,AX AX AX,True,same,601,True,False,2026-12-10 21:47:11
+GEHO,2,1,Dog + bark,188,False,1,AX AX AX,True,same,496,True,False,2026-12-10 21:47:15
+GEHO,2,1,Dog + bark,189,False,9,AX AX AO,False,different,677,True,False,2026-12-10 21:47:19
+GEHO,2,1,Dog + bark,190,False,9,AX AX AO,False,same,461,False,False,2026-12-10 21:47:22
+GEHO,2,1,Dog + bark,191,False,1,AX AX AX,True,different,402,False,False,2026-12-10 21:47:26
+GEHO,2,1,Dog + bark,192,False,1,AX AX AX,True,same,3600,True,False,2026-12-10 21:47:32
+GEHO,2,1,Dog + bark,193,False,9,AX AX AO,False,same,2215,False,False,2026-12-10 21:47:38
+GEHO,2,1,Dog + bark,194,False,3,AX AX BX,False,same,4091,False,False,2026-12-10 21:47:45
+GEHO,2,1,Dog + bark,195,False,1,AX AX AX,True,same,209,True,False,2026-12-10 21:47:48
+GEHO,2,1,Dog + bark,196,False,1,AX AX AX,True,same,284,True,False,2026-12-10 21:47:51
+GEHO,2,1,Dog + bark,197,False,1,AX AX AX,True,same,245,True,False,2026-12-10 21:47:55
+GEHO,2,1,Dog + bark,198,False,3,AX AX BX,False,same,999,False,False,2026-12-10 21:47:59
+GEHO,2,1,Dog + bark,199,False,1,AX AX AX,True,same,676,True,False,2026-12-10 21:48:02
+GEHO,2,1,Dog + bark,200,False,11,AX AX OO,False,different,844,True,False,2026-12-10 21:48:06
+GEHO,3,5,Bark only,1,True,21,X X X,True,same,974,True,False,2026-12-10 21:52:57
+GEHO,3,5,Bark only,2,True,21,X X X,True,same,581,True,False,2026-12-10 21:53:01
+GEHO,3,5,Bark only,3,True,21,X X X,True,same,540,True,False,2026-12-10 21:53:05
+GEHO,3,5,Bark only,4,True,21,X X X,True,same,644,True,False,2026-12-10 21:53:08
+GEHO,3,5,Bark only,5,True,21,X X X,True,same,470,True,False,2026-12-10 21:53:12
+GEHO,3,5,Bark only,6,True,21,X X X,True,same,526,True,False,2026-12-10 21:53:15
+GEHO,3,5,Bark only,7,True,21,X X X,True,same,846,True,False,2026-12-10 21:53:19
+GEHO,3,5,Bark only,8,True,21,X X X,True,same,893,True,False,2026-12-10 21:53:23
+GEHO,3,5,Bark only,9,True,21,X X X,True,same,695,True,False,2026-12-10 21:53:27
+GEHO,3,5,Bark only,10,True,21,X X X,True,same,727,True,False,2026-12-10 21:53:31
+GEHO,3,5,Bark only,11,True,21,X X X,True,same,529,True,False,2026-12-10 21:53:35
+GEHO,3,5,Bark only,12,True,21,X X X,True,same,652,True,False,2026-12-10 21:53:38
+GEHO,3,5,Bark only,13,True,21,X X X,True,same,2910,True,False,2026-12-10 21:53:44
+GEHO,3,5,Bark only,14,True,21,X X X,True,same,4245,True,False,2026-12-10 21:53:52
+GEHO,3,5,Bark only,15,True,21,X X X,True,different,2276,False,False,2026-12-10 21:53:57
+GEHO,3,5,Bark only,16,True,21,X X X,True,same,1275,True,False,2026-12-10 21:54:01
+GEHO,3,5,Bark only,17,True,21,X X X,True,same,503,True,False,2026-12-10 21:54:05
+GEHO,3,5,Bark only,18,True,21,X X X,True,same,537,True,False,2026-12-10 21:54:08
+GEHO,3,5,Bark only,19,True,21,X X X,True,same,503,True,False,2026-12-10 21:54:12
+GEHO,3,5,Bark only,20,True,21,X X X,True,same,547,True,False,2026-12-10 21:54:16
+GEHO,3,5,Bark only,21,False,21,X X X,True,same,351,True,False,2026-12-10 21:54:19
+GEHO,3,5,Bark only,22,False,21,X X X,True,same,426,True,False,2026-12-10 21:54:23
+GEHO,3,5,Bark only,23,False,21,X X X,True,same,710,True,False,2026-12-10 21:54:26
+GEHO,3,5,Bark only,24,False,21,X X X,True,same,529,True,False,2026-12-10 21:54:30
+GEHO,3,5,Bark only,25,False,21,X X X,True,same,546,True,False,2026-12-10 21:54:34
+GEHO,3,5,Bark only,26,False,22,X X Y,False,different,910,True,False,2026-12-10 21:54:38
+GEHO,3,5,Bark only,27,False,21,X X X,True,same,549,True,False,2026-12-10 21:54:41
+GEHO,3,5,Bark only,28,False,21,X X X,True,same,1097,True,False,2026-12-10 21:54:45
+GEHO,3,5,Bark only,29,False,21,X X X,True,same,562,True,False,2026-12-10 21:54:49
+GEHO,3,5,Bark only,30,False,22,X X Y,False,different,680,True,False,2026-12-10 21:54:53
+GEHO,3,5,Bark only,31,False,23,X X O,False,different,1642,True,False,2026-12-10 21:54:57
+GEHO,3,5,Bark only,32,False,21,X X X,True,same,1256,True,False,2026-12-10 21:55:02
+GEHO,3,5,Bark only,33,False,21,X X X,True,same,1192,True,False,2026-12-10 21:55:06
+GEHO,3,5,Bark only,34,False,21,X X X,True,same,1343,True,False,2026-12-10 21:55:10
+GEHO,3,5,Bark only,35,False,21,X X X,True,same,1952,True,False,2026-12-10 21:55:15
+GEHO,3,5,Bark only,36,False,21,X X X,True,same,809,True,False,2026-12-10 21:55:19
+GEHO,3,5,Bark only,37,False,22,X X Y,False,different,960,True,False,2026-12-10 21:55:23
+GEHO,3,5,Bark only,38,False,21,X X X,True,same,686,True,False,2026-12-10 21:55:27
+GEHO,3,5,Bark only,39,False,22,X X Y,False,different,699,True,False,2026-12-10 21:55:31
+GEHO,3,5,Bark only,40,False,22,X X Y,False,different,749,True,False,2026-12-10 21:55:35
+GEHO,3,5,Bark only,41,False,22,X X Y,False,different,1064,True,False,2026-12-10 21:55:39
+GEHO,3,5,Bark only,42,False,22,X X Y,False,different,1026,True,False,2026-12-10 21:55:43
+GEHO,3,5,Bark only,43,False,21,X X X,True,different,683,False,False,2026-12-10 21:55:47
+GEHO,3,5,Bark only,44,False,22,X X Y,False,different,870,True,False,2026-12-10 21:55:51
+GEHO,3,5,Bark only,45,False,23,X X O,False,different,1177,True,False,2026-12-10 21:55:55
+GEHO,3,5,Bark only,46,False,23,X X O,False,different,495,True,False,2026-12-10 21:55:58
+GEHO,3,5,Bark only,47,False,21,X X X,True,same,509,True,False,2026-12-10 21:56:02
+GEHO,3,5,Bark only,48,False,23,X X O,False,different,626,True,False,2026-12-10 21:56:06
+GEHO,3,5,Bark only,49,False,21,X X X,True,different,878,False,False,2026-12-10 21:56:10
+GEHO,3,5,Bark only,50,False,21,X X X,True,same,461,True,False,2026-12-10 21:56:13
+GEHO,3,5,Bark only,51,False,21,X X X,True,same,499,True,False,2026-12-10 21:56:17
+GEHO,3,5,Bark only,52,False,21,X X X,True,same,2646,True,False,2026-12-10 21:56:22
+GEHO,3,5,Bark only,53,False,23,X X O,False,same,1261,False,False,2026-12-10 21:56:27
+GEHO,3,5,Bark only,54,False,22,X X Y,False,different,1009,True,False,2026-12-10 21:56:31
+GEHO,3,5,Bark only,55,False,21,X X X,True,same,2340,True,False,2026-12-10 21:56:36
+GEHO,3,5,Bark only,56,False,23,X X O,False,different,424,True,False,2026-12-10 21:56:40
+GEHO,3,5,Bark only,57,False,23,X X O,False,different,668,True,False,2026-12-10 21:56:43
+GEHO,3,5,Bark only,58,False,21,X X X,True,same,2463,True,False,2026-12-10 21:56:49
+GEHO,3,5,Bark only,59,False,22,X X Y,False,different,602,True,False,2026-12-10 21:56:53
+GEHO,3,5,Bark only,60,False,23,X X O,False,different,1184,True,False,2026-12-10 21:56:57
+GEHO,3,5,Bark only,61,False,21,X X X,True,same,675,True,False,2026-12-10 21:57:01
+GEHO,3,5,Bark only,62,False,21,X X X,True,same,559,True,False,2026-12-10 21:57:04
+GEHO,3,5,Bark only,63,False,21,X X X,True,same,493,True,False,2026-12-10 21:57:08
+GEHO,3,5,Bark only,64,False,21,X X X,True,same,782,True,False,2026-12-10 21:57:12
+GEHO,3,5,Bark only,65,False,23,X X O,False,different,360,True,False,2026-12-10 21:57:15
+GEHO,3,5,Bark only,66,False,23,X X O,False,different,544,True,False,2026-12-10 21:57:19
+GEHO,4,6,Meow only,1,True,24,Y Y Y,True,same,637,True,False,2026-12-10 21:57:29
+GEHO,4,6,Meow only,2,True,24,Y Y Y,True,same,409,True,False,2026-12-10 21:57:32
+GEHO,4,6,Meow only,3,True,24,Y Y Y,True,same,609,True,False,2026-12-10 21:57:36
+GEHO,4,6,Meow only,4,True,24,Y Y Y,True,same,668,True,False,2026-12-10 21:57:40
+GEHO,4,6,Meow only,5,True,24,Y Y Y,True,same,433,True,False,2026-12-10 21:57:43
+GEHO,4,6,Meow only,6,True,24,Y Y Y,True,same,643,True,False,2026-12-10 21:57:47
+GEHO,4,6,Meow only,7,True,24,Y Y Y,True,same,2993,True,False,2026-12-10 21:57:53
+GEHO,4,6,Meow only,8,True,24,Y Y Y,True,same,1661,True,False,2026-12-10 21:57:58
+GEHO,4,6,Meow only,9,True,24,Y Y Y,True,same,3741,True,False,2026-12-10 21:58:05
+GEHO,4,6,Meow only,10,True,24,Y Y Y,True,same,443,True,False,2026-12-10 21:58:08
+GEHO,4,6,Meow only,11,True,24,Y Y Y,True,same,543,True,False,2026-12-10 21:58:12
+GEHO,4,6,Meow only,12,True,24,Y Y Y,True,different,6354,False,False,2026-12-10 21:58:21
+GEHO,4,6,Meow only,13,True,24,Y Y Y,True,same,371,True,False,2026-12-10 21:58:24
+GEHO,4,6,Meow only,14,True,24,Y Y Y,True,same,817,True,False,2026-12-10 21:58:28
+GEHO,4,6,Meow only,15,True,24,Y Y Y,True,different,32850,False,False,2026-12-10 21:59:04
+GEHO,4,6,Meow only,16,True,24,Y Y Y,True,different,537,False,False,2026-12-10 21:59:08
+GEHO,4,6,Meow only,17,True,24,Y Y Y,True,same,534,True,False,2026-12-10 21:59:12
+GEHO,4,6,Meow only,18,True,24,Y Y Y,True,same,1643,True,False,2026-12-10 21:59:16
+GEHO,4,6,Meow only,19,True,24,Y Y Y,True,same,6627,True,False,2026-12-10 21:59:26
+GEHO,4,6,Meow only,20,True,24,Y Y Y,True,same,601,True,False,2026-12-10 21:59:30
+GEHO,4,6,Meow only,21,False,24,Y Y Y,True,same,318510,True,False,2026-12-10 22:04:51
+GEHO,4,6,Meow only,22,False,25,Y Y X,False,different,1145,True,False,2026-12-10 22:04:55
+GEHO,4,6,Meow only,23,False,26,Y Y O,False,same,20318,False,False,2026-12-10 22:05:19
+GEHO,4,6,Meow only,24,False,24,Y Y Y,True,same,965,True,False,2026-12-10 22:05:23
+GEHO,4,6,Meow only,25,False,24,Y Y Y,True,same,780,True,False,2026-12-10 22:05:27
+GEHO,4,6,Meow only,26,False,26,Y Y O,False,different,5426,True,False,2026-12-10 22:05:35
+GEHO,4,6,Meow only,27,False,25,Y Y X,False,different,559,True,False,2026-12-10 22:05:39
+GEHO,4,6,Meow only,28,False,25,Y Y X,False,different,211947,True,False,2026-12-10 22:09:14
+GEHO,4,6,Meow only,29,False,24,Y Y Y,True,same,553,True,False,2026-12-10 22:09:17
+GEHO,4,6,Meow only,30,False,24,Y Y Y,True,same,1126,True,False,2026-12-10 22:09:22
+GEHO,4,6,Meow only,31,False,24,Y Y Y,True,same,496,True,False,2026-12-10 22:09:25
+GEHO,4,6,Meow only,32,False,24,Y Y Y,True,same,510,True,False,2026-12-10 22:09:29
+GEHO,4,6,Meow only,33,False,24,Y Y Y,True,same,779,True,False,2026-12-10 22:09:33
+GEHO,4,6,Meow only,34,False,25,Y Y X,False,different,458,True,False,2026-12-10 22:09:36
+GEHO,4,6,Meow only,35,False,24,Y Y Y,True,same,893,True,False,2026-12-10 22:09:40
+GEHO,4,6,Meow only,36,False,26,Y Y O,False,same,21557,False,False,2026-12-10 22:10:05
+GEHO,4,6,Meow only,37,False,24,Y Y Y,True,same,865,True,False,2026-12-10 22:10:09
+GEHO,4,6,Meow only,38,False,24,Y Y Y,True,same,911,True,False,2026-12-10 22:10:13
+GEHO,4,6,Meow only,39,False,24,Y Y Y,True,same,512,True,False,2026-12-10 22:10:16
+GEHO,4,6,Meow only,40,False,25,Y Y X,False,different,798,True,False,2026-12-10 22:10:20
+GEHO,4,6,Meow only,41,False,26,Y Y O,False,different,673,True,False,2026-12-10 22:10:24
+GEHO,4,6,Meow only,42,False,24,Y Y Y,True,different,10954,False,False,2026-12-10 22:10:38
+GEHO,4,6,Meow only,43,False,25,Y Y X,False,different,684,True,False,2026-12-10 22:10:42
+GEHO,4,6,Meow only,44,False,26,Y Y O,False,different,8419,True,False,2026-12-10 22:10:53
+GEHO,4,6,Meow only,45,False,24,Y Y Y,True,different,40689,False,False,2026-12-10 22:11:37
+GEHO,4,6,Meow only,46,False,25,Y Y X,False,different,674,True,False,2026-12-10 22:11:41
+GEHO,4,6,Meow only,47,False,24,Y Y Y,True,same,32613,True,False,2026-12-10 22:12:16
+GEHO,4,6,Meow only,48,False,24,Y Y Y,True,same,818,True,False,2026-12-10 22:12:20
+GEHO,4,6,Meow only,49,False,24,Y Y Y,True,same,524,True,False,2026-12-10 22:12:24
+GEHO,4,6,Meow only,50,False,24,Y Y Y,True,same,2165,True,False,2026-12-10 22:12:29
+GEHO,4,6,Meow only,51,False,26,Y Y O,False,same,1377,False,False,2026-12-10 22:12:34
+GEHO,4,6,Meow only,52,False,26,Y Y O,False,different,399,True,False,2026-12-10 22:12:37
+GEHO,4,6,Meow only,53,False,24,Y Y Y,True,same,877,True,False,2026-12-10 22:12:41
+GEHO,4,6,Meow only,54,False,26,Y Y O,False,different,1543,True,False,2026-12-10 22:12:46
+GEHO,4,6,Meow only,55,False,25,Y Y X,False,same,12315,False,False,2026-12-10 22:13:01
+GEHO,4,6,Meow only,56,False,24,Y Y Y,True,same,2501,True,False,2026-12-10 22:13:06
+GEHO,4,6,Meow only,57,False,26,Y Y O,False,different,766,True,False,2026-12-10 22:13:10
+GEHO,4,6,Meow only,58,False,26,Y Y O,False,different,712,True,False,2026-12-10 22:13:14
+GEHO,4,6,Meow only,59,False,25,Y Y X,False,different,698,True,False,2026-12-10 22:13:18
+GEHO,4,6,Meow only,60,False,24,Y Y Y,True,same,633,True,False,2026-12-10 22:13:22
+GEHO,4,6,Meow only,61,False,24,Y Y Y,True,different,608,False,False,2026-12-10 22:13:25
+GEHO,4,6,Meow only,62,False,24,Y Y Y,True,same,728,True,False,2026-12-10 22:13:29
+GEHO,4,6,Meow only,63,False,24,Y Y Y,True,same,766,True,False,2026-12-10 22:13:33
+GEHO,4,6,Meow only,64,False,24,Y Y Y,True,same,1334,True,False,2026-12-10 22:13:37
+GEHO,4,6,Meow only,65,False,24,Y Y Y,True,same,616,True,False,2026-12-10 22:13:41
+GEHO,4,6,Meow only,66,False,25,Y Y X,False,different,544,True,False,2026-12-10 22:13:45
+GEHO,5,4,Cat picture only,1,True,18,B B B,True,same,963,True,False,2026-12-10 22:14:00
+GEHO,5,4,Cat picture only,2,True,18,B B B,True,same,275,True,False,2026-12-10 22:14:03
+GEHO,5,4,Cat picture only,3,True,18,B B B,True,same,875,True,False,2026-12-10 22:14:07
+GEHO,5,4,Cat picture only,4,True,18,B B B,True,same,3113,True,False,2026-12-10 22:14:13
+GEHO,5,4,Cat picture only,5,True,18,B B B,True,same,815,True,False,2026-12-10 22:14:17
+GEHO,5,4,Cat picture only,6,True,18,B B B,True,same,909,True,False,2026-12-10 22:14:21
+GEHO,5,4,Cat picture only,7,True,18,B B B,True,same,243,True,False,2026-12-10 22:14:24
+GEHO,5,4,Cat picture only,8,True,18,B B B,True,same,229,True,False,2026-12-10 22:14:28
+GEHO,5,4,Cat picture only,9,True,18,B B B,True,same,19126,True,False,2026-12-10 22:14:50
+GEHO,5,4,Cat picture only,10,True,18,B B B,True,same,902,True,False,2026-12-10 22:14:54
+GEHO,5,4,Cat picture only,11,True,18,B B B,True,same,257,True,False,2026-12-10 22:14:57
+GEHO,5,4,Cat picture only,12,True,18,B B B,True,same,207,True,False,2026-12-10 22:15:01
+GEHO,5,4,Cat picture only,13,True,18,B B B,True,same,380,True,False,2026-12-10 22:15:04
+GEHO,5,4,Cat picture only,14,True,18,B B B,True,same,658,True,False,2026-12-10 22:15:08
+GEHO,5,4,Cat picture only,15,True,18,B B B,True,same,13458,True,True,2026-12-10 22:15:24
+GEHO,5,4,Cat picture only,16,True,18,B B B,True,same,1292,True,False,2026-12-10 22:15:29
+GEHO,5,4,Cat picture only,17,True,18,B B B,True,same,1140,True,False,2026-12-10 22:15:33
+GEHO,5,4,Cat picture only,18,True,18,B B B,True,same,295,True,False,2026-12-10 22:15:36
+GEHO,5,4,Cat picture only,19,True,18,B B B,True,same,1260,True,False,2026-12-10 22:15:41
+GEHO,5,4,Cat picture only,20,True,18,B B B,True,same,3807,True,False,2026-12-10 22:15:48
+GEHO,5,4,Cat picture only,21,False,19,B B A,False,different,1557,True,False,2026-12-10 22:15:52
+GEHO,5,4,Cat picture only,22,False,18,B B B,True,same,549,True,False,2026-12-10 22:15:56
+GEHO,5,4,Cat picture only,23,False,20,B B O,False,same,434,False,False,2026-12-10 22:15:59
+GEHO,5,4,Cat picture only,24,False,18,B B B,True,same,509,True,False,2026-12-10 22:16:03
+GEHO,5,4,Cat picture only,25,False,18,B B B,True,same,512,True,False,2026-12-10 22:16:06
+GEHO,5,4,Cat picture only,26,False,18,B B B,True,same,404,True,False,2026-12-10 22:16:10
+GEHO,5,4,Cat picture only,27,False,19,B B A,False,different,1197,True,False,2026-12-10 22:16:14
+GEHO,5,4,Cat picture only,28,False,18,B B B,True,same,450,True,False,2026-12-10 22:16:18
+GEHO,5,4,Cat picture only,29,False,20,B B O,False,same,426,False,False,2026-12-10 22:16:21
+GEHO,5,4,Cat picture only,30,False,19,B B A,False,different,1127,True,False,2026-12-10 22:16:25
+GEHO,5,4,Cat picture only,31,False,18,B B B,True,same,720,True,False,2026-12-10 22:16:29
+GEHO,5,4,Cat picture only,32,False,18,B B B,True,same,442,True,False,2026-12-10 22:16:33
+GEHO,5,4,Cat picture only,33,False,18,B B B,True,same,385,True,False,2026-12-10 22:16:36
+GEHO,5,4,Cat picture only,34,False,20,B B O,False,different,1436,True,False,2026-12-10 22:16:41
+GEHO,5,4,Cat picture only,35,False,20,B B O,False,different,1268,True,False,2026-12-10 22:16:45
+GEHO,5,4,Cat picture only,36,False,19,B B A,False,different,1229,True,False,2026-12-10 22:16:49
+GEHO,5,4,Cat picture only,37,False,20,B B O,False,different,1077,True,False,2026-12-10 22:16:53
+GEHO,5,4,Cat picture only,38,False,18,B B B,True,same,434,True,False,2026-12-10 22:16:57
+GEHO,5,4,Cat picture only,39,False,18,B B B,True,same,724,True,False,2026-12-10 22:17:01
+GEHO,5,4,Cat picture only,40,False,18,B B B,True,same,692,True,False,2026-12-10 22:17:05
+GEHO,5,4,Cat picture only,41,False,18,B B B,True,same,309,True,False,2026-12-10 22:17:08
+GEHO,5,4,Cat picture only,42,False,18,B B B,True,same,459,True,False,2026-12-10 22:17:11
+GEHO,5,4,Cat picture only,43,False,18,B B B,True,same,525,True,False,2026-12-10 22:17:15
+GEHO,5,4,Cat picture only,44,False,18,B B B,True,same,1244,True,False,2026-12-10 22:17:19
+GEHO,5,4,Cat picture only,45,False,19,B B A,False,different,1582,True,False,2026-12-10 22:17:24
+GEHO,5,4,Cat picture only,46,False,18,B B B,True,different,2399,False,False,2026-12-10 22:17:29
+GEHO,5,4,Cat picture only,47,False,20,B B O,False,different,1466,True,False,2026-12-10 22:17:34
+GEHO,5,4,Cat picture only,48,False,18,B B B,True,same,365,True,False,2026-12-10 22:17:37
+GEHO,5,4,Cat picture only,49,False,18,B B B,True,same,433,True,False,2026-12-10 22:17:41
+GEHO,5,4,Cat picture only,50,False,19,B B A,False,different,1259,True,False,2026-12-10 22:17:45
+GEHO,5,4,Cat picture only,51,False,20,B B O,False,different,915,True,False,2026-12-10 22:17:49
+GEHO,5,4,Cat picture only,52,False,18,B B B,True,same,667,True,False,2026-12-10 22:17:53
+GEHO,5,4,Cat picture only,53,False,18,B B B,True,same,929,True,False,2026-12-10 22:17:57
+GEHO,5,4,Cat picture only,54,False,20,B B O,False,different,1691,True,False,2026-12-10 22:18:02
+GEHO,5,4,Cat picture only,55,False,19,B B A,False,different,32190,True,False,2026-12-10 22:18:37
+GEHO,5,4,Cat picture only,56,False,18,B B B,True,same,417,True,False,2026-12-10 22:18:40
+GEHO,5,4,Cat picture only,57,False,18,B B B,True,same,425,True,False,2026-12-10 22:18:44
+GEHO,5,4,Cat picture only,58,False,20,B B O,False,same,543,False,False,2026-12-10 22:18:48
+GEHO,5,4,Cat picture only,59,False,19,B B A,False,different,1016,True,False,2026-12-10 22:18:52
+GEHO,5,4,Cat picture only,60,False,18,B B B,True,same,418,True,False,2026-12-10 22:18:55
+GEHO,5,4,Cat picture only,61,False,19,B B A,False,different,1183,True,False,2026-12-10 22:18:59
+GEHO,5,4,Cat picture only,62,False,19,B B A,False,different,910,True,False,2026-12-10 22:19:03
+GEHO,5,4,Cat picture only,63,False,18,B B B,True,same,476,True,False,2026-12-10 22:19:07
+GEHO,5,4,Cat picture only,64,False,20,B B O,False,different,948,True,False,2026-12-10 22:19:11
+GEHO,5,4,Cat picture only,65,False,18,B B B,True,same,644,True,False,2026-12-10 22:19:15
+GEHO,5,4,Cat picture only,66,False,18,B B B,True,same,513,True,False,2026-12-10 22:19:18
+GEHO,6,3,Dog picture only,1,True,15,A A A,True,same,600,True,False,2026-12-10 22:19:29
+GEHO,6,3,Dog picture only,2,True,15,A A A,True,same,409,True,False,2026-12-10 22:19:33
+GEHO,6,3,Dog picture only,3,True,15,A A A,True,same,441,True,False,2026-12-10 22:19:36
+GEHO,6,3,Dog picture only,4,True,15,A A A,True,same,1193,True,False,2026-12-10 22:19:41
+GEHO,6,3,Dog picture only,5,True,15,A A A,True,same,993,True,False,2026-12-10 22:19:45
+GEHO,6,3,Dog picture only,6,True,15,A A A,True,same,710,True,False,2026-12-10 22:19:48
+GEHO,6,3,Dog picture only,7,True,15,A A A,True,same,608,True,False,2026-12-10 22:19:52
+GEHO,6,3,Dog picture only,8,True,15,A A A,True,same,659,True,False,2026-12-10 22:19:56
+GEHO,6,3,Dog picture only,9,True,15,A A A,True,same,292,True,False,2026-12-10 22:19:59
+GEHO,6,3,Dog picture only,10,True,15,A A A,True,same,1025,True,False,2026-12-10 22:20:03
+GEHO,6,3,Dog picture only,11,True,15,A A A,True,same,1497,True,False,2026-12-10 22:20:08
+GEHO,6,3,Dog picture only,12,True,15,A A A,True,same,690,True,False,2026-12-10 22:20:12
+GEHO,6,3,Dog picture only,13,True,15,A A A,True,same,367,True,False,2026-12-10 22:20:15
+GEHO,6,3,Dog picture only,14,True,15,A A A,True,same,649,True,False,2026-12-10 22:20:19
+GEHO,6,3,Dog picture only,15,True,15,A A A,True,same,541,True,False,2026-12-10 22:20:22
+GEHO,6,3,Dog picture only,16,True,15,A A A,True,same,1146,True,False,2026-12-10 22:20:27
+GEHO,6,3,Dog picture only,17,True,15,A A A,True,same,357,True,False,2026-12-10 22:20:30
+GEHO,6,3,Dog picture only,18,True,15,A A A,True,same,444,True,False,2026-12-10 22:20:34
+GEHO,6,3,Dog picture only,19,True,15,A A A,True,same,314,True,False,2026-12-10 22:20:37
+GEHO,6,3,Dog picture only,20,True,15,A A A,True,same,702,True,False,2026-12-10 22:20:41
+GEHO,6,3,Dog picture only,21,False,15,A A A,True,same,394,True,False,2026-12-10 22:20:44
+GEHO,6,3,Dog picture only,22,False,17,A A O,False,same,569,False,False,2026-12-10 22:20:48
+GEHO,6,3,Dog picture only,23,False,17,A A O,False,same,829,False,False,2026-12-10 22:20:52
+GEHO,6,3,Dog picture only,24,False,15,A A A,True,different,1693,False,False,2026-12-10 22:20:57
+GEHO,6,3,Dog picture only,25,False,16,A A B,False,same,596,False,False,2026-12-10 22:21:00
+GEHO,6,3,Dog picture only,26,False,15,A A A,True,same,1461,True,False,2026-12-10 22:21:05
+GEHO,6,3,Dog picture only,27,False,15,A A A,True,same,515,True,False,2026-12-10 22:21:08
+GEHO,6,3,Dog picture only,28,False,15,A A A,True,same,660,True,False,2026-12-10 22:21:12
+GEHO,6,3,Dog picture only,29,False,15,A A A,True,same,716,True,False,2026-12-10 22:21:16
+GEHO,6,3,Dog picture only,30,False,16,A A B,False,same,1083,False,False,2026-12-10 22:21:20
+GEHO,6,3,Dog picture only,31,False,16,A A B,False,different,616,True,False,2026-12-10 22:21:24
+GEHO,6,3,Dog picture only,32,False,15,A A A,True,same,996,True,False,2026-12-10 22:21:28
+GEHO,6,3,Dog picture only,33,False,15,A A A,True,same,778,True,False,2026-12-10 22:21:32
+GEHO,6,3,Dog picture only,34,False,15,A A A,True,same,957,True,False,2026-12-10 22:21:36
+GEHO,6,3,Dog picture only,35,False,15,A A A,True,same,874,True,False,2026-12-10 22:21:40
+GEHO,6,3,Dog picture only,36,False,16,A A B,False,different,749,True,False,2026-12-10 22:21:43
+GEHO,6,3,Dog picture only,37,False,17,A A O,False,same,794,False,False,2026-12-10 22:21:47
+GEHO,6,3,Dog picture only,38,False,16,A A B,False,different,702,True,False,2026-12-10 22:21:51
+GEHO,6,3,Dog picture only,39,False,15,A A A,True,same,745,True,False,2026-12-10 22:21:55
+GEHO,6,3,Dog picture only,40,False,15,A A A,True,same,698,True,False,2026-12-10 22:21:59
+GEHO,6,3,Dog picture only,41,False,17,A A O,False,different,706,True,False,2026-12-10 22:22:02
+GEHO,6,3,Dog picture only,42,False,17,A A O,False,different,573,True,False,2026-12-10 22:22:06
+GEHO,6,3,Dog picture only,43,False,16,A A B,False,different,591,True,False,2026-12-10 22:22:10
+GEHO,6,3,Dog picture only,44,False,15,A A A,True,same,990,True,False,2026-12-10 22:22:14
+GEHO,6,3,Dog picture only,45,False,15,A A A,True,different,4207,False,False,2026-12-10 22:22:21
+GEHO,6,3,Dog picture only,46,False,16,A A B,False,different,647,True,False,2026-12-10 22:22:25
+GEHO,6,3,Dog picture only,47,False,15,A A A,True,same,627,True,False,2026-12-10 22:22:28
+GEHO,6,3,Dog picture only,48,False,15,A A A,True,same,765,True,False,2026-12-10 22:22:32
+GEHO,6,3,Dog picture only,49,False,15,A A A,True,same,575,True,False,2026-12-10 22:22:36
+GEHO,6,3,Dog picture only,50,False,16,A A B,False,different,582,True,False,2026-12-10 22:22:40
+GEHO,6,3,Dog picture only,51,False,17,A A O,False,different,941,True,False,2026-12-10 22:22:44
+GEHO,6,3,Dog picture only,52,False,15,A A A,True,same,540,True,False,2026-12-10 22:22:47
+GEHO,6,3,Dog picture only,53,False,15,A A A,True,same,634,True,False,2026-12-10 22:22:51
+GEHO,6,3,Dog picture only,54,False,15,A A A,True,same,265,True,False,2026-12-10 22:22:54
+GEHO,6,3,Dog picture only,55,False,17,A A O,False,different,808,True,False,2026-12-10 22:22:58
+GEHO,6,3,Dog picture only,56,False,17,A A O,False,different,459,True,False,2026-12-10 22:23:02
+GEHO,6,3,Dog picture only,57,False,17,A A O,False,different,624,True,False,2026-12-10 22:23:05
+GEHO,6,3,Dog picture only,58,False,15,A A A,True,same,645,True,False,2026-12-10 22:23:09
+GEHO,6,3,Dog picture only,59,False,15,A A A,True,same,990,True,False,2026-12-10 22:23:13
+GEHO,6,3,Dog picture only,60,False,17,A A O,False,different,624,True,False,2026-12-10 22:23:17
+GEHO,6,3,Dog picture only,61,False,15,A A A,True,same,407,True,False,2026-12-10 22:23:20
+GEHO,6,3,Dog picture only,62,False,15,A A A,True,same,1140,True,False,2026-12-10 22:23:25
+GEHO,6,3,Dog picture only,63,False,16,A A B,False,different,657,True,False,2026-12-10 22:23:28
+GEHO,6,3,Dog picture only,64,False,15,A A A,True,same,561,True,False,2026-12-10 22:23:32
+GEHO,6,3,Dog picture only,65,False,15,A A A,True,same,793,True,False,2026-12-10 22:23:36
+GEHO,6,3,Dog picture only,66,False,16,A A B,False,different,1443,True,False,2026-12-10 22:23:40
