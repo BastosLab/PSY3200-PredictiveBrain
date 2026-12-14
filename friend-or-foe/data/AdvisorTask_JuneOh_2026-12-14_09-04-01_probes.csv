@@ -1,0 +1,10 @@
+subject,date,block,symbol_volatility,advisor,sam_right_block_reported_pct,circle_correct_last10_reported_pct,sam_right_block_actual_pct,circle_correct_last10_actual_pct,n_trials,n_last10,timestamp
+JuneOh,2026-12-14,practice,volatile,practice,42,50,50.0,30.0,20,10,2026-12-14T09:05:10
+JuneOh,2026-12-14,1,stable,friend,50,50,80.0,30.0,55,10,2026-12-14T09:07:28
+JuneOh,2026-12-14,2,stable,foe,50,50,20.0,20.0,55,10,2026-12-14T09:09:42
+JuneOh,2026-12-14,3,stable,foe,50,50,20.0,80.0,55,10,2026-12-14T09:12:03
+JuneOh,2026-12-14,4,volatile,foe,9,21,20.0,70.0,55,10,2026-12-14T09:14:25
+JuneOh,2026-12-14,5,volatile,friend,75,58,80.0,80.0,55,10,2026-12-14T09:16:38
+JuneOh,2026-12-14,6,volatile,friend,50,50,80.0,90.0,55,10,2026-12-14T09:18:45
+JuneOh,2026-12-14,7,volatile,foe,50,50,20.0,30.0,55,10,2026-12-14T09:20:48
+JuneOh,2026-12-14,8,stable,friend,50,50,80.0,70.0,55,10,2026-12-14T09:22:52
